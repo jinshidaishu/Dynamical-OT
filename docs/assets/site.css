@@ -338,6 +338,25 @@ div.figure {
   text-align: right;
 }
 
+.eqref-fixed {
+  display: inline-block;
+  margin: 0 0.04em;
+  padding: 0 0.28em;
+  border: 1px solid rgba(38, 95, 124, 0.22);
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+a.eqref-fixed:hover {
+  border-color: rgba(156, 106, 35, 0.38);
+  background: #f5ecd9;
+  color: var(--gold);
+}
+
 .home-hero {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(240px, 0.9fr);

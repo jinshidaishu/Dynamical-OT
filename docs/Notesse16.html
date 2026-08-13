@@ -185,18 +185,18 @@ theory in the TrajecyoryNet <span class='cite'>[<a href='Notesli2.html#Xtong2020
 <!-- l. 2351 --><p class='noindent'>In this section, we present some elelemtary results in the continuous normalizing flows. To begin with, we
 recall the change-of-variable formula as present in Section <a href='Notesse3.html#jacobian'>1.3<!-- tex4ht:ref: section:Jacobian  --></a>.
 </p><!-- l. 2353 --><p class='indent'>    Given a random initial \(x\) with density \(p_X\): \(x \sim p_{X}(\cdot )\), and a map \(z = T(x)\), the change-of-variables formula link the density \(p_X\)
-with the density \(p_Z\) by: \begin {align} \label {eqn:change_of_variables} p_{X}(x) = p_Z(T(x)) \mathrm {det}\nabla _x T(x)  \end {align}
-</p><!-- l. 2357 --><p class='indent'>    or in the log form, it reads \begin {align} \label {eqn:change_of_variables_log} \log p_Z(T(x)) = \log p_X(x) - \log \mathrm {det}\nabla _x T(x).  \end {align}
+with the density \(p_Z\) by: \begin {align} \tag {5.20} \label {eqn:change_of_variables} p_{X}(x) = p_Z(T(x)) \mathrm {det}\nabla _x T(x)  \end {align}
+</p><!-- l. 2357 --><p class='indent'>    or in the log form, it reads \begin {align} \tag {5.21} \label {eqn:change_of_variables_log} \log p_Z(T(x)) = \log p_X(x) - \log \mathrm {det}\nabla _x T(x).  \end {align}
 </p><!-- l. 2361 --><p class='indent'>    Now we consider a particle dynamics (<span class='eqref-fixed' title='eqn:dynamicalOT_velocity_flow'>5.1</span>). To make the notation consistent with those adopted in the
-field of machine learning, we rewrite the dynamics as \begin {align} \label {eqn:dynamicalOT_velocity_flow_02} \begin {cases} \dot {\mathbf {X}}(t) = \mathbf {f}_{\theta }(t, \mathbf {X}(t)), \\ \mathbf {X}(0) = \mathbf {x} \sim p_0(\cdot ). \end {cases}  \end {align}
+field of machine learning, we rewrite the dynamics as \begin {align} \tag {5.22} \label {eqn:dynamicalOT_velocity_flow_02} \begin {cases} \dot {\mathbf {X}}(t) = \mathbf {f}_{\theta }(t, \mathbf {X}(t)), \\ \mathbf {X}(0) = \mathbf {x} \sim p_0(\cdot ). \end {cases}  \end {align}
 </p><!-- l. 2368 --><p class='indent'>    Then the density \(p_t\) of \(\mathbf {X}(t)\) is determined by the following lemma.
 </p>
     <div class='newtheorem'>
 <!-- l. 2369 --><p class='noindent'><span class='head'>
 <a id='x23-30001r1'></a>
 <span class='cmbx-10x-x-109'>Lemma 5.3.1 </span>(Change of variables in continuous form)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(\mathbf {X}(t)\) <span class='cmti-10x-x-109'>be the flow of the velocity field</span> \(\mathbf {f}_{\theta }\) <span class='cmti-10x-x-109'>parameterized
-by</span> \(\theta \) <span class='cmti-10x-x-109'>through</span> (<span class='eqref-fixed' title='eqn:dynamicalOT_velocity_flow_02'>5.17</span>)<span class='cmti-10x-x-109'>. Then at any later time</span> \(t\)<span class='cmti-10x-x-109'>, the particle position</span> \(\mathbf {X}(t)\) <span class='cmti-10x-x-109'>and its density</span> \(p_t(\cdot )\) <span class='cmti-10x-x-109'>are determined respectively
-by </span>\begin {align}  &amp;\mathbf {X}(t) = \mathbf {X}(0) + \int _0^t \mathbf {f}_{\theta }(s,\mathbf {X}(s)) \ \mathrm {d}s \label {eqn:position_eqn}\\ &amp;\log p_t(\mathbf {X}(t)) = \log p_0(\mathbf {X}(0)) - \int _0^t \mathrm {tr}\bigg [ \frac {\partial \mathbf {f}_{\theta }(s,\mathbf {X}(s))}{\partial \mathbf {X}(s)} \bigg ] \mathrm {d}s. \label {eqn:density_eqn}  \end {align}
+by</span> \(\theta \) <span class='cmti-10x-x-109'>through</span> (<span class='eqref-fixed' title='eqn:dynamicalOT_velocity_flow_02'>5.22</span>)<span class='cmti-10x-x-109'>. Then at any later time</span> \(t\)<span class='cmti-10x-x-109'>, the particle position</span> \(\mathbf {X}(t)\) <span class='cmti-10x-x-109'>and its density</span> \(p_t(\cdot )\) <span class='cmti-10x-x-109'>are determined respectively
+by </span>\begin {align}  &amp;\mathbf {X}(t) = \mathbf {X}(0) + \int _0^t \mathbf {f}_{\theta }(s,\mathbf {X}(s)) \ \mathrm {d}s \tag {5.23} \label {eqn:position_eqn}\\ &amp;\log p_t(\mathbf {X}(t)) = \log p_0(\mathbf {X}(0)) - \int _0^t \mathrm {tr}\bigg [ \frac {\partial \mathbf {f}_{\theta }(s,\mathbf {X}(s))}{\partial \mathbf {X}(s)} \bigg ] \mathrm {d}s. \tag {5.24} \label {eqn:density_eqn}  \end {align}
 </p>
     </div>
 <!-- l. 2375 --><p class='indent'>
@@ -204,15 +204,15 @@ by </span>\begin {align}  &amp;\mathbf {X}(t) = \mathbf {X}(0) + \int _0^t \math
     <div class='proof'>
 
 <!-- l. 2377 --><p class='indent'>    <span class='head'>
-<span class='cmti-10x-x-109'>Proof.</span> </span>The equation (<span class='eqref-fixed' title='eqn:position_eqn'>5.18</span>) can be simply obtained by taking integral of the dynamics (<span class='eqref-fixed' title='eqn:dynamicalOT_velocity_flow_02'>5.17</span>) over the time
-interval \([0,t]\). For the density equation (<span class='eqref-fixed' title='eqn:density_eqn'>5.19</span>), we apply the change-of-variables formula in log form to \(\mathbf {X}(t)\):
+<span class='cmti-10x-x-109'>Proof.</span> </span>The equation (<span class='eqref-fixed' title='eqn:position_eqn'>5.23</span>) can be simply obtained by taking integral of the dynamics (<span class='eqref-fixed' title='eqn:dynamicalOT_velocity_flow_02'>5.22</span>) over the time
+interval \([0,t]\). For the density equation (<span class='eqref-fixed' title='eqn:density_eqn'>5.24</span>), we apply the change-of-variables formula in log form to \(\mathbf {X}(t)\):
 \begin {align*}  \log p_t(\mathbf {X}(t)) = \log p_0(\mathbf {X}(0)) - \log \mathrm {det} \bigg [\frac {\mathrm {d}\mathbf {X}(t)}{\mathrm {d}\mathbf {X}(0)}\bigg ].  \end {align*}
 </p><!-- l. 2381 --><p class='indent'>    Now we can find a differential equation for \(\log p_t(\mathbf {X}(t))\) by considering its time derivative \begin {align*}  \frac {\mathrm {d}}{\mathrm {d}t}\log p_t(\mathbf {X}(t)) &amp;= \lim _{s\rightarrow 0} \frac { \log p_{t+s}(\mathbf {X}(t+s)) - \log p_t(\mathbf {X}(t)) }{s} \\ &amp; = \lim _{s\rightarrow 0} - \log \mathrm {det} \bigg [\frac {\mathrm {d}\mathbf {X}(t+s)}{\mathrm {d}\mathbf {X}(t)}\bigg ] \big / s \\ &amp; = \lim _{s\rightarrow 0} - \frac {\mathrm {d}}{\mathrm {d}s} \log \mathrm {det} \bigg [\frac {\mathrm {d}\mathbf {X}(t+s)}{\mathrm {d}\mathbf {X}(t)}\bigg ].  \end {align*}
 </p><!-- l. 2387 --><p class='indent'>    By the identity \begin {align*}  \frac {\mathrm {d}}{\mathrm {d}t}\ln \mathrm {det}(A) = \mathrm {tr}\Big ( A^{-1} \frac {\partial A}{\partial t} \Big ),  \end {align*}
 </p><!-- l. 2391 --><p class='indent'>    we further have \begin {align*}  \frac {\mathrm {d}}{\mathrm {d}t}\log p_t(\mathbf {X}(t)) = - \mathrm {tr}\left ( \bigg [\frac {\mathrm {d}\mathbf {X}(t+s)}{\mathrm {d}\mathbf {X}(t)}\bigg ]^{-1} \frac {\mathrm {d}}{\mathrm {d}s}\bigg [\frac {\mathrm {d}\mathbf {X}(t+s)}{\mathrm {d}\mathbf {X}(t)}\bigg ] \right ).  \end {align*}
 </p><!-- l. 2395 --><p class='indent'>    Note that \begin {align*}  \frac {\mathrm {d}\mathbf {X}(t+s)}{\mathrm {d}\mathbf {X}(t)} = \frac {\partial }{\partial \mathbf {X}(t)} \left [ \mathbf {X}(t) + \int _t^{t+s} \mathbf {f}_{\theta }(s,\mathbf {X}(s)) \ \mathrm {d}s \right ] = \mathbf {I} + s \frac {\partial \mathbf {f}_{\theta }(t,\mathbf {X}(t))}{\partial \mathbf {X}(t)},  \end {align*}
 </p><!-- l. 2399 --><p class='indent'>    it follows that \begin {align*}  \frac {\mathrm {d}}{\mathrm {d}t}\log p_t(\mathbf {X}(t)) = \lim _{s\rightarrow 0} - \mathrm {tr}\left (\mathbf {I}^{-1}\frac {\partial \mathbf {f}_{\theta }}{\partial \mathbf {X}}\right ) = - \mathrm {tr}\left ( \frac {\partial \mathbf {f}_{\theta }(t,\mathbf {X}(t))}{\mathbf {X}(t)} \right ).  \end {align*}
-</p><!-- l. 2403 --><p class='indent'>    Taking integral of the above equation over \([0,t]\), the equation (<span class='eqref-fixed' title='eqn:density_eqn'>5.19</span>) is proved.                              □
+</p><!-- l. 2403 --><p class='indent'>    Taking integral of the above equation over \([0,t]\), the equation (<span class='eqref-fixed' title='eqn:density_eqn'>5.24</span>) is proved.                              □
 </p>
     </div>
 <!-- l. 2406 --><p class='indent'>    In the framework of CNF, given samples \(\{\mathbf {X}^{(i)}(0)\}_{i=1}^n\) of \(\mathbf {X}(0) \sim p^{\mathrm {base}}(\cdot )\), and a target density \(\bar {p}_T(\cdot )\) at time \(T\) (or the target density is

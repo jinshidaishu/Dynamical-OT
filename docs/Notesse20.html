@@ -177,9 +177,9 @@
       <!-- l. 3350 -->
     <h3 class='sectionHead' id='wasserstein-gradient-flow'><span class='titlemark'>8.1   </span> <a id='x30-430008.1'></a>Wasserstein Gradient Flow</h3>
 <!-- l. 3352 --><p class='noindent'>Optimal transport defines a Riemannian metric structure. Given two tangent vectors \(\frac {\partial \rho }{\partial t_1}\) and \(\frac {\partial \rho }{\partial t_2}\), the inner product
-can be defined as: \begin {align} \label {eqn:Wmetric} \left \langle \frac {\partial \rho }{\partial t_1}, \frac {\partial \rho }{\partial t_2} \right \rangle _W = \int \rho \ \langle \nabla u_1, \nabla u_2 \rangle ,  \end {align}
+can be defined as: \begin {align} \tag {8.1} \label {eqn:Wmetric} \left \langle \frac {\partial \rho }{\partial t_1}, \frac {\partial \rho }{\partial t_2} \right \rangle _W = \int \rho \ \langle \nabla u_1, \nabla u_2 \rangle ,  \end {align}
 </p><!-- l. 3356 --><p class='indent'>    where \(u_1\) and \(u_2\) solve \[ -\nabla \cdot (\rho \nabla u_1) = \frac {\partial \rho }{\partial t_1}, \quad -\nabla \cdot (\rho \nabla u_2) = \frac {\partial \rho }{\partial t_2}. \] With this given Riemannian metric, one can define the Wasserstein gradient \(\text {grad}_W\) by
-\begin {align} \label {eqn:Wgrad} \left \langle \text {grad}_W F(\rho ), \frac {\partial \rho }{\partial t} \right \rangle _W = \left \langle \frac {\delta F(\rho )}{\delta \rho }, \frac {\partial \rho }{\partial t} \right \rangle _{L^2},  \end {align}
+\begin {align} \tag {8.2} \label {eqn:Wgrad} \left \langle \text {grad}_W F(\rho ), \frac {\partial \rho }{\partial t} \right \rangle _W = \left \langle \frac {\delta F(\rho )}{\delta \rho }, \frac {\partial \rho }{\partial t} \right \rangle _{L^2},  \end {align}
 </p><!-- l. 3366 --><p class='indent'>    in which \( \frac {\delta F(\rho )}{\delta \rho }\) is the \(L^2\)-gradient of \(F(\rho )\).
 </p>
     <div class='newtheorem'>

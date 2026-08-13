@@ -186,7 +186,7 @@ as a regularizing function to obtain approximate solutions to the original trans
 <!-- l. 823 --><p class='noindent'><span class='head'>
 <a id='x12-13002r1'></a>
 
-<span class='cmbx-10x-x-109'>Definition 3.1.1.</span>  </span><span class='cmti-10x-x-109'>The entropic regularization of the Kantorovich OT is defined as </span>\begin {align} \label {eqn:OT_entropic} L_{\mathbf {C}}^{\epsilon }(\mathbf {a}, \mathbf {b}) = W_{\epsilon }(\mathbf {a}, \mathbf {b}) = \min _{\mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}).  \end {align}
+<span class='cmbx-10x-x-109'>Definition 3.1.1.</span>  </span><span class='cmti-10x-x-109'>The entropic regularization of the Kantorovich OT is defined as </span>\begin {align} \tag {3.2} \label {eqn:OT_entropic} L_{\mathbf {C}}^{\epsilon }(\mathbf {a}, \mathbf {b}) = W_{\epsilon }(\mathbf {a}, \mathbf {b}) = \min _{\mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}).  \end {align}
 </p>
     </div>
 <!-- l. 828 --><p class='indent'>     Here we use two notations for the entropic approximation. The two notations \(L_{\mathbf {C}}^{\epsilon }(\mathbf {a}, \mathbf {b})\) and \(W_{\epsilon }(\mathbf {a}, \mathbf {b})\) will be used
@@ -211,7 +211,7 @@ particular </span>\begin {equation}  \lim _{\epsilon \to 0} L_{C}^{\epsilon }(\m
 <!-- l. 846 --><p class='indent'>
 </p><!-- l. 848 --><p class='indent'>    Defining the Kullback–Leibler divergence between couplings as \begin {equation}  \text {KL}(\mathbf {P}|\mathbf {K}) = \sum _{i,j} P_{ij} \log \left (\frac {P_{ij}}{K_{ij}}\right ) -P_{ij} + K_{ij}, \tag {4.6}  \end {equation}<a id='x12-13007r5'></a> the unique solution \(\mathbf {P}^*_{\epsilon }\) of (<span class='eqref-fixed' title='eqn:OT_entropic'>3.2</span>) is a
 projection onto \(\mathbf {U}(\mathbf {a}, \mathbf {b})\) of the Gibbs kernel associated to the cost matrix \(\mathbf {C}\) as \[ \mathbf {K} := e^{-\frac {\mathbf {C}}{\epsilon }}. \] Indeed one has that using the
-definition above that \begin {equation} \label {eqn:KL_proj} \mathbf {P}^*_{\epsilon } = \text {Proj}_{\mathbf {U}(\mathbf {a},\mathbf {b})}^{\text {KL}}(\mathbf {K}) := \underset { \mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})}{\mathrm {argmin}} \text {KL}(\mathbf {P} | \mathbf {K}).  \end {equation}<a id='x12-13008r6'></a> In other words, the unique solution of the entropic OT is the projection of \(\mathbf {K}\) onto \(\mathbf {U}(\mathbf {a},\mathbf {b})\) with
+definition above that \begin {equation} \tag {3.6} \label {eqn:KL_proj} \mathbf {P}^*_{\epsilon } = \text {Proj}_{\mathbf {U}(\mathbf {a},\mathbf {b})}^{\text {KL}}(\mathbf {K}) := \underset { \mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})}{\mathrm {argmin}} \text {KL}(\mathbf {P} | \mathbf {K}).  \end {equation}<a id='x12-13008r6'></a> In other words, the unique solution of the entropic OT is the projection of \(\mathbf {K}\) onto \(\mathbf {U}(\mathbf {a},\mathbf {b})\) with
 respect to KL divergence.
 </p>
     <div class='newtheorem'>

@@ -191,7 +191,7 @@ induced by optimal transport on the simplex.
 <!-- l. 604 --><p class='noindent'><span class='head'>
 <a id='x9-8001r1'></a>
 <span class='cmbx-10x-x-109'>Definition 2.2.1 </span>(Discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>A discrete measure</span> \(\alpha \) <span class='cmti-10x-x-109'>with weights</span> \(\mathbf {a}\) <span class='cmti-10x-x-109'>and locations </span>\(x_1, \ldots , x_n \in X\) <span class='cmti-10x-x-109'>reads</span>
-\begin {align} \label {eqn:discrete_measure} \alpha = \sum _{i=1}^n a_i \delta _{x_i},  \end {align}
+\begin {align} \tag {2.4} \label {eqn:discrete_measure} \alpha = \sum _{i=1}^n a_i \delta _{x_i},  \end {align}
 </p><!-- l. 609 --><p class='indent'>    <span class='cmti-10x-x-109'>where </span>\(\delta _{x}\) <span class='cmti-10x-x-109'>is the Dirac at position </span>\(x\)<span class='cmti-10x-x-109'>, intuitively a unit of mass which is infinitely concentrated at location </span>\(x\)<span class='cmti-10x-x-109'>.
 Such a measure describes a probability measure if, additionally, </span>\(\mathbf {a} \in \Sigma _n\) <span class='cmti-10x-x-109'>and more generally a positive measure if all
 the elements of vector are nonnegative. To avoid degeneracy issues where locations with no mass are
@@ -219,13 +219,13 @@ measure </span>\[ T_\sharp \alpha := \sum _i a_i \delta _{T(x_i)}. \]
     <div class='newtheorem'>
 <!-- l. 631 --><p class='noindent'><span class='head'>
 <a id='x9-9001r3'></a>
-<span class='cmbx-10x-x-109'>Definition 2.2.3 </span>(Monge OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures </span>\begin {align} \label {eqn:discrete_measure02} \alpha = \sum _{i=1}^n a_i \delta _{x_i}, \quad \text {and} \quad \beta = \sum _{j=1}^m b_j \delta _{y_j},  \end {align}
-</p><!-- l. 636 --><p class='indent'>    <span class='cmti-10x-x-109'>and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Monge OT between discrete measures is a minimization problem </span>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _T \left \{\sum _i c(x_i, T(x_i)) \mid T_\sharp \alpha = \beta \right \}.\label {eqn:Monge_discrete}  \end {align}
+<span class='cmbx-10x-x-109'>Definition 2.2.3 </span>(Monge OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures </span>\begin {align} \tag {2.5} \label {eqn:discrete_measure02} \alpha = \sum _{i=1}^n a_i \delta _{x_i}, \quad \text {and} \quad \beta = \sum _{j=1}^m b_j \delta _{y_j},  \end {align}
+</p><!-- l. 636 --><p class='indent'>    <span class='cmti-10x-x-109'>and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Monge OT between discrete measures is a minimization problem </span>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _T \left \{\sum _i c(x_i, T(x_i)) \mid T_\sharp \alpha = \beta \right \}.\tag {2.6} \label {eqn:Monge_discrete}  \end {align}
 </p>
     </div>
 <!-- l. 640 --><p class='indent'>
 </p><!-- l. 642 --><p class='indent'>    The Monge map \(T: \{x_i\}_{i=1}^n \to \{y_i\}_{j=1}^m \) satisfying \(T_\sharp \alpha = \beta \) can equivalently be described as fulfilling the mass conservation condition:
-\begin {align} \label {eqn:Monge_map_mass_conservation} b_j = \sum _{i: T(x_i)=y_j} a_i, \quad \forall j \in [m].  \end {align}
+\begin {align} \tag {2.7} \label {eqn:Monge_map_mass_conservation} b_j = \sum _{i: T(x_i)=y_j} a_i, \quad \forall j \in [m].  \end {align}
 </p><!-- l. 647 --><p class='indent'>    Such a map \(T\) between discrete points can be of course encoded, assuming all \(x\)’s and \(y\)’s are distinct, using
 indices \( \sigma : [n] \rightarrow [m] \) such that \( j = \sigma (i) \), and the mass conservation is written as \[ b_j = \sum _{i \in \sigma ^{-1}(j)} a_i, \] where the inverse \(\sigma ^{-1}(j)\) is to be understood as the
 preimage set of \(j\). In the special case when \( n = m \) and all weights are uniform, that is, \( a_i = b_j = \frac {1}{n} \), then the mass conservation
@@ -285,9 +285,9 @@ matrices).
 <a id='x9-10002r4'></a>
 <span class='cmbx-10x-x-109'>Definition 2.2.4 </span>(Kantorovich OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures in
 (</span><span class='eqref-fixed' title='eqn:discrete_measure02'>2.5</span><span class='cmti-10x-x-109'>) and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Kantorovich OT between discrete measures is a minimization problem</span>
-\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \sum _{i,j} P_{ij}c(x_i,y_j). \label {eqn:Kantorovich_discrete_01}  \end {align}
+\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \sum _{i,j} P_{ij}c(x_i,y_j). \tag {2.10} \label {eqn:Kantorovich_discrete_01}  \end {align}
 </p><!-- l. 710 --><p class='indent'>    <span class='cmti-10x-x-109'>If a cost matrix</span> \(\mathbf {C}\) <span class='cmti-10x-x-109'>is directly given, corresponding to the cost between</span> \(\{x_i\}_{i=1}^n\) <span class='cmti-10x-x-109'>and</span> \(\{y_j\}_{j=1}^m\)<span class='cmti-10x-x-109'>, then the Kantorovich OT
-between probability vectors reads </span>\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle = \sum _{i,j} P_{ij} C_{ij}. \label {eqn:Kantorovich_discrete_02}  \end {align}
+between probability vectors reads </span>\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle = \sum _{i,j} P_{ij} C_{ij}. \tag {2.11} \label {eqn:Kantorovich_discrete_02}  \end {align}
 </p>
     </div>
 <!-- l. 716 --><p class='indent'>
