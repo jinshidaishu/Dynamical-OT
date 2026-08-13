@@ -176,7 +176,7 @@
     <main class="site-main">
       <!-- l. 815 -->
     <h3 class='sectionHead' id='entropic-regularization1'><span class='titlemark'>3.1   </span> <a id='x12-130003.1'></a>Entropic Regularization</h3>
-<!-- l. 817 --><p class='noindent'>The discrete entropy of a coupling matrix is defined as \begin {equation}  H(\mathbf {P}) := -\sum _{i,j} P_{ij} \log (P_{ij} - 1),  \end {equation}<a id='x12-13001r1'></a> with an analogous definition for vectors, with
+<!-- l. 817 --><p class='noindent'>The discrete entropy of a coupling matrix is defined as \begin {equation}  H(\mathbf {P}) := -\sum _{i,j} P_{ij} \log (P_{ij} - 1),  \tag {3.1} \end {equation}<a id='x12-13001r1'></a> with an analogous definition for vectors, with
 the convention that \(\mathbf {H}(\mathbf {a}) = -\infty \) if one of the entries is \(0\) or negative. The function \(H\) is \(1\)-strongly concave,
 because its Hessian is \(\nabla ^2 H(P) = -\text {diag}(1/P_{ij})\) and \(P_{ij} \leq 1\). The idea of the entropic regularization of optimal transport is to use \(-H\)
 as a regularizing function to obtain approximate solutions to the original transport problem
@@ -204,8 +204,8 @@ costs.
 <!-- l. 833 --><p class='noindent'><span class='head'>
 <a id='x12-13003r2'></a>
 <span class='cmbx-10x-x-109'>Proposition 3.1.2 </span>(Convergence with \(\epsilon \))<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The unique solution </span>\(\mathbf {P}_{\epsilon }^*\) <span class='cmti-10x-x-109'>of (</span><span class='eqref-fixed' title='eqn:OT_entropic'>3.2</span><span class='cmti-10x-x-109'>) converges to the optimal solution with
-maximal entropy within the set of all optimal solutions of the Kantorovich problem, namely </span>\begin {equation}  \lim _{\epsilon \to 0}\mathbf {P}^*_{\epsilon } = \underset { \mathbf {P}}{\mathrm {argmin}} \left \{-H(\mathbf {P}) : \mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b}), \ \ \langle \mathbf {P}, \mathbf {C} \rangle = L_{\mathbf {C}}(\mathbf {a}, \mathbf {b})\right \},  \end {equation}<a id='x12-13004r2'></a> <span class='cmti-10x-x-109'>so that in
-particular </span>\begin {equation}  \lim _{\epsilon \to 0} L_{C}^{\epsilon }(\mathbf {a}, \mathbf {b}) = L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}).  \end {equation}<a id='x12-13005r3'></a> <span class='cmti-10x-x-109'>One also has </span>\begin {equation}  \lim _{\epsilon \to \infty }\mathbf {P}^*_{\epsilon } = \mathbf {a} \otimes \mathbf {b} = \mathbf {a}\mathbf {b}^{\mathrm {T}} = (a_i b_j)_{i,j}.  \end {equation}<a id='x12-13006r4'></a>
+maximal entropy within the set of all optimal solutions of the Kantorovich problem, namely </span>\begin {equation}  \lim _{\epsilon \to 0}\mathbf {P}^*_{\epsilon } = \underset { \mathbf {P}}{\mathrm {argmin}} \left \{-H(\mathbf {P}) : \mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b}), \ \ \langle \mathbf {P}, \mathbf {C} \rangle = L_{\mathbf {C}}(\mathbf {a}, \mathbf {b})\right \},  \tag {3.3} \end {equation}<a id='x12-13004r2'></a> <span class='cmti-10x-x-109'>so that in
+particular </span>\begin {equation}  \lim _{\epsilon \to 0} L_{C}^{\epsilon }(\mathbf {a}, \mathbf {b}) = L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}).  \tag {3.4} \end {equation}<a id='x12-13005r3'></a> <span class='cmti-10x-x-109'>One also has </span>\begin {equation}  \lim _{\epsilon \to \infty }\mathbf {P}^*_{\epsilon } = \mathbf {a} \otimes \mathbf {b} = \mathbf {a}\mathbf {b}^{\mathrm {T}} = (a_i b_j)_{i,j}.  \tag {3.5} \end {equation}<a id='x12-13006r4'></a>
 </p>
     </div>
 <!-- l. 846 --><p class='indent'>
@@ -218,7 +218,7 @@ respect to KL divergence.
 <!-- l. 862 --><p class='noindent'><span class='head'>
 <a id='x12-13009r3'></a>
 <span class='cmbx-10x-x-109'>Definition 3.1.3 </span>(Entropic regularization between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>For discrete measures of the form
-(</span><span class='eqref-fixed' title='eqn:discrete_measure02'>2.5</span><span class='cmti-10x-x-109'>), the definition of regularized optimal transport extends naturally to </span>\begin {equation}  \mathcal {L}_{c}^{\epsilon }(\alpha , \beta ) := L_{\mathbf {C}}^{\epsilon }(a, b),  \end {equation}<a id='x12-13010r7'></a> <span class='cmti-10x-x-109'>with cost </span>\( C_{ij} = c(x_i, y_j) \)<span class='cmti-10x-x-109'>, to emphasize the
+(</span><span class='eqref-fixed' title='eqn:discrete_measure02'>2.5</span><span class='cmti-10x-x-109'>), the definition of regularized optimal transport extends naturally to </span>\begin {equation}  \mathcal {L}_{c}^{\epsilon }(\alpha , \beta ) := L_{\mathbf {C}}^{\epsilon }(a, b),  \tag {3.7} \end {equation}<a id='x12-13010r7'></a> <span class='cmti-10x-x-109'>with cost </span>\( C_{ij} = c(x_i, y_j) \)<span class='cmti-10x-x-109'>, to emphasize the
 dependency with respect to the positions </span>\( (x_i, y_j) \) <span class='cmti-10x-x-109'>supporting the input measures.</span>
 
 </p>

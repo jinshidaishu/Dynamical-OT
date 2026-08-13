@@ -230,7 +230,7 @@ measure </span>\[ T_\sharp \alpha := \sum _i a_i \delta _{T(x_i)}. \]
 indices \( \sigma : [n] \rightarrow [m] \) such that \( j = \sigma (i) \), and the mass conservation is written as \[ b_j = \sum _{i \in \sigma ^{-1}(j)} a_i, \] where the inverse \(\sigma ^{-1}(j)\) is to be understood as the
 preimage set of \(j\). In the special case when \( n = m \) and all weights are uniform, that is, \( a_i = b_j = \frac {1}{n} \), then the mass conservation
 constraint implies that \( T \) is a bijection, such that \( T(x_i) = y_{\sigma (i)} \), and the Monge problem is equivalent to the following
-optimal matching problem: \begin {align}  \min _{\sigma \in \text {Perm(n)}} \frac {1}{n} \sum _{i=1}^n C_{i,\sigma (i)}  \end {align}
+optimal matching problem: \begin {align}  \min _{\sigma \in \text {Perm(n)}} \frac {1}{n} \sum _{i=1}^n C_{i,\sigma (i)}  \tag {2.8} \end {align}
 </p><!-- l. 656 --><p class='indent'>    where the cost matrix \(\mathbf {C} = (C_{ij})_{n\times m}\) is given through the evaluation of the cost function over discrete locations
 \(C_{ij} := c(x_i, y_j)\).
 </p><!-- l. 658 --><p class='indent'>    However, when \( n \neq m \), Monge maps may not even exist between a discrete measure to another. This happens
@@ -261,7 +261,7 @@ allows what is commonly known now as <span class='cmti-10x-x-109'>mass splitting
 encoded using, in place of a permutation or a map \(T\), a coupling matrix \(\mathbf {P} = (P_{ij}) \in \mathbb {R}^{n \times m}\), where \(P_{ij}\) describes the amount of
 mass flowing from bin \(i\) to bin \(j\), or from the mass found at \(x_i\) toward \(y_j\) in the formalism of discrete
 measures (<span class='eqref-fixed' title='eqn:discrete_measure02'>2.5</span>). Admissible couplings admit a far simpler characterization than Monge maps,
-\begin {align}  \mathbf {U}(\mathbf {a}, \mathbf {b}) = \left \{ \mathbf {P} \in \mathbb {R}_+^{n \times m} : \mathbf {P}\mathbf {1} = \mathbf {a}, \mathbf {P}^{\text {T}}\mathbf {1} = \mathbf {b} \right \},  \end {align}
+\begin {align}  \mathbf {U}(\mathbf {a}, \mathbf {b}) = \left \{ \mathbf {P} \in \mathbb {R}_+^{n \times m} : \mathbf {P}\mathbf {1} = \mathbf {a}, \mathbf {P}^{\text {T}}\mathbf {1} = \mathbf {b} \right \},  \tag {2.9} \end {align}
 </p><!-- l. 685 --><p class='indent'>    in which \(\mathbf {1}\) represents all-one vector whose dimension is determined by dimension consistency
 of matrix multiplication in the context. In other words, the two constraints indicate that the
 row and column sums of \(\mathbf {P}\) equal \(\mathbf {a}\) and \(\mathbf {b}\), respectively. The set of matrices \( \mathbf {U}(\mathbf {a}, \mathbf {b}) \) is bounded and defined
@@ -310,8 +310,8 @@ problems.
 <!-- l. 725 --><p class='noindent'><span class='head'>
 <a id='x9-10004r6'></a>
 <span class='cmbx-10x-x-109'>Proposition 2.2.6 </span>(Discrete Kantorovich dual)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The Kantorovich problem (</span><span class='eqref-fixed' title='eqn:Kantorovich_discrete_02'>2.11</span><span class='cmti-10x-x-109'>) admits the dual</span>
-\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) = \max _{(\mathbf {f}, \mathbf {g}) \in \mathbf {R}(\mathbf {C})} \langle \mathbf {f}, \mathbf {a} \rangle + \langle \mathbf {g}, \mathbf {b} \rangle ,  \end {align}
-</p><!-- l. 730 --><p class='indent'>    <span class='cmti-10x-x-109'>where the set of feasible dual variables is </span>\begin {align}  \mathbf {R}(\mathbf {C}) := \{(\mathbf {f}, \mathbf {g}) \in \mathbb {R}^n \times \mathbb {R}^m : \forall (i, j) \in [n] \times [m], \mathbf {f} \oplus \mathbf {g} \leq \mathbf {C} \}.  \end {align}
+\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) = \max _{(\mathbf {f}, \mathbf {g}) \in \mathbf {R}(\mathbf {C})} \langle \mathbf {f}, \mathbf {a} \rangle + \langle \mathbf {g}, \mathbf {b} \rangle ,  \tag {2.12} \end {align}
+</p><!-- l. 730 --><p class='indent'>    <span class='cmti-10x-x-109'>where the set of feasible dual variables is </span>\begin {align}  \mathbf {R}(\mathbf {C}) := \{(\mathbf {f}, \mathbf {g}) \in \mathbb {R}^n \times \mathbb {R}^m : \forall (i, j) \in [n] \times [m], \mathbf {f} \oplus \mathbf {g} \leq \mathbf {C} \}.  \tag {2.13} \end {align}
 
 </p><!-- l. 734 --><p class='indent'>    <span class='cmti-10x-x-109'>Such dual variables are often referred to as “Kantorovich potentials”.</span>
 </p>

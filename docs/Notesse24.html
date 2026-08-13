@@ -176,7 +176,7 @@
     <main class="site-main">
       <!-- l. 3919 -->
     <h3 class='sectionHead' id='proximal-gradient-descent'><span class='titlemark'>A.2   </span> <a id='x35-52000A.2'></a>Proximal Gradient Descent</h3>
-<!-- l. 3921 --><p class='noindent'>The proximal gradient descent for the problem \begin {align}  \min _x f(x) + g(x)  \end {align}
+<!-- l. 3921 --><p class='noindent'>The proximal gradient descent for the problem \begin {align}  \min _x f(x) + g(x)  \tag {A.5} \end {align}
 </p><!-- l. 3925 --><p class='indent'>    reads \begin {align} \tag {A.6} \label {eqn:ProximalGradientDescent} x^{n+1} = \text {prox}_{\tau g} (x^n - \tau \nabla f(x^n)).  \end {align}
 </p><!-- l. 3929 --><p class='indent'>    We can derive the proximal gradient descent from the following point of view. The minimization is
 equivalent to \begin {align*}  &amp; 0 \in \nabla f(x^*) + \partial g(x^*) \\ \Leftrightarrow \ &amp; 0 \in \nabla f(x^*) + \partial g(x^*) + \frac {x^* - x^*}{\tau } \\ \Leftrightarrow \ &amp; 0 \in \tau \nabla f(x^*) -x^* + \tau \partial g(x^*) + x^* \\ \Leftrightarrow \ &amp; 0 \in \tau \nabla f(x^*) -x^* + \tau \partial g(x^*) + x^* \\ \Leftrightarrow \ &amp; (I + \tau \partial g)x^* \in (I - \tau \nabla f)x^* \\ \Leftrightarrow \ &amp; x^* \in (I + \tau \partial g)^{-1} (I - \tau \nabla f)x^* \\ \Leftrightarrow \ &amp; x^* \in \text {prox}_{\tau g} \Big ( (I - \tau \nabla f)x^* \Big )\\  \end {align*}

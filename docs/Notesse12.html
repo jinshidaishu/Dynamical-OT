@@ -201,7 +201,7 @@ are interested in the cost matrix \(\mathbf {C} = (C_{ij})\) that contains \(\in
 </p><!-- l. 1772 --><p class='indent'>    of positions of \(\mathbf {C}\) containing an infinity element. Similarly one can define 0-pattern of a transport plan \(\mathbf {P}\). By
 virtue of the optimal transport, the 0-pattern of the optimal plan \(\mathbf {P}^*\) must contain the \(\infty \)-pattern of
 \(\mathbf {C}\), namely, \(\mathcal {P}_0(\mathbf {P}^*)\supseteq \mathcal {P}_{\infty }(\mathbf {C})\). We further define a feasible set \(\mathcal {A}_{\mathbf {C}}\) for the <span class='cmti-10x-x-109'>marginal blocked distribution</span> \((\boldsymbol \upmu ,\boldsymbol \upnu )\) as follows:
-\begin {align}  \mathcal {A}_{\mathbf {C}} = \Big \{ (\boldsymbol \upmu ,\boldsymbol \upnu )\in [0,\mathbf {a}]\times [0,\mathbf {b}] \ \Big |\ \exists \mathbf {P} \in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu , \mathbf {b}-\boldsymbol \upnu ) \text {\ such\ that\ } \langle \mathbf {P}, \mathbf {C} \rangle &lt; \infty \Big \},  \end {align}
+\begin {align}  \mathcal {A}_{\mathbf {C}} = \Big \{ (\boldsymbol \upmu ,\boldsymbol \upnu )\in [0,\mathbf {a}]\times [0,\mathbf {b}] \ \Big |\ \exists \mathbf {P} \in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu , \mathbf {b}-\boldsymbol \upnu ) \text {\ such\ that\ } \langle \mathbf {P}, \mathbf {C} \rangle &lt; \infty \Big \},  \tag {4.29} \end {align}
 </p><!-- l. 1776 --><p class='indent'>    in which the inclusion \((\boldsymbol \upmu ,\boldsymbol \upnu )\in [0,\mathbf {a}]\times [0,\mathbf {b}]\) is entrywise, namely, \(\mu _i\in [0,a_i], i=1,2,\cdots n\) and \(\nu _j\in [0,b_j], j=1,2,\cdots m\).
 </p><!-- l. 1778 --><p class='indent'>    We define sOT as the following minimization problem \begin {align} \tag {4.30} \label {eqn:UUOT_formI} L_{\text {sOT}}(\mathbf {a},\mathbf {b};\mathbf {C}) := \min _{(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {B}} \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu , \mathbf {b}-\boldsymbol \upnu )} \langle \mathbf {P}, \mathbf {C} \rangle  \end {align}
 </p><!-- l. 1782 --><p class='indent'>    where \(\mathcal {B}:= \text {argmin}_{(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {A}_{\mathbf {C}}}\ \|\boldsymbol \upmu \|_1 + \|\boldsymbol \upnu \|_1\). In other words, we aim to find the optimal transport plan \(\mathbf {P}\) which transports the most marginal
@@ -233,7 +233,7 @@ entropy within the set of all optimal solutions of the problem (<span class='eqr
 \begin {align} \tag {4.35} \label {eqn:KLUUOT_formI} \min _{\textbf {P} \in \mathbf {U}(\le \textbf {a}, \le \textbf {b})} \epsilon \text {KL}(\textbf {P}|\textbf {K}) + \gamma (\|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1),  \end {align}
 </p><!-- l. 1820 --><p class='indent'>    or equivalently \begin {align} \tag {4.36} \label {eqn:KLUUOT_formII} \min _{\textbf {P} \in \mathbb {R}_{+}^{n\times m}} \epsilon \text {KL}(\textbf {P}|\textbf {K}) + \gamma \|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \iota _{[0,\textbf {a}]}(\textbf {P}\mathbb {1}) + \gamma \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1 + \iota _{[0,\textbf {b}]}(\textbf {P}^{\mathrm {T}}\mathbb {1}).  \end {align}
 </p><!-- l. 1825 --><p class='indent'>    Note that the entropic sOT (<span class='eqref-fixed' title='eqn:KLUUOT_formII'>4.36</span>) matches with the unbalanced OT (<span class='eqref-fixed' title='eqn:OT_unbalanced'>4.1</span>) with the choices:
-\begin {align} \tag {4.37} \label {eqn:psi1_psi2} \phi _1(\mathbf {P}) &amp;= \psi _1(\mathbf {P}\mathbb {1}) = \gamma \|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \iota _{[0,\textbf {a}]}(\textbf {P}\mathbb {1}), \\ \phi _2(\mathbf {P}) &amp;= \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}) = \gamma \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1 + \iota _{[0,\textbf {b}]}(\textbf {P}^{\mathrm {T}}\mathbb {1}).  \end {align}
+\begin {align} \tag {4.37} \label {eqn:psi1_psi2} \phi _1(\mathbf {P}) &amp;= \psi _1(\mathbf {P}\mathbb {1}) = \gamma \|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \iota _{[0,\textbf {a}]}(\textbf {P}\mathbb {1}), \\ \phi _2(\mathbf {P}) &amp;= \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}) = \gamma \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1 + \iota _{[0,\textbf {b}]}(\textbf {P}^{\mathrm {T}}\mathbb {1}).  \tag {4.38} \end {align}
 </p><!-- l. 1830 --><p class='indent'>    Therefore we only need to compute the proximal operators \(\mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}}(\cdot )\) and insert them into the general Sinkhorn
 (<span class='eqref-fixed' title='eqn:generalSinkhorn'>4.20</span>).
 </p><!-- l. 1835 --><p class='noindent'>
@@ -257,7 +257,7 @@ following lemmas.
     <div class='newtheorem'>
 <!-- l. 1853 --><p class='noindent'><span class='head'>
 <a id='x18-24002r2'></a>
-<span class='cmbx-10x-x-109'>Lemma 4.3.2.</span>  </span> <span class='cmti-10x-x-109'>The following scalar minimization problem has the solution: </span>\begin {align}  \underset {p\le b}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(p|k) + M \| p-b \|_1 = \min \{ ke^{\frac {M}{\epsilon }}, b \}.  \end {align}
+<span class='cmbx-10x-x-109'>Lemma 4.3.2.</span>  </span> <span class='cmti-10x-x-109'>The following scalar minimization problem has the solution: </span>\begin {align}  \underset {p\le b}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(p|k) + M \| p-b \|_1 = \min \{ ke^{\frac {M}{\epsilon }}, b \}.  \tag {4.39} \end {align}
 </p>
     </div>
 <!-- l. 1858 --><p class='indent'>
@@ -274,7 +274,7 @@ conclusion. See a schematic of the proof in Figure <a href='#schematic-of-minimi
     <div class='newtheorem'>
 <!-- l. 1868 --><p class='noindent'><span class='head'>
 <a id='x18-24003r3'></a>
-<span class='cmbx-10x-x-109'>Corollary 4.3.3.</span>  </span><span class='cmti-10x-x-109'>The following scalar minimization problem has the solution: </span>\begin {align}  \underset {p\ge 0}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(p|k) + M \| p - b \|_1 = \min \left \{ ke^{\frac {M}{\epsilon }}, \max \left \{ke^{-\frac {M}{\epsilon }}, b \right \} \right \}.  \end {align}
+<span class='cmbx-10x-x-109'>Corollary 4.3.3.</span>  </span><span class='cmti-10x-x-109'>The following scalar minimization problem has the solution: </span>\begin {align}  \underset {p\ge 0}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(p|k) + M \| p - b \|_1 = \min \left \{ ke^{\frac {M}{\epsilon }}, \max \left \{ke^{-\frac {M}{\epsilon }}, b \right \} \right \}.  \tag {4.40} \end {align}
 </p>
     </div>
 <!-- l. 1873 --><p class='indent'>
@@ -284,7 +284,7 @@ conclusion. See a schematic of the proof in Figure <a href='#schematic-of-minimi
 <!-- l. 1878 --><p class='noindent'><span class='head'>
 <a id='x18-24004r4'></a>
 
-<span class='cmbx-10x-x-109'>Lemma 4.3.4.</span>  </span> <span class='cmti-10x-x-109'>Let</span> \(\mathbf {p}, \mathbf {k}\in \mathbb {R}_+^n\)<span class='cmti-10x-x-109'>, then </span>\begin {align}  \underset {\mathbf {P}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {p}|\mathbf {k}) + M \| \mathbf {p}^{\mathrm {T}}\mathbb {1}-\mathbf {b} \|_1 = \min \left \{ e^{\frac {M}{\epsilon }}, \frac {b}{\mathbf {k}^{\mathrm {T}}\mathbb {1}} \right \} \mathbf {k}.  \end {align}
+<span class='cmbx-10x-x-109'>Lemma 4.3.4.</span>  </span> <span class='cmti-10x-x-109'>Let</span> \(\mathbf {p}, \mathbf {k}\in \mathbb {R}_+^n\)<span class='cmti-10x-x-109'>, then </span>\begin {align}  \underset {\mathbf {P}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {p}|\mathbf {k}) + M \| \mathbf {p}^{\mathrm {T}}\mathbb {1}-\mathbf {b} \|_1 = \min \left \{ e^{\frac {M}{\epsilon }}, \frac {b}{\mathbf {k}^{\mathrm {T}}\mathbb {1}} \right \} \mathbf {k}.  \tag {4.41} \end {align}
 </p>
     </div>
 <!-- l. 1883 --><p class='indent'>
@@ -304,7 +304,7 @@ problem is reached on the domain boundary, leading to \(\mathbf {p}^* = \frac {\
     <div class='newtheorem'>
 <!-- l. 1891 --><p class='noindent'><span class='head'>
 <a id='x18-24005r5'></a>
-<span class='cmbx-10x-x-109'>Lemma 4.3.5.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(\mathbf {P}, \mathbf {K}\in \mathbb {R}_+^{n\times n}, \mathbf {a}, \mathbf {b}\in \mathbb {R}_+^n\)<span class='cmti-10x-x-109'>, the following minimization problems have the solutions: </span>\begin {align}  &amp; \underset {\mathbf {P}\mathbb {1} \leq \mathbf {a}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {P}|\mathbf {K}) + M \| \mathbf {P}\mathbb {1} -\mathbf {a} \|_1 = \mathrm {diag}\left (\min \left \{ \frac {\mathbf {a}}{\mathbf {K}\mathbb {1}}, e^{\frac {M}{\epsilon }}\mathbb {1} \right \} \right ) \mathbf {K}, \\ &amp;\underset {\mathbf {P}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {P}|\mathbf {K}) + M \| \mathbf {P}^{\mathrm {T}}\mathbb {1} -\mathbf {b} \|_1 = \mathbf {K} \mathrm {diag}\left (\min \left \{ \frac {\mathbf {b}}{\mathbf {K}^{\mathrm {T}}\mathbb {1}}, e^{\frac {M}{\epsilon }}\mathbb {1} \right \} \right ).  \end {align}
+<span class='cmbx-10x-x-109'>Lemma 4.3.5.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(\mathbf {P}, \mathbf {K}\in \mathbb {R}_+^{n\times n}, \mathbf {a}, \mathbf {b}\in \mathbb {R}_+^n\)<span class='cmti-10x-x-109'>, the following minimization problems have the solutions: </span>\begin {align}  &amp; \underset {\mathbf {P}\mathbb {1} \leq \mathbf {a}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {P}|\mathbf {K}) + M \| \mathbf {P}\mathbb {1} -\mathbf {a} \|_1 = \mathrm {diag}\left (\min \left \{ \frac {\mathbf {a}}{\mathbf {K}\mathbb {1}}, e^{\frac {M}{\epsilon }}\mathbb {1} \right \} \right ) \mathbf {K}, \tag {4.42} \\ &amp;\underset {\mathbf {P}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {P}|\mathbf {K}) + M \| \mathbf {P}^{\mathrm {T}}\mathbb {1} -\mathbf {b} \|_1 = \mathbf {K} \mathrm {diag}\left (\min \left \{ \frac {\mathbf {b}}{\mathbf {K}^{\mathrm {T}}\mathbb {1}}, e^{\frac {M}{\epsilon }}\mathbb {1} \right \} \right ).  \tag {4.43} \end {align}
 </p>
     </div>
 <!-- l. 1897 --><p class='indent'>
@@ -315,7 +315,7 @@ following lemma.
 <!-- l. 1903 --><p class='noindent'><span class='head'>
 <a id='x18-24006r6'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.3.6.</span>  </span> <span class='cmti-10x-x-109'>Let</span> \(\psi _i(\cdot ) = \gamma \|\mathbf {a}_i-\cdot \|_1 + \iota _{[0,\mathbf {a}_i]}(\cdot ), i = 1, 2\) <span class='cmti-10x-x-109'>with</span> \(\mathbf {a}_1=\mathbf {a}\) <span class='cmti-10x-x-109'>and</span> \(\mathbf {a}_2 = \mathbf {b}\)<span class='cmti-10x-x-109'>, then the proximal operator of</span> \(\psi _i\) <span class='cmti-10x-x-109'>with respect the</span> \(\mathrm {KL}\) <span class='cmti-10x-x-109'>divergence is given as</span>
-\begin {align}  \mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}} (\mathbf {q}) = \min \{e^{\gamma /\epsilon }\mathbf {q}, \mathbf {a}_i\}, \ i = 1, 2.  \end {align}
+\begin {align}  \mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}} (\mathbf {q}) = \min \{e^{\gamma /\epsilon }\mathbf {q}, \mathbf {a}_i\}, \ i = 1, 2.  \tag {4.44} \end {align}
 
 </p>
     </div>
@@ -330,7 +330,7 @@ respect to \(\mathbf {p}\) and set it to zero, we find \(\mathbf {p} = \min \{e^
     </div>
 <!-- l. 1919 --><p class='indent'>    Inserting Lemma <a href='#x18-24006r6'>4.3.6<!-- tex4ht:ref: lemma:prox_OptionI  --></a> to the general Dykstra algorithm for KL divergence (<span class='eqref-fixed' title='eqn:generalSinkhorn'>4.20</span>), we obtain the
 generalized Sinkhorn iteration for entropic sOT: Given \(\textbf {u}^0 = \textbf {v}^0 = \mathbb {1}\), for any \(k=0,1,2,\cdots \), execute the following steps:
-\begin {align}  \textbf {u}^{(\ell +1)} &amp;= \frac {\min \{ e^{\gamma /\epsilon }\textbf {K}\textbf {v}^{(\ell )}, \textbf {a}\}}{\textbf {K} \textbf {v}^{(\ell )}} = \min \left \{ e^{\frac {\gamma }{\epsilon }}\mathbb {1}, \frac {\textbf {a}}{\textbf {K}\textbf {v}^{(\ell )}} \right \}; \\ \textbf {v}^{(\ell +1)} &amp;= \frac {\min \{ e^{\gamma /\epsilon }\textbf {K}^{\mathrm {T}}\textbf {u}^{(\ell +1)}, \textbf {b}\}}{\textbf {K}^{\mathrm {T}} \textbf {u}^{(\ell +1)}} = \min \left \{ e^{\frac {\gamma }{\epsilon }}\mathbb {1}, \frac {\textbf {b}}{\textbf {K}^{\mathrm {T}}\textbf {u}^{(\ell +1)}} \right \}.  \end {align}
+\begin {align}  \textbf {u}^{(\ell +1)} &amp;= \frac {\min \{ e^{\gamma /\epsilon }\textbf {K}\textbf {v}^{(\ell )}, \textbf {a}\}}{\textbf {K} \textbf {v}^{(\ell )}} = \min \left \{ e^{\frac {\gamma }{\epsilon }}\mathbb {1}, \frac {\textbf {a}}{\textbf {K}\textbf {v}^{(\ell )}} \right \}; \tag {4.45} \\ \textbf {v}^{(\ell +1)} &amp;= \frac {\min \{ e^{\gamma /\epsilon }\textbf {K}^{\mathrm {T}}\textbf {u}^{(\ell +1)}, \textbf {b}\}}{\textbf {K}^{\mathrm {T}} \textbf {u}^{(\ell +1)}} = \min \left \{ e^{\frac {\gamma }{\epsilon }}\mathbb {1}, \frac {\textbf {b}}{\textbf {K}^{\mathrm {T}}\textbf {u}^{(\ell +1)}} \right \}.  \tag {4.46} \end {align}
 
 </p>
     <!-- l. 1931 -->

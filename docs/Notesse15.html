@@ -242,7 +242,7 @@ formulation gives the Eulerian description of the same curve through the continu
 <!-- l. 2218 --><p class='indent'>
 </p><!-- l. 2220 --><p class='indent'>    We next show that the Benamou-Brenier OT formulation (<span class='eqref-fixed' title='eqn:dynamicalOT02'>5.3</span>) can be reformulated as a convex problem
 with linear constraint as follows \begin {align} \tag {5.12} \label {eqn:dynamicalOT03} C_{\mathrm {BB}}(\mu ,\nu ) = &amp;\min _{(\rho _t,\mathbf {m}_t)\in \mathcal {C}_{\mathrm {BB}}}\ A[\rho _t, \mathbf {m}_t] = \int _0^1\int _{\Omega } J(\rho _t, \mathbf {m}_t) \ \dx \dt ,  \end {align}
-</p><!-- l. 2224 --><p class='indent'>    with linearly constrained feasible set \begin {align}  \mathcal {C}_{\mathrm {BB}}(\mu ,\nu ) : = \left \{ (\rho _t,\mathbf {m}_t) |\ \partial _t\rho _t + \nabla \cdot \mathbf {m}_t = 0,\ \rho (0,\mathbf {x})=\mu ,\ \rho (1,\mathbf {x})=\nu ,\ \mathbf {m}\cdot \mathbf {n}|_{\partial \Omega } = 0 \right \}.  \end {align}
+</p><!-- l. 2224 --><p class='indent'>    with linearly constrained feasible set \begin {align}  \mathcal {C}_{\mathrm {BB}}(\mu ,\nu ) : = \left \{ (\rho _t,\mathbf {m}_t) |\ \partial _t\rho _t + \nabla \cdot \mathbf {m}_t = 0,\ \rho (0,\mathbf {x})=\mu ,\ \rho (1,\mathbf {x})=\nu ,\ \mathbf {m}\cdot \mathbf {n}|_{\partial \Omega } = 0 \right \}.  \tag {5.13} \end {align}
 </p><!-- l. 2228 --><p class='indent'>    Here \(J\) is the lower semi-continuous convex function \begin {align} \tag {5.14} \label {eqn:J_definition02} J(\rho _t,\mathbf {m}_t) = \begin {cases} \rho _t^{-1}\|\mathbf {m}_t\|_2^2 \quad &amp;\text {if\ } \rho &gt;0, \\ 0 \quad &amp;\text {if\ } (\rho _t, \mathbf {m}_t) = (0,0), \\ +\infty , \quad &amp; \text {otherwise}. \end {cases}  \end {align}
 </p><!-- l. 2237 --><p class='indent'>    Here we employ a slight abuse of notation with \(A[\rho _t,\mathbf {m}_t]\) and \(\mathcal {C}(\mu ,\nu )\). This rewrite is crucial for the numerical treatment
 for the Benamou-Brenier OT (<span class='eqref-fixed' title='eqn:dynamicalOT02'>5.3</span>). Besides, it is also the key for proving the existence of the minimizers for
@@ -276,7 +276,7 @@ sign.                                                                           
     <div class='newtheorem'>
 <!-- l. 2275 --><p class='noindent'><span class='head'>
 <a id='x22-28005r5'></a>
-<span class='cmbx-10x-x-109'>Proposition 5.2.5.</span>  </span><span class='cmti-10x-x-109'>Given the following static Monge OT </span>\begin {align}  C_{\mathrm {M}}(\mu ,\nu ) : = \inf \left \{\int _{\Omega } \mu (\mathbf {x}) \|\mathbf {T}(\mathbf {x}) - \mathbf {x}\|_2^2 \ \dx \mid \mathbf {T}_\sharp \mu = \nu \right \},  \end {align}
+<span class='cmbx-10x-x-109'>Proposition 5.2.5.</span>  </span><span class='cmti-10x-x-109'>Given the following static Monge OT </span>\begin {align}  C_{\mathrm {M}}(\mu ,\nu ) : = \inf \left \{\int _{\Omega } \mu (\mathbf {x}) \|\mathbf {T}(\mathbf {x}) - \mathbf {x}\|_2^2 \ \dx \mid \mathbf {T}_\sharp \mu = \nu \right \},  \tag {5.17} \end {align}
 </p><!-- l. 2280 --><p class='indent'>    <span class='cmti-10x-x-109'>we have that </span>\begin {align*}  C_{\mathrm {M}}(\mu ,\nu ) = C_{\mathrm {BB}}(\mu ,\nu ).  \end {align*}
 </p>
     </div>
