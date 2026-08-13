@@ -181,14 +181,14 @@ probability measures with their densities: \(\text {d}\rho (\mathbf {x}) = \rho 
 and \(\rho _2\), their \(p\)-Wasserstein distance means the \(p\)-Wasserstein distance between the two measures \(\rho _1\text {d}\mathbf {x}, \rho _2\text {d}\mathbf {x}\):
 \begin {align*}  W_p(\rho _1,\rho _2): = W_p(\rho _1 \text {d}\mathbf {x}, \rho _2 \text {d}\mathbf {x}).  \end {align*}
 </p><!-- l. 2044 --><p class='indent'>    Let \(\mu \in \mathcal {P}_2(\Omega )\) be a probability measure with finite second moments, and let \(\mathbf {v} : [0, T] \times \Omega \to \mathbb {R}^d\) be a smooth bounded vector field
-tangent to the boundary of \(\Omega \). Let \(\mathbf {X}(t, \mathbf {x})\) denote the flow of \(\mathbf {v}\), namely \begin {align} \tag {5.1} \label {eqn:dynamicalOT_velocity_flow} \begin {cases} \dot {\mathbf {X}}(t, \mathbf {x}) = \mathbf {v}(t, \mathbf {X}(t, \mathbf {x})), \\ \mathbf {X}(0, \mathbf {x}) = \mathbf {x}, \end {cases}  \end {align}
+tangent to the boundary of \(\Omega \). Let \(\mathbf {X}(t, \mathbf {x})\) denote the flow of \(\mathbf {v}\), namely <a id='eq-eqn-dynamicalOT_velocity_flow-5-1'></a>\begin {align} \tag {5.1} \label {eqn:dynamicalOT_velocity_flow} \begin {cases} \dot {\mathbf {X}}(t, \mathbf {x}) = \mathbf {v}(t, \mathbf {X}(t, \mathbf {x})), \\ \mathbf {X}(0, \mathbf {x}) = \mathbf {x}, \end {cases}  \end {align}
 </p><!-- l. 2051 --><p class='indent'>    and set \(\rho (t,\cdot ) = (\mathbf {X}(t))_\sharp \mu \). Note that, since \(\mathbf {v}\) is tangent to the boundary, the flow remains inside \(\Omega \), hence \(\rho (t,\cdot ) \in \mathcal {P}_2(\Omega )\).
 </p>
     <div class='newtheorem'>
 <!-- l. 2053 --><p class='noindent'><span class='head'>
 <a id='x21-27001r1'></a>
 <span class='cmbx-10x-x-109'>Lemma 5.1.1.</span>  </span> <span class='cmti-10x-x-109'>Let</span> \(\mathbf {v}_t(\cdot ) := \mathbf {v}(t, \cdot )\) <span class='cmti-10x-x-109'>and</span> \(\rho _t(\cdot ) := \rho (t, \cdot )\) <span class='cmti-10x-x-109'>(the two notations are interchangeable hereafter). The continuity equation</span>
-\begin {align} \tag {5.2} \label {eqn:continuity} \partial _t \rho _t + \nabla \cdot (\rho _t \mathbf {v}_t) = 0  \end {align}
+<a id='eq-eqn-continuity-5-2'></a>\begin {align} \tag {5.2} \label {eqn:continuity} \partial _t \rho _t + \nabla \cdot (\rho _t \mathbf {v}_t) = 0  \end {align}
 </p><!-- l. 2058 --><p class='indent'>    <span class='cmti-10x-x-109'>holds in the distributional sense.</span>
 </p>
     </div>
@@ -204,8 +204,8 @@ tangent to the boundary of \(\Omega \). Let \(\mathbf {X}(t, \mathbf {x})\) deno
 <!-- l. 2072 --><p class='noindent'><span class='head'>
 <a id='x21-27002r2'></a>
 
-<span class='cmbx-10x-x-109'>Definition 5.1.2.</span>  </span><span class='cmti-10x-x-109'>Given a pair</span> \((\rho _t, \mathbf {v}_t)\) <span class='cmti-10x-x-109'>solving the continuity equation (</span><span class='eqref-fixed' title='eqn:continuity'>5.2</span><span class='cmti-10x-x-109'>), with</span> \(\mathbf {v}_t \cdot \mathbf {n}|_{\partial \Omega } = 0\) <span class='cmti-10x-x-109'>(namely,</span> \(\mathbf {v}_t\) <span class='cmti-10x-x-109'>is tangent to the
-boundary of</span> \(\Omega \)<span class='cmti-10x-x-109'>), the dynamical optimal transport is defined as </span>\begin {align} \tag {5.3} \label {eqn:dynamicalOT02} C_{\mathrm {BB}}(\mu ,\nu ) = \min _{(\rho ,\mathbf {v})\in \mathcal {C}_{\mathrm {BB}}}\ A[\rho _t, \mathbf {v}_t] = \int _0^1\int _{\Omega } \rho _t(\mathbf {x}) \|\mathbf {v}_t(\mathbf {x})\|^2 \ \dx \dt ,  \end {align}
+<span class='cmbx-10x-x-109'>Definition 5.1.2.</span>  </span><span class='cmti-10x-x-109'>Given a pair</span> \((\rho _t, \mathbf {v}_t)\) <span class='cmti-10x-x-109'>solving the continuity equation (</span><a class='eqref-fixed' href='#eq-eqn-continuity-5-2' title='eqn:continuity'>5.2</a><span class='cmti-10x-x-109'>), with</span> \(\mathbf {v}_t \cdot \mathbf {n}|_{\partial \Omega } = 0\) <span class='cmti-10x-x-109'>(namely,</span> \(\mathbf {v}_t\) <span class='cmti-10x-x-109'>is tangent to the
+boundary of</span> \(\Omega \)<span class='cmti-10x-x-109'>), the dynamical optimal transport is defined as </span><a id='eq-eqn-dynamicalOT02-5-3'></a>\begin {align} \tag {5.3} \label {eqn:dynamicalOT02} C_{\mathrm {BB}}(\mu ,\nu ) = \min _{(\rho ,\mathbf {v})\in \mathcal {C}_{\mathrm {BB}}}\ A[\rho _t, \mathbf {v}_t] = \int _0^1\int _{\Omega } \rho _t(\mathbf {x}) \|\mathbf {v}_t(\mathbf {x})\|^2 \ \dx \dt ,  \end {align}
 </p><!-- l. 2077 --><p class='indent'>    <span class='cmti-10x-x-109'>where we define the set of constraints as </span>\begin {align}  \mathcal {C}_{\mathrm {BB}}(\mu ,\nu ) : = \left \{ (\rho _t,\mathbf {v}_t) | \partial _t\rho _t = -\nabla \cdot (\rho _t \mathbf {v}_t),\ \rho (0,\mathbf {x})=\mu ,\ \rho (1,\mathbf {x})=\nu ,\ \mathbf {v}\cdot \mathbf {n}|_{\partial \Omega } = 0 \right \}.  \tag {5.4} \end {align}
 </p>
     </div>
@@ -217,7 +217,7 @@ between the continuity equation and the \(W_2\)-distance.
 <!-- l. 2085 --><p class='noindent'><span class='head'>
 <a id='x21-27003r3'></a>
 <span class='cmbx-10x-x-109'>Theorem 5.1.3 </span>(Benamou–Brenier Theorem)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>Given two probability measures</span> \(\mu , \nu \in \mathcal {P}_2(\Omega )\)<span class='cmti-10x-x-109'>, it holds that</span>
-\begin {align} \tag {5.5} \label {eqn:dynamicalOT} W_2^2(\mu , \nu ) = C_{\mathrm {BB}}(\mu ,\nu ).  \end {align}
+<a id='eq-eqn-dynamicalOT-5-5'></a>\begin {align} \tag {5.5} \label {eqn:dynamicalOT} W_2^2(\mu , \nu ) = C_{\mathrm {BB}}(\mu ,\nu ).  \end {align}
 </p>
     </div>
 <!-- l. 2090 --><p class='indent'>
@@ -244,8 +244,8 @@ Monge map \(\mathbf {T}^*(\mathbf {x})\) and the optimal \((\rho ^*, \mathbf {v}
 <!-- l. 2118 --><p class='noindent'><span class='head'>
 <a id='x21-27004r4'></a>
 <span class='cmbx-10x-x-109'>Corollary 5.1.4.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(\mathbf {T}^*\) <span class='cmti-10x-x-109'>be the optimal Monge map from</span> \(\mu \) <span class='cmti-10x-x-109'>to</span> \(\nu \)<span class='cmti-10x-x-109'>, then the optimal solution</span> \((\rho ^*, v^*)\) <span class='cmti-10x-x-109'>of the dynamical OT
-(</span><span class='eqref-fixed' title='eqn:dynamicalOT'>5.5</span><span class='cmti-10x-x-109'>) can be constructed as below: Take</span> \(\mathbf {X}(t,\mathbf {x}) = (1-t)\mathbf {x}+t\mathbf {T}^*(\mathbf {x})\)<span class='cmti-10x-x-109'>, then </span>\begin {align*}  \rho ^*(t,\mathbf {x})=(\mathbf {X}_t)_{\sharp }\mu , \quad \mathbf {v}^*(t,\mathbf {x}) = \dot {\mathbf {X}}\circ (\mathbf {X}_t^{-1}) = (\mathbf {T}^*-\mathrm {Id})\circ \mathbf {X}_t^{-1} = \mathbf {T}^*(\mathbf {X}_t^{-1}(\mathbf {x})) - \mathbf {X}_t^{-1}(\mathbf {x}).  \end {align*}
-</p><!-- l. 2123 --><p class='indent'>    <span class='cmti-10x-x-109'>Reversely, given the optimal solution</span> \((\rho ^*, \mathbf {v}^*)\) <span class='cmti-10x-x-109'>of the dynamical OT (</span><span class='eqref-fixed' title='eqn:dynamicalOT'>5.5</span><span class='cmti-10x-x-109'>), the optimal Monge map</span> \(\mathbf {T}^*\) <span class='cmti-10x-x-109'>can be
+(</span><a class='eqref-fixed' href='#eq-eqn-dynamicalOT-5-5' title='eqn:dynamicalOT'>5.5</a><span class='cmti-10x-x-109'>) can be constructed as below: Take</span> \(\mathbf {X}(t,\mathbf {x}) = (1-t)\mathbf {x}+t\mathbf {T}^*(\mathbf {x})\)<span class='cmti-10x-x-109'>, then </span>\begin {align*}  \rho ^*(t,\mathbf {x})=(\mathbf {X}_t)_{\sharp }\mu , \quad \mathbf {v}^*(t,\mathbf {x}) = \dot {\mathbf {X}}\circ (\mathbf {X}_t^{-1}) = (\mathbf {T}^*-\mathrm {Id})\circ \mathbf {X}_t^{-1} = \mathbf {T}^*(\mathbf {X}_t^{-1}(\mathbf {x})) - \mathbf {X}_t^{-1}(\mathbf {x}).  \end {align*}
+</p><!-- l. 2123 --><p class='indent'>    <span class='cmti-10x-x-109'>Reversely, given the optimal solution</span> \((\rho ^*, \mathbf {v}^*)\) <span class='cmti-10x-x-109'>of the dynamical OT (</span><a class='eqref-fixed' href='#eq-eqn-dynamicalOT-5-5' title='eqn:dynamicalOT'>5.5</a><span class='cmti-10x-x-109'>), the optimal Monge map</span> \(\mathbf {T}^*\) <span class='cmti-10x-x-109'>can be
 constructed as follows: </span>\begin {align*}  \mathbf {T}^*(\mathbf {x}) = \mathbf {x} + \mathbf {v}^*_t(\mathbf {X}(t,\mathbf {x})) = \mathbf {x} + \mathbf {v}^*_0(\mathbf {X}(0,\mathbf {x})) = \mathbf {x} + \mathbf {v}^*(0,\mathbf {x}).  \end {align*}
 </p>
     </div>

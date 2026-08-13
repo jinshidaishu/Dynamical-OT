@@ -179,8 +179,8 @@
 <!-- l. 3692 --><p class='noindent'>The standard OT has a differential viewpoint from which one can derive the Benamou-Brenier
 formula.
 </p><!-- l. 3694 --><p class='indent'>    Let \(\Omega \subset \mathbb {R}^d\) be a convex set, \(\rho _0\in \mathcal {P}_2(\Omega )\) be a probability measure with finite 2nd moments, and \(v: [0,1]\times \Omega \rightarrow \mathbb {R}^d\) be a smooth bounded
-vector field tangent to the boundary of \(\Omega \). Let \(X(t,x)\) denote the flow of \(v\), namely \begin {align} \tag {8.25} \label {eqn:X_eqn} \begin {cases} \dot {X}(t,x) = v(t,X(t,x)), \\ X(0,x) = x, \end {cases}  \end {align}
-</p><!-- l. 3701 --><p class='indent'>    and set \begin {align} \tag {8.26} \label {eqn:rho_construction} \rho (t,\cdot ) = (X(t,\cdot ))_{\#} \rho _0.  \end {align}
+vector field tangent to the boundary of \(\Omega \). Let \(X(t,x)\) denote the flow of \(v\), namely <a id='eq-eqn-X_eqn-8-25'></a>\begin {align} \tag {8.25} \label {eqn:X_eqn} \begin {cases} \dot {X}(t,x) = v(t,X(t,x)), \\ X(0,x) = x, \end {cases}  \end {align}
+</p><!-- l. 3701 --><p class='indent'>    and set <a id='eq-eqn-rho_construction-8-26'></a>\begin {align} \tag {8.26} \label {eqn:rho_construction} \rho (t,\cdot ) = (X(t,\cdot ))_{\#} \rho _0.  \end {align}
 </p>
     <div class='newtheorem'>
 <!-- l. 3707 --><p class='noindent'><span class='head'>
@@ -209,8 +209,8 @@ distributional sense.</span>
 </p>
     <div class='proof'>
 <!-- l. 3734 --><p class='indent'>    <span class='head'>
-<span class='cmti-10x-x-109'>Proof.</span> </span>The constraint in Benamou-Brenier formula leads that \(\rho (t,x)\) is uniquely constructed by (<span class='eqref-fixed' title='eqn:X_eqn'>8.25</span>)
-and (<span class='eqref-fixed' title='eqn:rho_construction'>8.26</span>). More specifically \(X(1,\cdot )\) is a transport map from \(\rho _0\) to \(\rho _1\). By equations (<span class='eqref-fixed' title='eqn:X_eqn'>8.25</span>) and (<span class='eqref-fixed' title='eqn:rho_construction'>8.26</span>), we have
+<span class='cmti-10x-x-109'>Proof.</span> </span>The constraint in Benamou-Brenier formula leads that \(\rho (t,x)\) is uniquely constructed by (<a class='eqref-fixed' href='#eq-eqn-X_eqn-8-25' title='eqn:X_eqn'>8.25</a>)
+and (<a class='eqref-fixed' href='#eq-eqn-rho_construction-8-26' title='eqn:rho_construction'>8.26</a>). More specifically \(X(1,\cdot )\) is a transport map from \(\rho _0\) to \(\rho _1\). By equations (<a class='eqref-fixed' href='#eq-eqn-X_eqn-8-25' title='eqn:X_eqn'>8.25</a>) and (<a class='eqref-fixed' href='#eq-eqn-rho_construction-8-26' title='eqn:rho_construction'>8.26</a>), we have
 \begin {align*}  \int _0^1 |v|^2 \rho \ dxdt &amp;= \int _0^1 \int _{\Omega } |v(t,X(t,x))|^2 \rho _0(x) dxdt = \int _0^1 \int _{\Omega } |\dot {X}(t,x)|^2 \rho _0 dxdt \\ &amp; = \int _{\Omega } \rho _0(x) \int _0^1 |\dot {X}(t,x)|^2 dtdx \ge \int _{\Omega } \rho _0(x) \left |\int _0^1 \dot {X}(t,x) dt \right |^2 dx\\ &amp; = \int _{\Omega } \rho _0(x) |X(1,x) - x|^2 dx \ge W_2^2(\rho _0,\rho _1).  \end {align*}
 </p><!-- l. 3740 --><p class='indent'>    The equality holds by taking \(T = \nabla \phi \) to be an optimal transport from \(\rho _0\) to \(\rho _1\), and constructing \(X(t,x) = x + t(T(x) - x)\) and
 \(\rho (t,\cdot ) = (X(t,x))_{\#}\rho _0\).

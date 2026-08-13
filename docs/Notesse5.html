@@ -191,7 +191,7 @@ induced by optimal transport on the simplex.
 <!-- l. 604 --><p class='noindent'><span class='head'>
 <a id='x9-8001r1'></a>
 <span class='cmbx-10x-x-109'>Definition 2.2.1 </span>(Discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>A discrete measure</span> \(\alpha \) <span class='cmti-10x-x-109'>with weights</span> \(\mathbf {a}\) <span class='cmti-10x-x-109'>and locations </span>\(x_1, \ldots , x_n \in X\) <span class='cmti-10x-x-109'>reads</span>
-\begin {align} \tag {2.4} \label {eqn:discrete_measure} \alpha = \sum _{i=1}^n a_i \delta _{x_i},  \end {align}
+<a id='eq-eqn-discrete_measure-2-4'></a>\begin {align} \tag {2.4} \label {eqn:discrete_measure} \alpha = \sum _{i=1}^n a_i \delta _{x_i},  \end {align}
 </p><!-- l. 609 --><p class='indent'>    <span class='cmti-10x-x-109'>where </span>\(\delta _{x}\) <span class='cmti-10x-x-109'>is the Dirac at position </span>\(x\)<span class='cmti-10x-x-109'>, intuitively a unit of mass which is infinitely concentrated at location </span>\(x\)<span class='cmti-10x-x-109'>.
 Such a measure describes a probability measure if, additionally, </span>\(\mathbf {a} \in \Sigma _n\) <span class='cmti-10x-x-109'>and more generally a positive measure if all
 the elements of vector are nonnegative. To avoid degeneracy issues where locations with no mass are
@@ -205,7 +205,7 @@ positive.</span>
 <!-- l. 613 --><p class='noindent'><span class='head'>
 <a id='x9-8002r2'></a>
 
-<span class='cmbx-10x-x-109'>Remark 2.2.2 </span>(Push-forward operator on discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>For   discrete   measures   (</span><span class='eqref-fixed' title='eqn:discrete_measure'>2.4</span><span class='cmti-10x-x-109'>),   the
+<span class='cmbx-10x-x-109'>Remark 2.2.2 </span>(Push-forward operator on discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>For   discrete   measures   (</span><a class='eqref-fixed' href='#eq-eqn-discrete_measure-2-4' title='eqn:discrete_measure'>2.4</a><span class='cmti-10x-x-109'>),   the
 push-forward operation consists simply in moving the positions of all the points in the support of the
 measure </span>\[ T_\sharp \alpha := \sum _i a_i \delta _{T(x_i)}. \]
 </p>
@@ -219,13 +219,13 @@ measure </span>\[ T_\sharp \alpha := \sum _i a_i \delta _{T(x_i)}. \]
     <div class='newtheorem'>
 <!-- l. 631 --><p class='noindent'><span class='head'>
 <a id='x9-9001r3'></a>
-<span class='cmbx-10x-x-109'>Definition 2.2.3 </span>(Monge OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures </span>\begin {align} \tag {2.5} \label {eqn:discrete_measure02} \alpha = \sum _{i=1}^n a_i \delta _{x_i}, \quad \text {and} \quad \beta = \sum _{j=1}^m b_j \delta _{y_j},  \end {align}
-</p><!-- l. 636 --><p class='indent'>    <span class='cmti-10x-x-109'>and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Monge OT between discrete measures is a minimization problem </span>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _T \left \{\sum _i c(x_i, T(x_i)) \mid T_\sharp \alpha = \beta \right \}.\tag {2.6} \label {eqn:Monge_discrete}  \end {align}
+<span class='cmbx-10x-x-109'>Definition 2.2.3 </span>(Monge OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures </span><a id='eq-eqn-discrete_measure02-2-5'></a>\begin {align} \tag {2.5} \label {eqn:discrete_measure02} \alpha = \sum _{i=1}^n a_i \delta _{x_i}, \quad \text {and} \quad \beta = \sum _{j=1}^m b_j \delta _{y_j},  \end {align}
+</p><!-- l. 636 --><p class='indent'>    <span class='cmti-10x-x-109'>and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Monge OT between discrete measures is a minimization problem </span><a id='eq-eqn-Monge_discrete-2-6'></a>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _T \left \{\sum _i c(x_i, T(x_i)) \mid T_\sharp \alpha = \beta \right \}.\tag {2.6} \label {eqn:Monge_discrete}  \end {align}
 </p>
     </div>
 <!-- l. 640 --><p class='indent'>
 </p><!-- l. 642 --><p class='indent'>    The Monge map \(T: \{x_i\}_{i=1}^n \to \{y_i\}_{j=1}^m \) satisfying \(T_\sharp \alpha = \beta \) can equivalently be described as fulfilling the mass conservation condition:
-\begin {align} \tag {2.7} \label {eqn:Monge_map_mass_conservation} b_j = \sum _{i: T(x_i)=y_j} a_i, \quad \forall j \in [m].  \end {align}
+<a id='eq-eqn-Monge_map_mass_conservation-2-7'></a>\begin {align} \tag {2.7} \label {eqn:Monge_map_mass_conservation} b_j = \sum _{i: T(x_i)=y_j} a_i, \quad \forall j \in [m].  \end {align}
 </p><!-- l. 647 --><p class='indent'>    Such a map \(T\) between discrete points can be of course encoded, assuming all \(x\)’s and \(y\)’s are distinct, using
 indices \( \sigma : [n] \rightarrow [m] \) such that \( j = \sigma (i) \), and the mass conservation is written as \[ b_j = \sum _{i \in \sigma ^{-1}(j)} a_i, \] where the inverse \(\sigma ^{-1}(j)\) is to be understood as the
 preimage set of \(j\). In the special case when \( n = m \) and all weights are uniform, that is, \( a_i = b_j = \frac {1}{n} \), then the mass conservation
@@ -251,7 +251,7 @@ is only one feasible transport map (Monge map). Right one does not have a compat
     </figure>
     <h4 class='subsectionHead' id='discrete-kantorovich'><span class='titlemark'>2.2.2   </span> <a id='x9-100002.2.2'></a>Kantorovich optimal transport for discrete measures</h4>
 <!-- l. 679 --><p class='noindent'>As seen in the previous section, discrete Monge OT may not be well-defined in the absence of feasible
-solutions satisfying the mass conservation constraint (<span class='eqref-fixed' title='eqn:Monge_map_mass_conservation'>2.7</span>). Additionally, discrete Monge OT is a nonconvex
+solutions satisfying the mass conservation constraint (<a class='eqref-fixed' href='#eq-eqn-Monge_map_mass_conservation-2-7' title='eqn:Monge_map_mass_conservation'>2.7</a>). Additionally, discrete Monge OT is a nonconvex
 problem. Both drawbacks are therefore difficult to overcome.
 </p><!-- l. 681 --><p class='indent'>    The key idea of Kantorovich is to relax the deterministic nature of transportation, namely the fact that a
 source point \(x_i\) can only be assigned to another point or location \(y_{\sigma (i)}\), or \(T(x_i)\) only. Kantorovich proposes instead that
@@ -260,7 +260,7 @@ idea that mass transportation should be <span class='cmti-10x-x-109'>determinist
 allows what is commonly known now as <span class='cmti-10x-x-109'>mass splitting </span>from a source toward several targets. This flexibility is
 encoded using, in place of a permutation or a map \(T\), a coupling matrix \(\mathbf {P} = (P_{ij}) \in \mathbb {R}^{n \times m}\), where \(P_{ij}\) describes the amount of
 mass flowing from bin \(i\) to bin \(j\), or from the mass found at \(x_i\) toward \(y_j\) in the formalism of discrete
-measures (<span class='eqref-fixed' title='eqn:discrete_measure02'>2.5</span>). Admissible couplings admit a far simpler characterization than Monge maps,
+measures (<a class='eqref-fixed' href='#eq-eqn-discrete_measure02-2-5' title='eqn:discrete_measure02'>2.5</a>). Admissible couplings admit a far simpler characterization than Monge maps,
 \begin {align}  \mathbf {U}(\mathbf {a}, \mathbf {b}) = \left \{ \mathbf {P} \in \mathbb {R}_+^{n \times m} : \mathbf {P}\mathbf {1} = \mathbf {a}, \mathbf {P}^{\text {T}}\mathbf {1} = \mathbf {b} \right \},  \tag {2.9} \end {align}
 </p><!-- l. 685 --><p class='indent'>    in which \(\mathbf {1}\) represents all-one vector whose dimension is determined by dimension consistency
 of matrix multiplication in the context. In other words, the two constraints indicate that the
@@ -284,10 +284,10 @@ matrices).
 <!-- l. 703 --><p class='noindent'><span class='head'>
 <a id='x9-10002r4'></a>
 <span class='cmbx-10x-x-109'>Definition 2.2.4 </span>(Kantorovich OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures in
-(</span><span class='eqref-fixed' title='eqn:discrete_measure02'>2.5</span><span class='cmti-10x-x-109'>) and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Kantorovich OT between discrete measures is a minimization problem</span>
-\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \sum _{i,j} P_{ij}c(x_i,y_j). \tag {2.10} \label {eqn:Kantorovich_discrete_01}  \end {align}
+(</span><a class='eqref-fixed' href='#eq-eqn-discrete_measure02-2-5' title='eqn:discrete_measure02'>2.5</a><span class='cmti-10x-x-109'>) and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Kantorovich OT between discrete measures is a minimization problem</span>
+<a id='eq-eqn-Kantorovich_discrete_01-2-10'></a>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \sum _{i,j} P_{ij}c(x_i,y_j). \tag {2.10} \label {eqn:Kantorovich_discrete_01}  \end {align}
 </p><!-- l. 710 --><p class='indent'>    <span class='cmti-10x-x-109'>If a cost matrix</span> \(\mathbf {C}\) <span class='cmti-10x-x-109'>is directly given, corresponding to the cost between</span> \(\{x_i\}_{i=1}^n\) <span class='cmti-10x-x-109'>and</span> \(\{y_j\}_{j=1}^m\)<span class='cmti-10x-x-109'>, then the Kantorovich OT
-between probability vectors reads </span>\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle = \sum _{i,j} P_{ij} C_{ij}. \tag {2.11} \label {eqn:Kantorovich_discrete_02}  \end {align}
+between probability vectors reads </span><a id='eq-eqn-Kantorovich_discrete_02-2-11'></a>\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle = \sum _{i,j} P_{ij} C_{ij}. \tag {2.11} \label {eqn:Kantorovich_discrete_02}  \end {align}
 </p>
     </div>
 <!-- l. 716 --><p class='indent'>
@@ -301,7 +301,7 @@ unique. See Figure </span><a href='#schematic-of-optimal-solutions-of-linear-pro
 </p>
     </div>
 <!-- l. 721 --><p class='indent'>
-</p><!-- l. 723 --><p class='indent'>    The Kantorovich problem (<span class='eqref-fixed' title='eqn:Kantorovich_discrete_02'>2.11</span> ) is a constrained convex minimization problem, and as such, it can be
+</p><!-- l. 723 --><p class='indent'>    The Kantorovich problem (<a class='eqref-fixed' href='#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a> ) is a constrained convex minimization problem, and as such, it can be
 naturally paired with a dual problem, which is a constrained concave maximization problem.
 The following fundamental proposition explains the relationship between the primal and dual
 problems.
@@ -309,7 +309,7 @@ problems.
     <div class='newtheorem'>
 <!-- l. 725 --><p class='noindent'><span class='head'>
 <a id='x9-10004r6'></a>
-<span class='cmbx-10x-x-109'>Proposition 2.2.6 </span>(Discrete Kantorovich dual)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The Kantorovich problem (</span><span class='eqref-fixed' title='eqn:Kantorovich_discrete_02'>2.11</span><span class='cmti-10x-x-109'>) admits the dual</span>
+<span class='cmbx-10x-x-109'>Proposition 2.2.6 </span>(Discrete Kantorovich dual)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The Kantorovich problem (</span><a class='eqref-fixed' href='#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a><span class='cmti-10x-x-109'>) admits the dual</span>
 \begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) = \max _{(\mathbf {f}, \mathbf {g}) \in \mathbf {R}(\mathbf {C})} \langle \mathbf {f}, \mathbf {a} \rangle + \langle \mathbf {g}, \mathbf {b} \rangle ,  \tag {2.12} \end {align}
 </p><!-- l. 730 --><p class='indent'>    <span class='cmti-10x-x-109'>where the set of feasible dual variables is </span>\begin {align}  \mathbf {R}(\mathbf {C}) := \{(\mathbf {f}, \mathbf {g}) \in \mathbb {R}^n \times \mathbb {R}^m : \forall (i, j) \in [n] \times [m], \mathbf {f} \oplus \mathbf {g} \leq \mathbf {C} \}.  \tag {2.13} \end {align}
 

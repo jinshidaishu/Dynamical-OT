@@ -184,7 +184,7 @@ rescaling decomposition</span>.
     <div class='newtheorem'>
 <!-- l. 881 --><p class='noindent'><span class='head'>
 <a id='x13-14001r1'></a>
-<span class='cmbx-10x-x-109'>Proposition 3.2.1 </span>(Diagonal rescaling decomposition)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>The solution to (</span><span class='eqref-fixed' title='eqn:OT_entropic'>3.2</span><span class='cmti-10x-x-109'>) is unique and has the form</span> \(\mathbf {P} = \mathrm {diag}(\mathbf {u})\mathbf {K}\mathrm {diag}(\mathbf {v})\)<span class='cmti-10x-x-109'>,
+<span class='cmbx-10x-x-109'>Proposition 3.2.1 </span>(Diagonal rescaling decomposition)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>The solution to (</span><a class='eqref-fixed' href='Notesse7.html#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a><span class='cmti-10x-x-109'>) is unique and has the form</span> \(\mathbf {P} = \mathrm {diag}(\mathbf {u})\mathbf {K}\mathrm {diag}(\mathbf {v})\)<span class='cmti-10x-x-109'>,
 or componentwisely </span>\begin {align*}  P_{i,j} = u_i K_{i,j} v_j, \quad \forall (i,j) \in [n] \times [m]  \end {align*}
 </p><!-- l. 886 --><p class='indent'>    <span class='cmti-10x-x-109'>for two (unknown) scaling variables</span> \((\mathbf {u}, \mathbf {v}) \in \mathbb {R}_+^n \times \mathbb {R}_+^m\)<span class='cmti-10x-x-109'>.</span>
 </p>
@@ -193,7 +193,7 @@ or componentwisely </span>\begin {align*}  P_{i,j} = u_i K_{i,j} v_j, \quad \for
 </p>
     <div class='proof'>
 <!-- l. 890 --><p class='indent'>    <span class='head'>
-<span class='cmti-10x-x-109'>Proof.</span> </span>Introducing two dual variables \(\mathbf {f} \in \mathbb {R}^n, \mathbf {g} \in \mathbb {R}^m\) for each marginal constraint, the Lagrangian of (<span class='eqref-fixed' title='eqn:OT_entropic'>3.2</span>) reads
+<span class='cmti-10x-x-109'>Proof.</span> </span>Introducing two dual variables \(\mathbf {f} \in \mathbb {R}^n, \mathbf {g} \in \mathbb {R}^m\) for each marginal constraint, the Lagrangian of (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) reads
 \begin {align*}  \mathcal {L}(\mathbf {P}; \mathbf {f}, \mathbf {g}) = \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) - \langle \mathbf {f}, \mathbf {P} \mathbb {1} - \mathbf {a} \rangle - \langle \mathbf {g}, \mathbf {P}^{\mathrm {T}} \mathbb {1} - \mathbf {b} \rangle .  \end {align*}
 </p><!-- l. 895 --><p class='indent'>    First-order conditions then yield \begin {align*}  \frac {\partial \mathcal {L}(\mathbf {P}, \mathbf {f}, \mathbf {g})}{\partial P_{i,j}} = C_{i,j} + \epsilon \log (P_{i,j}) - f_i - g_j = 0,  \end {align*}
 </p><!-- l. 899 --><p class='indent'>    from which we get \begin {align*}  P_{i,j} = e^{f_i/\epsilon } e^{-C_{i,j}/\epsilon } e^{g_j/\epsilon },  \end {align*}
@@ -205,17 +205,17 @@ or componentwisely </span>\begin {align*}  P_{i,j} = u_i K_{i,j} v_j, \quad \for
 <!-- l. 910 --><p class='indent'>    The above proposition implies that the unknown variables \((\mathbf {u},\mathbf {v})\) satisfy the following nonlinear equations
 which corresond to the mass conservation constraints \(\mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})\): \begin {align*}  \operatorname {diag}(\mathbf {u}) \mathbf {K} \operatorname {diag}(\mathbf {v}) \mathbb {1} &amp;= \mathbf {a}, \quad \operatorname {diag}(\mathbf {v}) \mathbf {K}^{\mathrm {T}} \operatorname {diag}(\mathbf {u}) \mathbb {1} = \mathbf {b}.  \end {align*}
 </p><!-- l. 915 --><p class='indent'>    These two equations can be further simplified, since \(\operatorname {diag}(\mathbf {v}) \mathbb {1}\) is simply \(\mathbf {v}\), and the multiplication of \(\operatorname {diag}(\mathbf {u})\) times \(\mathbf {K} \mathbf {v}\) is
-\begin {align} \tag {3.8} \label {eqn:Sinkhorn00} \mathbf {u} \odot (\mathbf {K} \mathbf {v}) = \mathbf {a}, \quad \mathbf {v} \odot (\mathbf {K}^{\mathrm {T}} \mathbf {u}) = \mathbf {b},  \end {align}
+<a id='eq-eqn-Sinkhorn00-3-8'></a>\begin {align} \tag {3.8} \label {eqn:Sinkhorn00} \mathbf {u} \odot (\mathbf {K} \mathbf {v}) = \mathbf {a}, \quad \mathbf {v} \odot (\mathbf {K}^{\mathrm {T}} \mathbf {u}) = \mathbf {b},  \end {align}
 </p><!-- l. 920 --><p class='indent'>    where \(\odot \) corresponds to entrywise multiplication of vectors. That problem is known in the
 numerical analysis community as the matrix scaling problem. An intuitive way to handle these
 equations is to solve them iteratively, by modifying first \(\mathbf {u}\) so that it satisfies the left-hand side of
-Equation (<span class='eqref-fixed' title='eqn:Sinkhorn00'>3.8</span>), and then \(\mathbf {v}\) to satisfy its right-hand side. These two updates define <span class='cmti-10x-x-109'>Sinkhorn’s
+Equation (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn00-3-8' title='eqn:Sinkhorn00'>3.8</a>), and then \(\mathbf {v}\) to satisfy its right-hand side. These two updates define <span class='cmti-10x-x-109'>Sinkhorn’s
 algorithm</span>,
-</p><!-- l. 925 --><p class='indent'>    \begin {align} \tag {3.9} \label {eqn:Sinkhorn01} \mathbf {u}^{(\ell +1)} := \frac {\mathbf {a}}{\mathbf {K} \mathbf {v}^{(\ell )}}, \quad \mathbf {v}^{(\ell +1)} &amp;:= \frac {\mathbf {b}}{\mathbf {K}^{\mathrm {T}} \mathbf {u}^{(\ell +1)}},  \end {align}
+</p><!-- l. 925 --><p class='indent'>    <a id='eq-eqn-Sinkhorn01-3-9'></a>\begin {align} \tag {3.9} \label {eqn:Sinkhorn01} \mathbf {u}^{(\ell +1)} := \frac {\mathbf {a}}{\mathbf {K} \mathbf {v}^{(\ell )}}, \quad \mathbf {v}^{(\ell +1)} &amp;:= \frac {\mathbf {b}}{\mathbf {K}^{\mathrm {T}} \mathbf {u}^{(\ell +1)}},  \end {align}
 </p><!-- l. 926 --><p class='indent'>    initialized with an arbitrary positive vector \(\mathbf {v}^{(0)} = \mathbb {1}\). The division operator used above between two vectors is to
 be understood entrywise.
 </p><!-- l. 928 --><p class='indent'>    Note that a different initialization will likely lead to a different solution for \(\mathbf {u}, \mathbf {v}\), since \(\mathbf {u}, \mathbf {v}\) are only defined up to
-a multiplicative constant (if \(\mathbf {u}, \mathbf {v}\) satisfy (<span class='eqref-fixed' title='eqn:Sinkhorn00'>3.8</span>), then so do \(\lambda \mathbf {u}, \mathbf {v}/\lambda \) for any \(\lambda &gt; 0\)). It turns out, however, that these iterations
+a multiplicative constant (if \(\mathbf {u}, \mathbf {v}\) satisfy (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn00-3-8' title='eqn:Sinkhorn00'>3.8</a>), then so do \(\lambda \mathbf {u}, \mathbf {v}/\lambda \) for any \(\lambda &gt; 0\)). It turns out, however, that these iterations
 converge and all result in the same optimal coupling \(\operatorname {diag}(\mathbf {u}) \mathbf {K} \operatorname {diag}(\mathbf {v})\), which is evolved from the Gibbs kernel \(\mathbf {K}\) by
 progressively shifting the mass away from the diagonal.
 </p>
@@ -230,7 +230,7 @@ valid coupling</span> \(\hat {\mathbf {P}} \in \mathbf {U}(\mathbf {a}, \mathbf 
 </p>
     </div>
 <!-- l. 936 --><p class='indent'>
-</p><!-- l. 938 --><p class='indent'>    Note that Sinkhorn algorithm (<span class='eqref-fixed' title='eqn:Sinkhorn01'>3.9</span>) is equivalent to the Bregman iteration. We summarize it in the
+</p><!-- l. 938 --><p class='indent'>    Note that Sinkhorn algorithm (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn01-3-9' title='eqn:Sinkhorn01'>3.9</a>) is equivalent to the Bregman iteration. We summarize it in the
 following lemma.
 </p>
     <div class='newtheorem'>
@@ -239,9 +239,9 @@ following lemma.
 
 <span class='cmbx-10x-x-109'>Lemma 3.2.3 </span>(Bregman interation)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Denoting </span>\begin {align*}  \mathcal {C}_\mathbf {a} \coloneqq \{\mathbf {P} : \mathbf {P} \mathbb {1} = \mathbf {a} \}, \quad \mathcal {C}_\mathbf {b} \coloneqq \{\mathbf {P} : \mathbf {P}^\mathrm {T} \mathbb {1} = \mathbf {b} \}  \end {align*}
 </p><!-- l. 945 --><p class='indent'>    <span class='cmti-10x-x-109'>as the row and column constraints, we have</span> \(\mathbf {U}(\mathbf {a}, \mathbf {b}) = \mathcal {C}_\mathbf {a} \cap \mathcal {C}_\mathbf {b}\)<span class='cmti-10x-x-109'>. One can use Bregman iterative projections </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xbregman1967relaxation'><span class='cmti-10x-x-109'>5</span></a><span class='cmti-10x-x-109'>]</span></span><span class='cmti-10x-x-109'>,</span>
-\begin {align} \tag {3.10} \label {eqn:Bregman} \mathbf {P}^{(\ell +1)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(\ell )}) &amp; \quad \mathbf {P}^{(\ell +2)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {b}} (\mathbf {P}^{(\ell +1)}).  \end {align}
-</p><!-- l. 951 --><p class='indent'>    <span class='cmti-10x-x-109'>Since the sets</span> \(\mathcal {C}_\mathbf {a}\) <span class='cmti-10x-x-109'>and</span> \(\mathcal {C}_\mathbf {b}\) <span class='cmti-10x-x-109'>are affine, these iterations are known to converge to the solution of</span>  (<a class='eqref-fixed' href='Notesse7.html#x12-13008r6' title='eqn:KL_proj'>3.6</a>)<span class='cmti-10x-x-109'>; see </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xbregman1967relaxation'><span class='cmti-10x-x-109'>5</span></a><span class='cmti-10x-x-109'>]</span></span><span class='cmti-10x-x-109'>.
-These iterates are equivalent to Sinkhorn iterations</span> (<span class='eqref-fixed' title='eqn:Sinkhorn01'>3.9</span>)<span class='cmti-10x-x-109'>.</span>
+<a id='eq-eqn-Bregman-3-10'></a>\begin {align} \tag {3.10} \label {eqn:Bregman} \mathbf {P}^{(\ell +1)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(\ell )}) &amp; \quad \mathbf {P}^{(\ell +2)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {b}} (\mathbf {P}^{(\ell +1)}).  \end {align}
+</p><!-- l. 951 --><p class='indent'>    <span class='cmti-10x-x-109'>Since the sets</span> \(\mathcal {C}_\mathbf {a}\) <span class='cmti-10x-x-109'>and</span> \(\mathcal {C}_\mathbf {b}\) <span class='cmti-10x-x-109'>are affine, these iterations are known to converge to the solution of</span>  (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-KL_proj-3-6' title='eqn:KL_proj'>3.6</a>)<span class='cmti-10x-x-109'>; see </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xbregman1967relaxation'><span class='cmti-10x-x-109'>5</span></a><span class='cmti-10x-x-109'>]</span></span><span class='cmti-10x-x-109'>.
+These iterates are equivalent to Sinkhorn iterations</span> (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn01-3-9' title='eqn:Sinkhorn01'>3.9</a>)<span class='cmti-10x-x-109'>.</span>
 </p>
     </div>
 <!-- l. 952 --><p class='indent'>
@@ -251,7 +251,7 @@ These iterates are equivalent to Sinkhorn iterations</span> (<span class='eqref-
 <span class='cmti-10x-x-109'>Proof.</span> </span>We only prove the equivalence between Sinkhorn and Bregman. The convergence can
 be found in the reference. Assuming we have a diagonally rescaling decomposition at \((2\ell )\)-th step:
 \begin {align*}  \mathbf {P}^{(2\ell )} &amp;\coloneqq \operatorname {diag}(\mathbf {u}^{(\ell )}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )}).  \end {align*}
-</p><!-- l. 959 --><p class='indent'>    Now let us consider the KL projection problem in (<span class='eqref-fixed' title='eqn:Bregman'>3.10</span>): \begin {align*}  \mathbf {P}^{(2\ell +1)} = \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(2\ell )}) = \operatorname {argmin}_{\mathbf {P}\in \mathcal {C}_{\mathbf {a}}} \epsilon \operatorname {KL}(\mathbf {P}|\mathbf {P}^{2\ell }).  \end {align*}
+</p><!-- l. 959 --><p class='indent'>    Now let us consider the KL projection problem in (<a class='eqref-fixed' href='#eq-eqn-Bregman-3-10' title='eqn:Bregman'>3.10</a>): \begin {align*}  \mathbf {P}^{(2\ell +1)} = \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(2\ell )}) = \operatorname {argmin}_{\mathbf {P}\in \mathcal {C}_{\mathbf {a}}} \epsilon \operatorname {KL}(\mathbf {P}|\mathbf {P}^{2\ell }).  \end {align*}
 </p><!-- l. 963 --><p class='indent'>    Rewrite this constrained problem in Lagrangian form \begin {align*}  \mathcal {L}(\mathbf {P};\mathbf {f}) = \epsilon \operatorname {KL}(\mathbf {P}|\mathbf {P}^{2\ell }) - \langle \mathbf {f}, \mathbf {P} \mathbb {1} - \mathbf {a} \rangle  \end {align*}
 </p><!-- l. 967 --><p class='indent'>    and take the first-order derivative, we have \begin {align*}  \frac {\partial \mathcal {L}(\mathbf {P};\mathbf {f})}{\partial P_{i,j}} = \epsilon \log \frac {P_{ij}}{P_{ij}^{(2\ell )}} - f_i = 0 \Rightarrow P_{ij} = e^{f_i/\epsilon }P_{ij}^{(2\ell )} \Rightarrow \mathbf {P}^{(2\ell +1)} = \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )}.  \end {align*}
 </p><!-- l. 973 --><p class='indent'>    From the constraint of \(\mathcal {C}_\mathbf {a}\), \begin {align*}  \mathbf {P}^{(2\ell +1)}\mathbb {1}= \mathbf {a} \Rightarrow \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )}\mathbb {1} = e^{\mathbf {f}/\epsilon }\odot (\mathbf {P}^{(2\ell )}\mathbb {1}) = \mathbf {a} \Rightarrow e^{\mathbf {f}/\epsilon } = \frac {\mathbf {a}}{\mathbf {P}^{(2\ell )}\mathbb {1}}.  \end {align*}
