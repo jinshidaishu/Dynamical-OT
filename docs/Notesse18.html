@@ -135,36 +135,36 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 3650 -->
+      <!-- l. 3685 -->
     <h3 class='sectionHead' id='jko-scheme'><span class='titlemark'>5.5   </span> <a id='x25-370005.5'></a>Implicit Scheme of Wasserstein Gradient Flow: JKO Scheme</h3>
-<!-- l. 3654 --><p class='noindent'>
+<!-- l. 3689 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='jko-flow-implict-euler-scheme-in-wasserstein-metric'><span class='titlemark'>5.5.1   </span> <a id='x25-380005.5.1'></a>JKO Flow: Implict Euler Scheme in Wasserstein Metric</h4>
-<!-- l. 3656 --><p class='noindent'>The JKO scheme is the implicit Euler method in the Wasserstein metric. The key idea is that the optimality
+<!-- l. 3691 --><p class='noindent'>The JKO scheme is the implicit Euler method in the Wasserstein metric. The key idea is that the optimality
 condition of one JKO step gives a discrete velocity field, and when the time step \(\tau \to 0\), this discrete velocity
 converges to the continuous Wasserstein steepest descent velocity. The corresponding density evolution is
 then obtained from the continuity equation.
-</p><!-- l. 3665 --><p class='indent'>    Let \(F[\rho ]\) be an energy on \(\Ptwo \). One JKO step with time step \(\tau &gt;0\) is <a class="eq-target" id="eq-eq-JKO-5-56"></a>\begin {align} \tag {5.56} \label {eq:JKO} \rho ^{n+1}\in \operatorname *{argmin}_{\rho \in \Ptwo } \left \{F[\rho ] + \frac {1}{2\tau }\W ^2(\rho ,\rho ^n)\right \}.  \end {align}
-</p><!-- l. 3671 --><p class='indent'>    This is the Wasserstein analogue of the Euclidean implicit Euler minimization \[ x^{n+1}\in \operatorname *{argmin}_{x\in \R ^d} \left \{E(x)+\frac {1}{2\tau }\|x-x^n\|^2\right \}. \]
-</p><!-- l. 3677 --><p class='indent'>    In Euclidean space, the Euler–Lagrange condition is \[ 0 = \nabla E(x^{n+1}) + \frac {1}{\tau }(x^{n+1}-x^n). \] The Wasserstein version has exactly the same
+</p><!-- l. 3700 --><p class='indent'>    Let \(F[\rho ]\) be an energy on \(\Ptwo \). One JKO step with time step \(\tau &gt;0\) is <a class="eq-target" id="eq-eq-JKO-5-56"></a>\begin {align} \tag {5.56} \label {eq:JKO} \rho ^{n+1}\in \operatorname *{argmin}_{\rho \in \Ptwo } \left \{F[\rho ] + \frac {1}{2\tau }\W ^2(\rho ,\rho ^n)\right \}.  \end {align}
+</p><!-- l. 3706 --><p class='indent'>    This is the Wasserstein analogue of the Euclidean implicit Euler minimization \[ x^{n+1}\in \operatorname *{argmin}_{x\in \R ^d} \left \{E(x)+\frac {1}{2\tau }\|x-x^n\|^2\right \}. \]
+</p><!-- l. 3712 --><p class='indent'>    In Euclidean space, the Euler–Lagrange condition is \[ 0 = \nabla E(x^{n+1}) + \frac {1}{\tau }(x^{n+1}-x^n). \] The Wasserstein version has exactly the same
 structure, but now the “distance term” must be interpreted through optimal transport.
-</p><!-- l. 3686 --><p class='indent'>    Assume we are in the smooth regime where \(\rho ^{n+1}\) is absolutely continuous, the optimal transport map \(T_{\rho ^{n+1}\to \rho ^n}\)
+</p><!-- l. 3721 --><p class='indent'>    Assume we are in the smooth regime where \(\rho ^{n+1}\) is absolutely continuous, the optimal transport map \(T_{\rho ^{n+1}\to \rho ^n}\)
 exists, and the energy \(F\) has a smooth first variation \(\deldrho {F}\). Now we derive the Wasserstein gradient
 dynamics.
-</p><!-- l. 3688 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step I. </span><span class='underline'><span class='cmti-10x-x-109'>Wasserstein Euler-Lagrange Equation</span></span>: The Wasserstein gradient of \(F\) is \[ \gradw F(\rho ^{n+1}) = \nabla \!\left (\deldrho {F}(\rho ^{n+1})\right ), \] and the gradient of \(\frac 12 \W ^2(\cdot ,\rho ^n)\) at \(\rho ^{n+1}\)
+</p><!-- l. 3723 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step I. </span><span class='underline'><span class='cmti-10x-x-109'>Wasserstein Euler-Lagrange Equation</span></span>: The Wasserstein gradient of \(F\) is \[ \gradw F(\rho ^{n+1}) = \nabla \!\left (\deldrho {F}(\rho ^{n+1})\right ), \] and the gradient of \(\frac 12 \W ^2(\cdot ,\rho ^n)\) at \(\rho ^{n+1}\)
 is \[ \id - T_{\rho ^{n+1}\to \rho ^n}. \] Therefore the first-order optimality condition for (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>) becomes <a class="eq-target" id="eq-eq-EL-W-5-57"></a>\begin {equation}  0 = \gradw F(\rho ^{n+1}) + \frac {1}{\tau }\bigl (\id - T_{\rho ^{n+1}\to \rho ^n}\bigr ). \tag {5.57} \label {eq:EL-W}  \end {equation}<a id='x25-38001r11'></a> Equivalently, <a class="eq-target" id="eq-eq-discrete-velocity1-5-58"></a>\begin {equation}  \frac {1}{\tau }\bigl (T_{\rho ^{n+1}\to \rho ^n}-\id \bigr )=\gradw F(\rho ^{n+1}). \tag {5.58} \label {eq:discrete-velocity1}  \end {equation}<a id='x25-38002r12'></a> Using the scalar first
 variation, this can also be written as <a class="eq-target" id="eq-eq-discrete-velocity2-5-59"></a>\begin {equation}  \frac {1}{\tau }\bigl (\id -T_{\rho ^{n+1}\to \rho ^n}\bigr ) = -\nabla \!\left (\deldrho {F}(\rho ^{n+1})\right ). \tag {5.59} \label {eq:discrete-velocity2}  \end {equation}<a id='x25-38003r13'></a>
-</p><!-- l. 3713 --><p class='indent'>    The quantity <a class="eq-target" id="eq-eqn-forward_velocity-5-60"></a>\begin {align} \tag {5.60} \label {eqn:forward_velocity} \bv ^{n+1} := \frac {1}{\tau }\bigl (\id -T_{\rho ^{n+1}\to \rho ^n}\bigr )  \end {align}
-</p><!-- l. 3717 --><p class='indent'>    is the discrete forward velocity. Formula (<a class='eqref-fixed' href='#eq-eq-discrete-velocity2-5-59' title='eq:discrete-velocity2'>5.59</a>) says that it is exactly the negative Wasserstein gradient
+</p><!-- l. 3748 --><p class='indent'>    The quantity <a class="eq-target" id="eq-eqn-forward_velocity-5-60"></a>\begin {align} \tag {5.60} \label {eqn:forward_velocity} \bv ^{n+1} := \frac {1}{\tau }\bigl (\id -T_{\rho ^{n+1}\to \rho ^n}\bigr )  \end {align}
+</p><!-- l. 3752 --><p class='indent'>    is the discrete forward velocity. Formula (<a class='eqref-fixed' href='#eq-eq-discrete-velocity2-5-59' title='eq:discrete-velocity2'>5.59</a>) says that it is exactly the negative Wasserstein gradient
 of the energy at the new time level.
-</p><!-- l. 3720 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step II. </span><span class='underline'><span class='cmti-10x-x-109'>Weak Discrete Density Evolution Equation</span></span>: Because \((T_{\rho ^{n+1}\to \rho ^n})_{\#}\rho ^{n+1}=\rho ^n\), for every smooth test function \(\psi \) we have <a class="eq-target" id="eq-eq-pushforward-test-5-61"></a>\begin {equation}  \int _{\R ^d} \psi (y)\,\rho ^n(\dd \by ) = \int _{\R ^d} \psi \bigl (T_{\rho ^{n+1}\to \rho ^n}(x)\bigr )\,\rho ^{n+1}(\dd \bx ). \tag {5.61} \label {eq:pushforward-test}  \end {equation}<a id='x25-38004r14'></a>
+</p><!-- l. 3755 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step II. </span><span class='underline'><span class='cmti-10x-x-109'>Weak Discrete Density Evolution Equation</span></span>: Because \((T_{\rho ^{n+1}\to \rho ^n})_{\#}\rho ^{n+1}=\rho ^n\), for every smooth test function \(\psi \) we have <a class="eq-target" id="eq-eq-pushforward-test-5-61"></a>\begin {equation}  \int _{\R ^d} \psi (y)\,\rho ^n(\dd \by ) = \int _{\R ^d} \psi \bigl (T_{\rho ^{n+1}\to \rho ^n}(x)\bigr )\,\rho ^{n+1}(\dd \bx ). \tag {5.61} \label {eq:pushforward-test}  \end {equation}<a id='x25-38004r14'></a>
 Subtracting \(\int \psi \,\dd \rho ^{n+1}\) from both sides and dividing by \(\tau \) gives <a class="eq-target" id="eq-eq-weak-discrete-5-62"></a>\begin {equation}  \frac {1}{\tau }\left (\int \psi \,\dd \rho ^{n+1}-\int \psi \,\dd \rho ^n\right ) = \frac {1}{\tau }\int \Bigl (\psi (\bx )-\psi (T_{\rho ^{n+1}\to \rho ^n}(\bx ))\Bigr )\,\rho ^{n+1}(\dd \bx ). \tag {5.62} \label {eq:weak-discrete}  \end {equation}<a id='x25-38005r15'></a>
-</p><!-- l. 3735 --><p class='indent'>    Now use a first-order Taylor expansion: \[ \psi (T(\bx )) \approx \psi (\bx )+\nabla \psi (\bx )\cdot (T(\bx )-\bx ), \] where \(T=T_{\rho ^{n+1}\to \rho ^n}\). Then the right-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-5-62' title='eq:weak-discrete'>5.62</a>) becomes <a class="eq-target" id="eq-eq-taylor-step-5-63"></a>\begin {equation}  -\int _{\R ^d} \nabla \psi (\bx )\cdot \frac {T(\bx )-\bx }{\tau }\,\rho ^{n+1}(\dd \bx ). \tag {5.63} \label {eq:taylor-step}  \end {equation}<a id='x25-38006r16'></a> Using
+</p><!-- l. 3770 --><p class='indent'>    Now use a first-order Taylor expansion: \[ \psi (T(\bx )) \approx \psi (\bx )+\nabla \psi (\bx )\cdot (T(\bx )-\bx ), \] where \(T=T_{\rho ^{n+1}\to \rho ^n}\). Then the right-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-5-62' title='eq:weak-discrete'>5.62</a>) becomes <a class="eq-target" id="eq-eq-taylor-step-5-63"></a>\begin {equation}  -\int _{\R ^d} \nabla \psi (\bx )\cdot \frac {T(\bx )-\bx }{\tau }\,\rho ^{n+1}(\dd \bx ). \tag {5.63} \label {eq:taylor-step}  \end {equation}<a id='x25-38006r16'></a> Using
 (<a class='eqref-fixed' href='#eq-eq-discrete-velocity1-5-58' title='eq:discrete-velocity1'>5.58</a>), we obtain the discrete weak form <a class="eq-target" id="eq-eq-weak-discrete-3-5-64"></a>\begin {align}  \frac {1}{\tau }\left (\int \psi \,\dd \rho ^{n+1}-\int \psi \,\dd \rho ^n\right ) &amp;\approx -\int _{\R ^d} \nabla \psi (\bx )\cdot \gradw F(\rho ^{n+1})(\bx )\,\rho ^{n+1}(\dd \bx ). \notag \\ &amp;= -\int _{\R ^d} \nabla \psi (x)\cdot \nabla \!\left (\deldrho {F}(\rho ^{n+1})(x)\right )\,\rho ^{n+1}(\dd \bx ). \tag {5.64} \label {eq:weak-discrete-3}  \end {align}
-</p><!-- l. 3754 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step III. </span><span class='underline'><span class='cmti-10x-x-109'>Pass the Limit</span></span>: If \(\rho ^{n+1}\approx \rho (t+\tau )\) and \(\rho ^n\approx \rho (t)\), then as \(\tau \to 0\) the left-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-3-5-64' title='eq:weak-discrete-3'>5.64</a>) converges formally to \[ \frac {\dd }{\dd t}\int _{\R ^d} \psi (x)\,\rho _t(\dd \bx ). \] Hence the
+</p><!-- l. 3789 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step III. </span><span class='underline'><span class='cmti-10x-x-109'>Pass the Limit</span></span>: If \(\rho ^{n+1}\approx \rho (t+\tau )\) and \(\rho ^n\approx \rho (t)\), then as \(\tau \to 0\) the left-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-3-5-64' title='eq:weak-discrete-3'>5.64</a>) converges formally to \[ \frac {\dd }{\dd t}\int _{\R ^d} \psi (x)\,\rho _t(\dd \bx ). \] Hence the
 limiting weak equation is <a class="eq-target" id="eq-eq-weak-limit-5-65"></a>\begin {equation}  \frac {\dd }{\dd t}\int _{\R ^d} \psi (\bx )\,\rho _t(\dd \bx ) = -\int _{\R ^d} \nabla \psi (\bx )\cdot \nabla \!\left (\deldrho {F}(\rho _t)\right )\,\rho _t(\dd \bx ) = \int _{\R ^d} \psi (\bx ) \nabla \cdot \left (\rho _t \nabla \!\left (\deldrho {F}(\rho _t)\right )\right )\, \dd \bx \tag {5.65} \label {eq:weak-limit}  \end {equation}<a id='x25-38007r17'></a> This is exactly the weak form of the continuity equation <a class="eq-target" id="eq-eq-CE-GF-5-66"></a>\begin {equation}  \partial _t\rho _t + \nabla \cdot (\rho _t \bv _t)=0, \qquad \bv _t = -\gradw F(\rho _t). \tag {5.66} \label {eq:CE-GF}  \end {equation}<a id='x25-38008r18'></a> Since \(\gradw F(\rho _t)=\nabla \bigl (\deldrho {F}(\rho _t)\bigr )\), the PDE becomes
 <a class="eq-target" id="eq-eq-GF-PDE-5-67"></a>\begin {align}  \boxed { \partial _t\rho _t = \nabla \cdot \left (\rho _t\,\nabla \!\left (\deldrho {F}(\rho _t)\right )\right ). } \tag {5.67} \label {eq:GF-PDE}  \end {align}
-</p><!-- l. 3785 --><p class='indent'>    In summary, the JKO step is an implicit Euler minimization in the Wasserstein metric such
+</p><!-- l. 3820 --><p class='indent'>    In summary, the JKO step is an implicit Euler minimization in the Wasserstein metric such
 
 that
      </p><ol class='enumerate1'>
@@ -174,21 +174,21 @@ that
      the density.
      </li>
 <li class='enumerate' id='x25-38014x3'>Letting \(\tau \to 0\) yields the continuous Wasserstein gradient flow PDE (<a class='eqref-fixed' href='#eq-eq-GF-PDE-5-67' title='eq:GF-PDE'>5.67</a>).</li></ol>
-<!-- l. 3792 --><p class='indent'>    So the JKO scheme is not merely an optimization algorithm. It is the time-discretized variational form of
+<!-- l. 3827 --><p class='indent'>    So the JKO scheme is not merely an optimization algorithm. It is the time-discretized variational form of
 the PDE \[ \partial _t\rho _t = \nabla \cdot \left (\rho _t\,\nabla \!\left (\deldrho {F}(\rho _t)\right )\right ), \] which is the Wasserstein steepest descent flow of the energy \(F\).
 </p>
     <div class='newtheorem'>
-<!-- l. 3798 --><p class='noindent'><span class='head'>
+<!-- l. 3833 --><p class='noindent'><span class='head'>
 <a id='x25-38015r1'></a>
 <span class='cmbx-10x-x-109'>Summary 5.5.1 </span>(JKO scheme: a dictionary between discrete and continuous gradient flow)<span class='cmbx-10x-x-109'>.</span>  </span>\[ \begin {aligned} \text {JKO minimization} &amp;\Longrightarrow \text {discrete Euler--Lagrange condition}\\ &amp;\Longrightarrow \text {discrete velocity field}\\ &amp;\Longrightarrow \text {continuity equation}\\ &amp;\Longrightarrow \text {gradient flow PDE.} \end {aligned} \]
 <span class='cmti-10x-x-109'>In short, the optimal transport map in one JKO step encodes the discrete motion of mass, and in the
 small time-step limit this becomes the continuous Wasserstein gradient flow.</span>
 </p>
     </div>
-<!-- l. 3809 --><p class='indent'>
+<!-- l. 3844 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 3812 --><p class='noindent'><span class='head'>
+<!-- l. 3847 --><p class='noindent'><span class='head'>
 <a id='x25-38016r2'></a>
 <span class='cmbx-10x-x-109'>Remark 5.5.2.</span>  </span><span class='cmti-10x-x-109'>One point that may confuse the reader is the fact that </span>(<a class='eqref-fixed' href='#eq-eqn-forward_velocity-5-60' title='eqn:forward_velocity'>5.60</a>) <span class='cmti-10x-x-109'>is the forward velocity,
 rather than backward velocity. Let</span> \(T=T_{\rho ^{n+1}\to \rho ^n}\) <span class='cmti-10x-x-109'>such that</span> \(T_{\sharp }\rho ^{n+1} = \rho ^n\)<span class='cmti-10x-x-109'>. So</span> \(T(\bx )\) <span class='cmti-10x-x-109'>is the </span><span class='cmbx-10x-x-109'>old location </span><span class='cmti-10x-x-109'>of the particle that is currently
@@ -199,10 +199,10 @@ descent flow should do.</span>
 
 </p>
     </div>
-<!-- l. 3814 --><p class='indent'>
+<!-- l. 3849 --><p class='indent'>
 </p>
     <div class='revision'>
-<!-- l. 3817 --><p class='indent'>    <span class='cmbx-10x-x-109'>A scalar check on the implicit step. </span>For a centered Gaussian on the line with standard deviation \(s\), \(W_2^2=(s-s_n)^2\)
+<!-- l. 3852 --><p class='indent'>    <span class='cmbx-10x-x-109'>A scalar check on the implicit step. </span>For a centered Gaussian on the line with standard deviation \(s\), \(W_2^2=(s-s_n)^2\)
 relative to the previous Gaussian and the entropy is \(-\log s\) up to a constant. The next standard deviation satisfies \(s-s_n=\tau /s\),
 not \(\tau /s_n\). The distinction is most apparent for a narrow initial distribution.
 </p>
@@ -215,53 +215,52 @@ not \(\tau /s_n\). The distinction is most apparent for a narrow initial distrib
  
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
-<!-- l. 3827 --><p class='noindent'>
+<!-- l. 3862 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='jko-scheme-in-dynamical-form'><span class='titlemark'>5.5.2   </span> <a id='x25-390005.5.2'></a>JKO Scheme in Dynamical Form</h4>
-<!-- l. 3830 --><p class='noindent'>Using the Benamou-Brenier theorem, we can convert the JKO flow (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>) as a dynamical form, which is called
-dynamical JKO flow <span class='cite'>[<a href='Notesli2.html#Xcarrillo2022primal'>11</a>]</span>: <a class="eq-target" id="eq-eqn-JKO02-5-68"></a>\begin {equation} \tag {5.68} \label {eqn:JKO02} \begin {aligned} &amp; \min _{(\rho ,\mathbf {v})}\ \int _0^1\int _{\Omega } \rho \|\mathbf {v}\|^2 \ \dx \dt + 2\tau F[\rho (1,\cdot )], \\ \text {s.t.} \quad &amp; \partial _t\rho = -\nabla \cdot (\rho \mathbf {v}),\ \rho (0,\mathbf {x})=\rho _{\tau }^{(n)},\ \ \mathbf {v}\cdot \mathbf {n}|_{\partial \Omega } = 0. \end {aligned}  \end {equation}<a id='x25-39001r19'></a> Solving this dynamical JKO flow (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>) and set \(\rho _{\tau }^{(n+1)}:=\rho ^{\mathrm {opt}}(1,\cdot )\) yields the update of the JKO
-scheme (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>).
-</p><!-- l. 3839 --><p class='indent'>    Later in the lecture notes, we will develop primal-dual based numerical methods for the dynamical OT
+<!-- l. 3865 --><p class='noindent'>Using the Benamou-Brenier theorem, we can convert the JKO flow (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>) as a dynamical form, which is called
+dynamical JKO flow <span class='cite'>[<a href='Notesli2.html#Xcarrillo2022primal'>11</a>]</span>: <a class="eq-target" id="eq-eqn-JKO02-5-68"></a>\begin {equation} \tag {5.68} \label {eqn:JKO02} \begin {aligned} &amp; \min _{(\rho ,\mathbf {v})}\ \frac 12\int _0^1\int _{\Omega } \rho \|\mathbf {v}\|^2 \ \dx \dt + \tau F[\rho (1,\cdot )], \\ \text {s.t.} \quad &amp; \partial _t\rho = -\nabla \cdot (\rho \mathbf {v}),\ \rho (0,\mathbf {x})=\rho _{\tau }^{(n)},\ \ \mathbf {v}\cdot \mathbf {n}|_{\partial \Omega } = 0. \end {aligned}  \end {equation}<a id='x25-39001r19'></a> For fixed terminal density \(\eta \), minimizing the kinetic term gives \(\tfrac 12 W_2^2(\rho _\tau ^{(n)},\eta )\). Dividing the
+objective by \(\tau \) therefore recovers (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>). The update is \(\rho _\tau ^{(n+1)}=\rho ^{\mathrm {opt}}(1,\cdot )\).
+</p><!-- l. 3874 --><p class='indent'>    Later in the lecture notes, we will develop primal-dual based numerical methods for the dynamical OT
 (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT-5-5' title='eqn:dynamicalOT'>5.5</a>) and the dynamical JKO flow problem (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>).
-</p><!-- l. 3845 --><p class='noindent'>
+</p><!-- l. 3880 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='jko-scheme-in-finite-dimensional-case'><span class='titlemark'>5.5.3   </span> <a id='x25-400005.5.3'></a>JKO Scheme in Finite Dimensional Case</h4>
-<!-- l. 3847 --><p class='noindent'>Indeed, we also have a discrete version of the JKO flow that corresponds to dynamical JKO flow. Let \(f[\mathbf {p}]\) be a
+<!-- l. 3882 --><p class='noindent'>Indeed, we also have a discrete version of the JKO flow that corresponds to dynamical JKO flow. Let \(f[\mathbf {p}]\) be a
 discretization of \(F[\rho ]\), and use entropy regularized OT (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) to replace the original Wasserstein metric, then we
 have a entropy regularized discrete JKO flow: <a class="eq-target" id="eq-eqn-JKO_entropy-5-69"></a>\begin {align} \tag {5.69} \label {eqn:JKO_entropy} \mathbf {p}_{\tau }^{(n+1)} = \text {prox}_{\tau f}^{W_{\epsilon }}\left (\mathbf {p}_{\tau }^{(n)}\right ): = \underset {\mathbf {p}\in \Sigma _N}{\mathrm {argmin}} \ W_{\epsilon }(\mathbf {p},\mathbf {p}_{\tau }^{(n)}) + \tau f[\mathbf {p}].  \end {align}
-</p><!-- l. 3851 --><p class='indent'>    Here \(\mathbf {C} = (d(\mathbf {x}_i,\mathbf {y}_j)^2)_{ij}\) so that \(L_{\mathbf {C}}^{\epsilon }\) is an approximation of \(W_2^2\). However, in broader applications, cost matrix \(\mathbf {C}\) can be of other
-forms. The update \(\mathbf {p}_{\tau }^{(n)} \to \mathbf {p}_{\tau }^{(n+1)}\) in (<a class='eqref-fixed' href='#eq-eqn-JKO_entropy-5-69' title='eqn:JKO_entropy'>5.69</a>) can be achieved by the following calculation:
+</p><!-- l. 3886 --><p class='indent'>    Here \(C_{ij}=\tfrac 12 d(\bx _i,\by _j)^2\). Thus \(W_\epsilon =L_{\mathbf C}^{\epsilon }\) denotes the regularized cost, which converges to \(\tfrac 12 W_2^2\) as \(\epsilon \downarrow 0\). The coefficient of \(f\) is \(\tau \), as in (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>). For
+a general cost matrix, the same calculation gives the following update.
 </p>
     <div class='newtheorem'>
-<!-- l. 3852 --><p class='noindent'><span class='head'>
+<!-- l. 3887 --><p class='noindent'><span class='head'>
 <a id='x25-40001r3'></a>
 <span class='cmbx-10x-x-109'>Lemma 5.5.3.</span>  </span><span class='cmti-10x-x-109'>The update of the discrete JKO scheme (</span><a class='eqref-fixed' href='#eq-eqn-JKO_entropy-5-69' title='eqn:JKO_entropy'>5.69</a><span class='cmti-10x-x-109'>) can be achieved by solving the following strictly
 
 convex optimization problem: </span><a class="eq-target" id="eq-eqn-discreteJKO_step1-5-70"></a>\begin {align} \tag {5.70} \label {eqn:discreteJKO_step1} \min _{\mathbf {P}} \ \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1}) + \iota _{\{\mathbf {P}:\mathbf {P}^{\mathrm {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}\}}(\mathbf {P}),  \end {align}
-</p><!-- l. 3857 --><p class='indent'>    <span class='cmti-10x-x-109'>and then with the optimal solution</span> \(\mathbf {P}^*\) <span class='cmti-10x-x-109'>calculated, we obtain</span> \(\mathbf {p}_{\tau }^{(n+1)}\) <span class='cmti-10x-x-109'>as </span>\begin {align}  \mathbf {p}_{\tau }^{(n+1)} = \mathbf {P}^*\mathbb {1}.  \tag {5.71} \end {align}
+</p><!-- l. 3892 --><p class='indent'>    <span class='cmti-10x-x-109'>and then with the optimal solution</span> \(\mathbf {P}^*\) <span class='cmti-10x-x-109'>calculated, we obtain</span> \(\mathbf {p}_{\tau }^{(n+1)}\) <span class='cmti-10x-x-109'>as </span>\begin {align}  \mathbf {p}_{\tau }^{(n+1)} = \mathbf {P}^*\mathbb {1}.  \tag {5.71} \end {align}
 </p>
     </div>
-<!-- l. 3861 --><p class='indent'>
+<!-- l. 3896 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 3864 --><p class='indent'>    <span class='head'>
+<!-- l. 3899 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>The entropic JKO flow is indeed a bilevel minimization problem: \begin {align*}  &amp;\min _{\mathbf {p}\in \Sigma _N} W_{\epsilon }(\mathbf {p},\mathbf {p}_{\tau }^{(n)}) + \tau f[\mathbf {p}] \\ =&amp; \min _{\mathbf {p}\in \Sigma _N} \min _{\mathbf {P}\in \mathbf {U}(\mathbf {p},\mathbf {p}_{\tau }^{(n)})} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {p}) \\ = &amp; \min _{\mathbf {P}\mathbb {1}=\mathbf {p},\ \mathbf {P}^{\text {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}} \min _{\mathbf {p}\in \Sigma _N} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {p}) \\ = &amp; \min _{\mathbf {P}\mathbb {1}=\mathbf {p},\ \mathbf {P}^{\text {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}} \min _{\mathbf {p}\in \Sigma _N} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1}).  \end {align*}
-</p><!-- l. 3871 --><p class='indent'>    In the last equation, the outer minimization is over feasible \(\mathbf {P}\) whose column sum is fixed as \(\mathbf {p}_{\tau }^{(n)}\), but the row
+</p><!-- l. 3906 --><p class='indent'>    In the last equation, the outer minimization is over feasible \(\mathbf {P}\) whose column sum is fixed as \(\mathbf {p}_{\tau }^{(n)}\), but the row
 sum is a probability vector \(\mathbf {p}\) which is the feasible point for the inner optimization. Therefore, it can be
 converted into \begin {align*}  \min _{\mathbf {P}} \ \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1}) + \iota _{\{\mathbf {P}:\mathbf {P}^{\text {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}\}}(\mathbf {P}),  \end {align*}
-</p><!-- l. 3875 --><p class='indent'>    namely, for fixed column sum \(\mathbf {P}^{\text {T}}\mathbb {1} = \mathbf {p}_{\tau }^{(n)}\), we minimize the quantity \(\langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1})\). Whoever \(\mathbf {P}\) minimizes this quantity, its row
+</p><!-- l. 3910 --><p class='indent'>    namely, for fixed column sum \(\mathbf {P}^{\text {T}}\mathbb {1} = \mathbf {p}_{\tau }^{(n)}\), we minimize the quantity \(\langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1})\). Whoever \(\mathbf {P}\) minimizes this quantity, its row
 sum gives the optimal \(\mathbf {p}\).                                                                                                    □
 </p>
     </div>
-<!-- l. 3878 --><p class='indent'>    Comparing (<a class='eqref-fixed' href='#eq-eqn-discreteJKO_step1-5-70' title='eqn:discreteJKO_step1'>5.70</a>) to the dynamical JKO update (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>), one notes that they are very similar with each
+<!-- l. 3913 --><p class='indent'>    Comparing (<a class='eqref-fixed' href='#eq-eqn-discreteJKO_step1-5-70' title='eqn:discreteJKO_step1'>5.70</a>) to the dynamical JKO update (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>), one notes that they are very similar with each
 other.
 </p>
     <div class='revision'>
-<!-- l. 3881 --><p class='indent'>    <span class='cmbx-10x-x-109'>A two-site computation. </span>Let \(f(p)=\langle V,p\rangle \), \(V=(0,1)^T\), let the off-diagonal costs be one and the diagonal costs zero. For the
-objective in (<a class='eqref-fixed' href='#eq-eqn-discreteJKO_step1-5-70' title='eqn:discreteJKO_step1'>5.70</a>), the columns now decouple. With \(q=p_\tau ^{(n)}\), \[ P_{ij}=q_j\frac {\exp (-(C_{ij}+\tau V_i)/\epsilon )} {\sum _k\exp (-(C_{kj}+\tau V_k)/\epsilon )}. \] Consequently \(p^{(n+1)}=P\mathbf 1\). For a small but positive \(\epsilon \) and \(\tau &lt;1\), the
-transfer between the two sites is small. Setting \(\epsilon =0\) before iterating would make a particle at the
-second site stay there, since the per-step reduction of potential energy is smaller than the cost of
-moving.
+<!-- l. 3916 --><p class='indent'>    <span class='cmbx-10x-x-109'>A two-site computation. </span>Let \(f(p)=\langle V,p\rangle \), \(V=(0,1)^T\) and take the sites \(0\) and \(1\). Then \(C_{12}=C_{21}=1/2\) and \(C_{11}=C_{22}=0\). For the objective in (<a class='eqref-fixed' href='#eq-eqn-discreteJKO_step1-5-70' title='eqn:discreteJKO_step1'>5.70</a>), the
+columns now decouple. With \(q=p_\tau ^{(n)}\), \[ P_{ij}=q_j\frac {\exp (-(C_{ij}+\tau V_i)/\epsilon )} {\sum _k\exp (-(C_{kj}+\tau V_k)/\epsilon )}. \] Consequently \(p^{(n+1)}=P\mathbf 1\). For a particle at the second site, staying costs \(\tau \) and moving to
+the first site costs \(1/2\). Thus for \(\epsilon =0\) it stays when \(\tau &lt;1/2\) and moves when \(\tau &gt;1/2\). For \(\epsilon &gt;0\) the fraction moving to the first site is
+\(1/(1+\exp ((1/2-\tau )/\epsilon ))\).
 </p>
     <figure class="lab" data-plot="discrete">
  <figcaption><strong></strong><span></span></figcaption>
@@ -273,8 +272,8 @@ moving.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 3909 -->
-<!-- l. 3909 -->
+    <!-- l. 3944 -->
+<!-- l. 3944 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse17.html">Previous</a>
         <a class="next-link" href="Notesch6.html">Next</a>

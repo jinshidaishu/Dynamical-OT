@@ -135,63 +135,63 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 2591 -->
+      <!-- l. 2608 -->
     <h3 class='sectionHead' id='straight-trajectories'><span class='titlemark'>5.2   </span> <a id='x22-280005.2'></a>Dynamical OT Induces Straight Trajectories</h3>
-<!-- l. 2593 --><p class='noindent'>In this section, we discuss in more detail the relations between dynamical OT and static OT.
-</p><!-- l. 2595 --><p class='indent'>    We first recall the displacement interpolation induced by the static balanced optimal transport problem.
-Let \(\mu ,\nu \in \mathcal {P}_2(\Omega )\), and consider the quadratic cost \begin {align*}  c(\mathbf {x}_0,\mathbf {x}_1)=\|\mathbf {x}_1-\mathbf {x}_0\|_2^2.  \end {align*}
-</p><!-- l. 2599 --><p class='indent'>    For \(t\in [0,1]\), define the interpolation map on pairs of points by <a class="eq-target" id="eq-eqn-linear_interpolation_map-5-7"></a>\begin {align} \tag {5.7} \label {eqn:linear_interpolation_map} \mathbf {e}_t(\mathbf {x}_0,\mathbf {x}_1)=(1-t)\mathbf {x}_0+t\mathbf {x}_1.  \end {align}
-</p><!-- l. 2603 --><p class='indent'>    This map moves a point \(\mathbf {x}_0\) to a point \(\mathbf {x}_1\) along the constant-speed straight line segment joining
+<!-- l. 2610 --><p class='noindent'>In this section, we discuss in more detail the relations between dynamical OT and static OT.
+</p><!-- l. 2612 --><p class='indent'>    We first recall the displacement interpolation induced by the static balanced optimal transport problem.
+Let \(\mu ,\nu \in \mathcal {P}_2(\Omega )\), and consider the quadratic cost \begin {align*}  c(\mathbf {x}_0,\mathbf {x}_1)=\frac 12\|\mathbf {x}_1-\mathbf {x}_0\|_2^2.  \end {align*}
+</p><!-- l. 2616 --><p class='indent'>    For \(t\in [0,1]\), define the interpolation map on pairs of points by <a class="eq-target" id="eq-eqn-linear_interpolation_map-5-7"></a>\begin {align} \tag {5.7} \label {eqn:linear_interpolation_map} \mathbf {e}_t(\mathbf {x}_0,\mathbf {x}_1)=(1-t)\mathbf {x}_0+t\mathbf {x}_1.  \end {align}
+</p><!-- l. 2620 --><p class='indent'>    This map moves a point \(\mathbf {x}_0\) to a point \(\mathbf {x}_1\) along the constant-speed straight line segment joining
 them.
 </p>
     <div class='newtheorem'>
-<!-- l. 2605 --><p class='noindent'><span class='head'>
+<!-- l. 2622 --><p class='noindent'><span class='head'>
 <a id='x22-28001r1'></a>
 <span class='cmbx-10x-x-109'>Proposition 5.2.1 </span>(Displacement interpolation: Kantorovich form)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>Let </span>\(\pi ^*\in \Pi (\mu ,\nu )\) <span class='cmti-10x-x-109'>be an optimal coupling for the
 quadratic cost. Then the curve </span><a class="eq-target" id="eq-eqn-displacement_interpolation_kantorovich-5-8"></a>\begin {align} \tag {5.8} \label {eqn:displacement_interpolation_kantorovich} \rho _t=(\mathbf {e}_t)_\sharp \pi ^*, \qquad 0\le t\le 1,  \end {align}
-</p><!-- l. 2610 --><p class='indent'>    <span class='cmti-10x-x-109'>is a constant-speed </span>\(W_2\)<span class='cmti-10x-x-109'>-geodesic connecting </span>\(\mu \) <span class='cmti-10x-x-109'>and </span>\(\nu \)<span class='cmti-10x-x-109'>. Equivalently, for any test function </span>\(\psi \)<span class='cmti-10x-x-109'>, </span><a class="eq-target" id="eq-eqn-displacement_interpolation_weak-5-9"></a>\begin {align} \tag {5.9} \label {eqn:displacement_interpolation_weak} \int _{\Omega }\psi (\mathbf {x})\,\mathrm {d}\rho _t(\mathbf {x}) =\int _{\Omega \times \Omega } \psi \big ((1-t)\mathbf {x}_0+t\mathbf {x}_1\big )\,\mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1).  \end {align}
+</p><!-- l. 2627 --><p class='indent'>    <span class='cmti-10x-x-109'>is a constant-speed </span>\(W_2\)<span class='cmti-10x-x-109'>-geodesic connecting </span>\(\mu \) <span class='cmti-10x-x-109'>and </span>\(\nu \)<span class='cmti-10x-x-109'>. Equivalently, for any test function </span>\(\psi \)<span class='cmti-10x-x-109'>, </span><a class="eq-target" id="eq-eqn-displacement_interpolation_weak-5-9"></a>\begin {align} \tag {5.9} \label {eqn:displacement_interpolation_weak} \int _{\Omega }\psi (\mathbf {x})\,\mathrm {d}\rho _t(\mathbf {x}) =\int _{\Omega \times \Omega } \psi \big ((1-t)\mathbf {x}_0+t\mathbf {x}_1\big )\,\mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1).  \end {align}
 </p>
     </div>
-<!-- l. 2616 --><p class='indent'>
+<!-- l. 2633 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 2619 --><p class='indent'>    <span class='head'>
+<!-- l. 2636 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>The formula is simply the push-forward definition of \((\mathbf {e}_t)_\sharp \pi ^*\). The endpoint conditions follow from the two
-marginals of \(\pi ^*\): since \(\mathbf {e}_0(\mathbf {x}_0,\mathbf {x}_1)=\mathbf {x}_0\) and \(\mathbf {e}_1(\mathbf {x}_0,\mathbf {x}_1)=\mathbf {x}_1\), we have \(\rho _0=\mu \) and \(\rho _1=\nu \). The optimality of \(\pi ^*\) gives \begin {align*}  W_2^2(\mu ,\nu )=\int _{\Omega \times \Omega }\|\mathbf {x}_1-\mathbf {x}_0\|_2^2\,\mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1),  \end {align*}
-</p><!-- l. 2623 --><p class='indent'>    and the path \(t\mapsto \mathbf {e}_t(\mathbf {x}_0,\mathbf {x}_1)\) has constant speed \(\|\mathbf {x}_1-\mathbf {x}_0\|_2\). Hence the induced curve has length equal to \(W_2(\mu ,\nu )\), and therefore it is a
-constant-speed Wasserstein geodesic.                                                                                   □
+marginals of \(\pi ^*\): since \(\mathbf {e}_0(\mathbf {x}_0,\mathbf {x}_1)=\mathbf {x}_0\) and \(\mathbf {e}_1(\mathbf {x}_0,\mathbf {x}_1)=\mathbf {x}_1\), we have \(\rho _0=\mu \) and \(\rho _1=\nu \). The optimality of \(\pi ^*\) gives \begin {align*}  \frac 12 W_2^2(\mu ,\nu )=\frac 12\int _{\Omega \times \Omega }\|\mathbf {x}_1-\mathbf {x}_0\|_2^2\,\mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1),  \end {align*}
+</p><!-- l. 2640 --><p class='indent'>    and \((\mathbf e_s,\mathbf e_t)_\sharp \pi ^*\) couples \(\rho _s\) and \(\rho _t\). Its cost is \(\tfrac 12(t-s)^2 W_2^2(\mu ,\nu )\). Thus \(W_2(\rho _s,\rho _t)\leq (t-s)W_2(\mu ,\nu )\) for \(0\leq s\leq t\leq 1\). Applying the triangle inequality to \(\mu ,\rho _s,\rho _t,\nu \) shows that equality must
+hold on each subinterval.                                                                                                  □
 
 </p>
     </div>
-<!-- l. 2626 --><p class='indent'>    Another way to understand this result is the following. Write \(\rho _0=\mu \) and \(\rho _1=\nu \), and let \(\pi ^*\) be an optimal coupling
+<!-- l. 2643 --><p class='indent'>    Another way to understand this result is the following. Write \(\rho _0=\mu \) and \(\rho _1=\nu \), and let \(\pi ^*\) be an optimal coupling
 between \(\rho _0\) and \(\rho _1\). Each infinitesimal mass element \(\mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1)\) is transported from \(\mathbf {x}_0\) to \(\mathbf {x}_1\). For the quadratic
 transport cost, the least-energy path between these two points is the constant-speed straight line
 \begin {align*}  \mathbf {X}_t(\mathbf {x}_0,\mathbf {x}_1)=(1-t)\mathbf {x}_0+t\mathbf {x}_1.  \end {align*}
-</p><!-- l. 2630 --><p class='indent'>    Therefore, at time \(t\), the mass \(\mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1)\) is located at \(\mathbf {X}_t(\mathbf {x}_0,\mathbf {x}_1)\). Summing over all pairs gives \begin {align*}  \rho _t=\int _{\Omega \times \Omega } \delta _{(1-t)\mathbf {x}_0+t\mathbf {x}_1}\, \mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1).  \end {align*}
-</p><!-- l. 2636 --><p class='indent'>    In the discrete case, if \begin {align*}  \pi ^*=\sum _{i,j}\pi _{ij}\delta _{(\mathbf {x}_i,\mathbf {y}_j)},  \end {align*}
-</p><!-- l. 2640 --><p class='indent'>    then \begin {align*}  \rho _t=\sum _{i,j}\pi _{ij}\delta _{(1-t)\mathbf {x}_i+t\mathbf {y}_j}.  \end {align*}
-</p><!-- l. 2644 --><p class='indent'>    Thus each mass packet \(\pi _{ij}\) moves from \(\mathbf {x}_i\) to \(\mathbf {y}_j\) along a straight line.
+</p><!-- l. 2647 --><p class='indent'>    Therefore, at time \(t\), the mass \(\mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1)\) is located at \(\mathbf {X}_t(\mathbf {x}_0,\mathbf {x}_1)\). Summing over all pairs gives \begin {align*}  \rho _t=\int _{\Omega \times \Omega } \delta _{(1-t)\mathbf {x}_0+t\mathbf {x}_1}\, \mathrm {d}\pi ^*(\mathbf {x}_0,\mathbf {x}_1).  \end {align*}
+</p><!-- l. 2653 --><p class='indent'>    In the discrete case, if \begin {align*}  \pi ^*=\sum _{i,j}\pi _{ij}\delta _{(\mathbf {x}_i,\mathbf {y}_j)},  \end {align*}
+</p><!-- l. 2657 --><p class='indent'>    then \begin {align*}  \rho _t=\sum _{i,j}\pi _{ij}\delta _{(1-t)\mathbf {x}_i+t\mathbf {y}_j}.  \end {align*}
+</p><!-- l. 2661 --><p class='indent'>    Thus each mass packet \(\pi _{ij}\) moves from \(\mathbf {x}_i\) to \(\mathbf {y}_j\) along a straight line.
 </p>
     <div class='newtheorem'>
-<!-- l. 2646 --><p class='noindent'><span class='head'>
+<!-- l. 2663 --><p class='noindent'><span class='head'>
 <a id='x22-28002r2'></a>
 <span class='cmbx-10x-x-109'>Corollary 5.2.2 </span>(Displacement interpolation: Monge form)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>Assume that an optimal transport map </span>\(\mathbf {T}^*: \Omega \rightarrow \Omega \) <span class='cmti-10x-x-109'>exists,
 namely </span>\(\mathbf {T}^*_\sharp \mu =\nu \)<span class='cmti-10x-x-109'>, and that the optimal coupling is concentrated on its graph: </span>\begin {align*}  \pi ^*=(\id ,\mathbf {T}^*)_\sharp \mu .  \end {align*}
-</p><!-- l. 2651 --><p class='indent'>    <span class='cmti-10x-x-109'>Then the displacement interpolation in Proposition </span><a href='#x22-28001r1'><span class='cmti-10x-x-109'>5.2.1</span><!-- tex4ht:ref: prop:displacement_interpolation_kantorovich  --></a> <span class='cmti-10x-x-109'>becomes </span><a class="eq-target" id="eq-eqn-displacement_interpolation_monge-5-10"></a>\begin {align} \tag {5.10} \label {eqn:displacement_interpolation_monge} \rho _t=\big ((1-t)\id +t\mathbf {T}^*\big )_\sharp \mu .  \end {align}
-</p><!-- l. 2655 --><p class='indent'>    <span class='cmti-10x-x-109'>Equivalently, each particle initially located at </span>\(\mathbf {x}\) <span class='cmti-10x-x-109'>follows </span><a class="eq-target" id="eq-eqn-displacement_interpolation_particle-5-11"></a>\begin {align} \tag {5.11} \label {eqn:displacement_interpolation_particle} \mathbf {X}_t(\mathbf {x})=(1-t)\mathbf {x}+t\mathbf {T}^*(\mathbf {x}), \qquad \dot {\mathbf {X}}_t(\mathbf {x})=\mathbf {T}^*(\mathbf {x})-\mathbf {x}.  \end {align}
+</p><!-- l. 2668 --><p class='indent'>    <span class='cmti-10x-x-109'>Then the displacement interpolation in Proposition </span><a href='#x22-28001r1'><span class='cmti-10x-x-109'>5.2.1</span><!-- tex4ht:ref: prop:displacement_interpolation_kantorovich  --></a> <span class='cmti-10x-x-109'>becomes </span><a class="eq-target" id="eq-eqn-displacement_interpolation_monge-5-10"></a>\begin {align} \tag {5.10} \label {eqn:displacement_interpolation_monge} \rho _t=\big ((1-t)\id +t\mathbf {T}^*\big )_\sharp \mu .  \end {align}
+</p><!-- l. 2672 --><p class='indent'>    <span class='cmti-10x-x-109'>Equivalently, each particle initially located at </span>\(\mathbf {x}\) <span class='cmti-10x-x-109'>follows </span><a class="eq-target" id="eq-eqn-displacement_interpolation_particle-5-11"></a>\begin {align} \tag {5.11} \label {eqn:displacement_interpolation_particle} \mathbf {X}_t(\mathbf {x})=(1-t)\mathbf {x}+t\mathbf {T}^*(\mathbf {x}), \qquad \dot {\mathbf {X}}_t(\mathbf {x})=\mathbf {T}^*(\mathbf {x})-\mathbf {x}.  \end {align}
 </p>
     </div>
-<!-- l. 2661 --><p class='indent'>
+<!-- l. 2678 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 2664 --><p class='indent'>    <span class='head'>
+<!-- l. 2681 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>Substitute \(\pi ^*=(\id ,\mathbf {T}^*)_\sharp \mu \) into the Kantorovich displacement interpolation formula. Then \begin {align*}  (\mathbf {e}_t)_\sharp \pi ^* =\big (\mathbf {e}_t\circ (\id ,\mathbf {T}^*)\big )_\sharp \mu =\big ((1-t)\id +t\mathbf {T}^*\big )_\sharp \mu ,  \end {align*}
-</p><!-- l. 2670 --><p class='indent'>    which proves the Monge displacement interpolation formula. The particle formula follows directly from
+</p><!-- l. 2687 --><p class='indent'>    which proves the Monge displacement interpolation formula. The particle formula follows directly from
 the definition of the map \((1-t)\id +t\mathbf {T}^*\).                                                                                                □
 </p>
     </div>
     <div class='newtheorem'>
-<!-- l. 2673 --><p class='noindent'><span class='head'>
+<!-- l. 2690 --><p class='noindent'><span class='head'>
 <a id='x22-28003r3'></a>
 
 <span class='cmbx-10x-x-109'>Remark 5.2.3.</span>  </span><span class='cmti-10x-x-109'>The Kantorovich formula is the general one: it allows the optimal plan to split mass.
@@ -200,10 +200,10 @@ total mass is conserved and the interpolation describes the balanced </span>\(W_
 formulation gives the Eulerian description of the same curve through the continuity equation.</span>
 </p>
     </div>
-<!-- l. 2675 --><p class='indent'>
+<!-- l. 2692 --><p class='indent'>
 </p>
     <div class='revision'>
-<!-- l. 2678 --><p class='indent'>    <span class='cmbx-10x-x-109'>A comparison. </span>For \(\rho _0=\delta _{-1}\) and \(\rho _1=\delta _1\) the linear interpolation of the measures gives \((1-t)\delta _{-1}+t\delta _1\). The displacement
+<!-- l. 2695 --><p class='indent'>    <span class='cmbx-10x-x-109'>A comparison. </span>For \(\rho _0=\delta _{-1}\) and \(\rho _1=\delta _1\) the linear interpolation of the measures gives \((1-t)\delta _{-1}+t\delta _1\). The displacement
 interpolation gives \(\delta _{2t-1}\). Both have the same mean at every \(t\). However, their variances are \(4t(1-t)\) and zero, respectively.
 The mean alone cannot tell us whether a particle was transported.
 </p>
@@ -216,66 +216,72 @@ The mean alone cannot tell us whether a particle was transported.
  
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
-<!-- l. 2683 --><p class='indent'>    We next show that the Benamou-Brenier OT formulation (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT02-5-3' title='eqn:dynamicalOT02'>5.3</a>) can be reformulated as a convex problem
-with linear constraint as follows <a class="eq-target" id="eq-eqn-dynamicalOT03-5-12"></a>\begin {align} \tag {5.12} \label {eqn:dynamicalOT03} C_{\mathrm {BB}}(\mu ,\nu ) = &amp;\min _{(\rho _t,\mathbf {m}_t)\in \mathcal {C}_{\mathrm {BB}}}\ A[\rho _t, \mathbf {m}_t] = \int _0^1\int _{\Omega } J(\rho _t, \mathbf {m}_t) \ \dx \dt ,  \end {align}
-</p><!-- l. 2687 --><p class='indent'>    with linearly constrained feasible set \begin {align}  \mathcal {C}_{\mathrm {BB}}(\mu ,\nu ) : = \left \{ (\rho _t,\mathbf {m}_t) |\ \partial _t\rho _t + \nabla \cdot \mathbf {m}_t = 0,\ \rho (0,\mathbf {x})=\mu ,\ \rho (1,\mathbf {x})=\nu ,\ \mathbf {m}\cdot \mathbf {n}|_{\partial \Omega } = 0 \right \}.  \tag {5.13} \end {align}
-</p><!-- l. 2691 --><p class='indent'>    Here \(J\) is the lower semi-continuous convex function <a class="eq-target" id="eq-eqn-J_definition02-5-14"></a>\begin {align} \tag {5.14} \label {eqn:J_definition02} J(\rho _t,\mathbf {m}_t) = \begin {cases} \rho _t^{-1}\|\mathbf {m}_t\|_2^2 \quad &amp;\text {if\ } \rho &gt;0, \\ 0 \quad &amp;\text {if\ } (\rho _t, \mathbf {m}_t) = (0,0), \\ +\infty , \quad &amp; \text {otherwise}. \end {cases}  \end {align}
-</p><!-- l. 2700 --><p class='indent'>    Here we employ a slight abuse of notation with \(A[\rho _t,\mathbf {m}_t]\) and \(\mathcal {C}(\mu ,\nu )\). This rewrite is crucial for the numerical treatment
+<!-- l. 2700 --><p class='indent'>    We next show that the Benamou-Brenier OT formulation (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT02-5-3' title='eqn:dynamicalOT02'>5.3</a>) can be reformulated as a convex problem
+with linear constraint as follows <a class="eq-target" id="eq-eqn-dynamicalOT03-5-12"></a>\begin {align} \tag {5.12} \label {eqn:dynamicalOT03} C_{\mathrm {BB}}(\mu ,\nu )&amp;=\inf _{(\rho ,\mathbf m)\in \mathcal C_{\mathrm {BB}}(\mu ,\nu )} A[\rho ,\mathbf m],\qquad A[\rho ,\mathbf m]:=\int _0^1\int _\Omega J(\rho _t,\mathbf m_t)\,\dx \dt ,  \end {align}
+</p><!-- l. 2705 --><p class='indent'>    with linearly constrained feasible set \begin {align}  \mathcal {C}_{\mathrm {BB}}(\mu ,\nu ) : = \left \{ (\rho _t,\mathbf {m}_t) |\ \partial _t\rho _t + \nabla \cdot \mathbf {m}_t = 0,\ \rho (0,\mathbf {x})=\mu ,\ \rho (1,\mathbf {x})=\nu ,\ \mathbf {m}\cdot \mathbf {n}|_{\partial \Omega } = 0 \right \}.  \tag {5.13} \end {align}
+</p><!-- l. 2709 --><p class='indent'>    Here \(J\) is the lower semi-continuous convex function <a class="eq-target" id="eq-eqn-J_definition02-5-14"></a>\begin {align} \tag {5.14} \label {eqn:J_definition02} J(\rho _t,\mathbf {m}_t) = \begin {cases} \dfrac {\|\mathbf m_t\|_2^2}{2\rho _t} &amp;\text {if } \rho _t&gt;0, \\ 0 \quad &amp;\text {if\ } (\rho _t, \mathbf {m}_t) = (0,0), \\ +\infty , \quad &amp; \text {otherwise}. \end {cases}  \end {align}
+</p><!-- l. 2718 --><p class='indent'>    Here we employ a slight abuse of notation with \(A[\rho _t,\mathbf {m}_t]\) and \(\mathcal {C}(\mu ,\nu )\). This rewrite is crucial for the numerical treatment
 for the Benamou-Brenier OT (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT02-5-3' title='eqn:dynamicalOT02'>5.3</a>). Besides, it is also the key for proving the existence of the minimizers for
 Benamou-Brenier.
-</p><!-- l. 2702 --><p class='indent'>    Now we can present the dual formulation for the Benamou-Brenier problem.
+</p><!-- l. 2720 --><p class='indent'>    Now we can present the dual formulation for the Benamou-Brenier problem.
 </p>
     <div class='newtheorem'>
-<!-- l. 2704 --><p class='noindent'><span class='head'>
+<!-- l. 2722 --><p class='noindent'><span class='head'>
 <a id='x22-28004r4'></a>
-<span class='cmbx-10x-x-109'>Proposition 5.2.4 </span>(Dual form of Benamou-Brenier)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The minimizer</span> \((\rho ,\mathbf {v})\) <span class='cmti-10x-x-109'>of the Benamou-Brenier dynamical
-OT</span> (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT02-5-3' title='eqn:dynamicalOT02'>5.3</a>) <span class='cmti-10x-x-109'>satisfies </span>\begin {align*}  \mathbf {v}(t,\mathbf {x}) = \nabla \Phi (t,\mathbf {x})  \end {align*}
-</p><!-- l. 2709 --><p class='indent'>    <span class='cmti-10x-x-109'>in which the dual variable</span> \(\Phi (t,\mathbf {x})\) <span class='cmti-10x-x-109'>is determined by </span><a class="eq-target" id="eq-eqn-BB_dualsystem-5-15"></a>\begin {align} \tag {5.15} \label {eqn:BB_dualsystem} \begin {cases} \partial _t\rho (t,\mathbf {x}) + \nabla \cdot (\rho (t,\mathbf {x})\nabla \Phi (t,\mathbf {x})) = 0, \\ \partial _t\Phi (t,\mathbf {x}) + \dfrac {1}{2}\|\nabla \Phi (t,\mathbf {x})\|_2^2 \le 0, \\ \rho (0,\mathbf {x}) = \mu , \quad \rho (1,\mathbf {x}) = \nu . \end {cases}  \end {align}
-</p><!-- l. 2717 --><p class='indent'>    <span class='cmti-10x-x-109'>If</span> \(\rho (t,\mathbf {x})&gt;0\)<span class='cmti-10x-x-109'>, then </span><a class="eq-target" id="eq-eqn-HJ02-5-16"></a>\begin {align} \tag {5.16} \label {eqn:HJ02} \partial _t\Phi (t,\mathbf {x}) + \frac {1}{2}\|\nabla \Phi (t,\mathbf {x})\|_2^2 = 0.  \end {align}
+<span class='cmbx-10x-x-109'>Proposition 5.2.4 </span>(Dual form of Benamou-Brenier)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>For the quadratic cost, the dual problem of</span>  (<a class='eqref-fixed' href='#eq-eqn-dynamicalOT03-5-12' title='eqn:dynamicalOT03'>5.12</a>) <span class='cmti-10x-x-109'>is </span>\[ \frac 12 W_2^2(\mu ,\nu ) =\sup _{\Phi }\left \{\int _\Omega \Phi (1,\bx )\,\dd \nu (\bx ) -\int _\Omega \Phi (0,\bx )\,\dd \mu (\bx ): \ \partial _t\Phi +\tfrac 12\|\nabla \Phi \|_2^2\leq 0\right \}. \]
+<span class='cmti-10x-x-109'>We give the formal optimality conditions, assuming sufficient regularity and attainment. On the support of
+the mass, the optimal velocity satisfies </span>\begin {align*}  \mathbf {v}(t,\mathbf {x}) = \nabla \Phi (t,\mathbf {x})  \end {align*}
+</p><!-- l. 2734 --><p class='indent'>    <span class='cmti-10x-x-109'>and the primal and dual variables satisfy </span><a class="eq-target" id="eq-eqn-BB_dualsystem-5-15"></a>\begin {align} \tag {5.15} \label {eqn:BB_dualsystem} \begin {cases} \partial _t\rho (t,\mathbf {x}) + \nabla \cdot (\rho (t,\mathbf {x})\nabla \Phi (t,\mathbf {x})) = 0, \\ \partial _t\Phi (t,\mathbf {x}) + \dfrac {1}{2}\|\nabla \Phi (t,\mathbf {x})\|_2^2 \le 0, \\ \rho (0,\mathbf {x}) = \mu , \quad \rho (1,\mathbf {x}) = \nu . \end {cases}  \end {align}
+</p><!-- l. 2742 --><p class='indent'>    <span class='cmti-10x-x-109'>If</span> \(\rho (t,\mathbf {x})&gt;0\)<span class='cmti-10x-x-109'>, then </span><a class="eq-target" id="eq-eqn-HJ02-5-16"></a>\begin {align} \tag {5.16} \label {eqn:HJ02} \partial _t\Phi (t,\mathbf {x}) + \frac {1}{2}\|\nabla \Phi (t,\mathbf {x})\|_2^2 = 0.  \end {align}
 </p>
     </div>
-<!-- l. 2721 --><p class='indent'>
+<!-- l. 2746 --><p class='indent'>
 
 </p>
     <div class='proof'>
-<!-- l. 2723 --><p class='indent'>    <span class='head'>
-<span class='cmti-10x-x-109'>Proof.</span> </span>The proof is straightforward. Taking \(2\Phi _t(\mathbf {x}) = 2\Phi (t,\mathbf {x})\) as the dual variable and considering the Lagrangian
-\begin {align*}  \mathcal {L}(\rho ,\mathbf {m};\Phi ) = \int _0^1\int _{\Omega } \rho _t^{-1}\|\mathbf {m}\|_2^2 + 2\Phi _t\Big (\partial _t\rho (t,\mathbf {x})+\nabla \cdot \mathbf {m}(t,\mathbf {x})\Big )\ \dx \dt .  \end {align*}
-</p><!-- l. 2727 --><p class='indent'>    By the conditions \begin {align*}  &amp;\frac {\delta \mathcal {L}}{\delta \rho }\ge 0 \Longrightarrow -\rho _t^{-2}\|\mathbf {m}\|_2^2 - 2\partial _t\Phi _t \ge 0 ; \\ &amp;\frac {\delta \mathcal {L}}{\delta \mathbf {m}}=0 \Longrightarrow -2\rho _t^{-1}\mathbf {m} -2 \nabla \Phi _t = 0; \\ &amp;\frac {\delta \mathcal {L}}{\delta \Phi }=0 \Longrightarrow \partial _t\rho (t,\mathbf {x})+\nabla \cdot \mathbf {m}(t,\mathbf {x}),  \end {align*}
-</p><!-- l. 2733 --><p class='indent'>    which recover the required system by using \(\nabla \Phi _t = \rho ^{-1}\mathbf {m} = \mathbf {v}\). If \(\rho _t &gt;0\) strictly, the Hamilton-Jacobi equation has equal
-sign.                                                                                                                             □
+<!-- l. 2748 --><p class='indent'>    <span class='head'>
+<span class='cmti-10x-x-109'>Proof.</span> </span>Let \(\Phi (t,\bx )\) be the Lagrange multiplier for the continuity equation. With the two endpoints prescribed, the
+Lagrangian is \[ \mathcal L(\rho ,\mathbf m;\Phi ) =\int _0^1\int _\Omega \left [J(\rho ,\mathbf m) +\Phi \big (\partial _t\rho +\nabla \cdot \mathbf m\big )\right ]\,\dx \dt . \] Integration by parts in time gives the two endpoint terms. The spatial boundary term vanishes
+since \(\mathbf m\cdot \mathbf n=0\). For \(\rho &gt;0\), completing the square gives \begin {align*}  \mathcal L(\rho ,\mathbf m;\Phi ) &amp;=\int _\Omega \Phi (1,\bx )\,\dd \nu (\bx )-\int _\Omega \Phi (0,\bx )\,\dd \mu (\bx )\\ &amp;\quad +\int _0^1\int _\Omega \left [ \frac {\|\mathbf m-\rho \nabla \Phi \|_2^2}{2\rho } -\rho \left (\partial _t\Phi +\frac 12\|\nabla \Phi \|_2^2\right ) \right ]\,\dx \dt .  \end {align*}
+</p><!-- l. 2763 --><p class='indent'>    At \(\rho =0\) the first term in brackets is interpreted as in (<a class='eqref-fixed' href='#eq-eqn-J_definition02-5-14' title='eqn:J_definition02'>5.14</a>). Minimizing in \(\mathbf m\) gives \(\mathbf m=\rho \nabla \Phi \). Equivalently,
+where \(\rho &gt;0\), the stationarity condition is \(\mathbf m/\rho -\nabla \Phi =0\). The factor \(1/2\) in \(J\) cancels the factor \(2\) from differentiating
+\(\|\mathbf m\|_2^2\).
+</p><!-- l. 2765 --><p class='indent'>    The infimum over \(\rho \geq 0\) is finite only if \(\partial _t\Phi +\tfrac 12\|\nabla \Phi \|_2^2\leq 0\). In this case the endpoint difference is a lower bound for the action.
+Equality requires both terms in brackets to vanish on the mass, giving (<a class='eqref-fixed' href='#eq-eqn-HJ02-5-16' title='eqn:HJ02'>5.16</a>). Variation in \(\Phi \) recovers
+the continuity equation. This yields the dual problem and the system (<a class='eqref-fixed' href='#eq-eqn-BB_dualsystem-5-15' title='eqn:BB_dualsystem'>5.15</a>) under the preceding
+assumptions.                                                                                                                  □
 </p>
     </div>
-<!-- l. 2737 --><p class='indent'>    Now we can provide an alternative derivation of the static Monge formulation from the Benamou-Brenier
+<!-- l. 2769 --><p class='indent'>    Now we can provide an alternative derivation of the static Monge formulation from the Benamou-Brenier
 (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT02-5-3' title='eqn:dynamicalOT02'>5.3</a>).
 </p>
     <div class='newtheorem'>
-<!-- l. 2738 --><p class='noindent'><span class='head'>
+<!-- l. 2770 --><p class='noindent'><span class='head'>
 <a id='x22-28005r5'></a>
-<span class='cmbx-10x-x-109'>Proposition 5.2.5.</span>  </span><span class='cmti-10x-x-109'>Given the following static Monge OT </span>\begin {align}  C_{\mathrm {M}}(\mu ,\nu ) : = \inf \left \{\int _{\Omega } \mu (\mathbf {x}) \|\mathbf {T}(\mathbf {x}) - \mathbf {x}\|_2^2 \ \dx \mid \mathbf {T}_\sharp \mu = \nu \right \},  \tag {5.17} \end {align}
-</p><!-- l. 2743 --><p class='indent'>    <span class='cmti-10x-x-109'>we have that </span>\begin {align*}  C_{\mathrm {M}}(\mu ,\nu ) = C_{\mathrm {BB}}(\mu ,\nu ).  \end {align*}
+<span class='cmbx-10x-x-109'>Proposition 5.2.5.</span>  </span><span class='cmti-10x-x-109'>Assume that</span> \(\mu \) <span class='cmti-10x-x-109'>is absolutely continuous. For the static Monge problem </span>\begin {align}  C_{\mathrm {M}}(\mu ,\nu ) : = \inf \left \{\frac 12\int _{\Omega } \mu (\mathbf {x}) \|\mathbf {T}(\mathbf {x}) - \mathbf {x}\|_2^2 \ \dx \mid \mathbf {T}_\sharp \mu = \nu \right \},  \tag {5.17} \end {align}
+</p><!-- l. 2775 --><p class='indent'>    <span class='cmti-10x-x-109'>we have that </span>\begin {align*}  C_{\mathrm {M}}(\mu ,\nu ) = C_{\mathrm {BB}}(\mu ,\nu ).  \end {align*}
 </p>
     </div>
-<!-- l. 2747 --><p class='indent'>
+<!-- l. 2779 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 2749 --><p class='indent'>    <span class='head'>
+<!-- l. 2781 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>Consider any (smooth) velocity field and its flow \((\mathbf {v}, \mathbf {X})\) satisfying <a class="eq-target" id="eq-eqn-dynamicalOT_velocity_flow02-5-18"></a>\begin {align} \tag {5.18} \label {eqn:dynamicalOT_velocity_flow02} \begin {cases} \dot {\mathbf {X}}(t, \mathbf {x}) = \mathbf {v}(t, \mathbf {X}(t, \mathbf {x})), \\ \mathbf {X}(0, \mathbf {x}) = \mathbf {x}, \end {cases}  \end {align}
-</p><!-- l. 2756 --><p class='indent'>    and define \(\rho (t,\mathbf {x}) := (\mathbf {X}_t)_{\sharp }\mu (\mathbf {x})\). By Lemma <a href='Notesse14.html#x21-27001r1'>5.1.1<!-- tex4ht:ref: lemma:continuity_eqn  --></a>, \((\rho ,\mathbf {v})\) satisfies the continuity equation (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-continuity-5-2' title='eqn:continuity'>5.2</a>). Then we have <a class="eq-target" id="eq-eqn-CM_CBB_temp-5-19"></a>\begin {align}  \int _0^1 \int _{\Omega } \rho (t,\mathbf {x}) \|\mathbf {v}(t,\mathbf {x})\|_2^2 \ \dx \dt &amp;= \int _0^1 \int _{\Omega } \rho (t,\mathbf {X}) \|\mathbf {v}(t,\mathbf {X})\|_2^2 \ \mathrm {d}\mathbf {X}\dt \nonumber \\ &amp;= \int _0^1 \int _{\Omega } \|\dot {\mathbf {X}}(t,\mathbf {x})\|_2^2 \ \rho (t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {d}\mathbf {x}\dt . \tag {5.19} \label {eqn:CM_CBB_temp}  \end {align}
-</p><!-- l. 2762 --><p class='indent'>    We next derive a differential equation for the quantity \(J(t,\mathbf {x}) = \rho (t,\mathbf {X}_t(\mathbf {x})) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}_t(\mathbf {x}))\). Note that \begin {align*}  \frac {\mathrm {d}}{\mathrm {d}t}J(t,\mathbf {x}) &amp; = \frac {\mathrm {d}}{\mathrm {d}t} \Big [ \rho (t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \Big ] \\ &amp; = \partial _t\rho (t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) + \nabla _{\mathbf {X}} \rho (t,\mathbf {X}) \frac {\mathrm {d}\mathbf {X}}{\mathrm {d}t} \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) + \rho (t,\mathbf {X}) \partial _t\Big [ \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \Big ] \\ &amp; = \Big ( \partial _t\rho + \nabla \rho \cdot \mathbf {v} + \rho \nabla \cdot \mathbf {v} \Big )(t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \\ &amp; = \Big ( \partial _t\rho + \nabla \cdot (\rho \mathbf {v}) \Big )(t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) = 0,  \end {align*}
-</p><!-- l. 2770 --><p class='indent'>    where the third equality is due to the Jacobi’s formula: \begin {align*}  \partial _t \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \frac {\mathrm {d}}{\mathrm {d}t}(\nabla _{\mathbf {x}}\mathbf {X}) \right ) = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \nabla _{\mathbf {x}}\frac {\mathrm {d}\mathbf {X}}{\mathrm {d}t} \right ) \\ &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \nabla _{\mathbf {x}}\mathbf {v}(t,\mathbf {X}) \right ) = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \nabla _{\mathbf {X}}\mathbf {v}(t,\mathbf {X}) \nabla _{\mathbf {x}}\mathbf {X} \right ) \\ &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( \nabla _{\mathbf {X}}\mathbf {v}(t,\mathbf {X}) \nabla _{\mathbf {x}}\mathbf {X} (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \right ) = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( \nabla _{\mathbf {X}}\mathbf {v}(t,\mathbf {X}) \right ) \\ &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \nabla _{\mathbf {X}}\cdot \mathbf {v}(t,\mathbf {X})  \end {align*}
 
-</p><!-- l. 2777 --><p class='indent'>    Therefore we have \( J(t,\mathbf {x}) = J(0,\mathbf {x}) = \rho (0,\mathbf {x}) = \mu (\mathbf {x}). \) When \(\mathbf {X}\) is the Lagrangian minimizer, the minimizer in Eulerian coordinates satisfies
+</p><!-- l. 2788 --><p class='indent'>    and define \(\rho (t,\mathbf {x}) := (\mathbf {X}_t)_{\sharp }\mu (\mathbf {x})\). By Lemma <a href='Notesse14.html#x21-27001r1'>5.1.1<!-- tex4ht:ref: lemma:continuity_eqn  --></a>, \((\rho ,\mathbf {v})\) satisfies the continuity equation (<a class='eqref-fixed' href='Notesse14.html#eq-eqn-continuity-5-2' title='eqn:continuity'>5.2</a>). Then we have <a class="eq-target" id="eq-eqn-CM_CBB_temp-5-19"></a>\begin {align}  \frac 12\int _0^1 \int _{\Omega } \rho (t,\mathbf {x}) \|\mathbf {v}(t,\mathbf {x})\|_2^2 \ \dx \dt &amp;= \frac 12\int _0^1 \int _{\Omega } \rho (t,\mathbf {X}) \|\mathbf {v}(t,\mathbf {X})\|_2^2 \ \mathrm {d}\mathbf {X}\dt \nonumber \\ &amp;= \frac 12\int _0^1 \int _{\Omega } \|\dot {\mathbf {X}}(t,\mathbf {x})\|_2^2 \ \rho (t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {d}\mathbf {x}\dt . \tag {5.19} \label {eqn:CM_CBB_temp}  \end {align}
+</p><!-- l. 2794 --><p class='indent'>    We next derive a differential equation for the quantity \(J(t,\mathbf {x}) = \rho (t,\mathbf {X}_t(\mathbf {x})) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}_t(\mathbf {x}))\). Note that \begin {align*}  \frac {\mathrm {d}}{\mathrm {d}t}J(t,\mathbf {x}) &amp; = \frac {\mathrm {d}}{\mathrm {d}t} \Big [ \rho (t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \Big ] \\ &amp; = \partial _t\rho (t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) + \nabla _{\mathbf {X}} \rho (t,\mathbf {X}) \frac {\mathrm {d}\mathbf {X}}{\mathrm {d}t} \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) + \rho (t,\mathbf {X}) \partial _t\Big [ \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \Big ] \\ &amp; = \Big ( \partial _t\rho + \nabla \rho \cdot \mathbf {v} + \rho \nabla \cdot \mathbf {v} \Big )(t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \\ &amp; = \Big ( \partial _t\rho + \nabla \cdot (\rho \mathbf {v}) \Big )(t,\mathbf {X}) \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) = 0,  \end {align*}
+</p><!-- l. 2802 --><p class='indent'>    where the third equality is due to the Jacobi’s formula: \begin {align*}  \partial _t \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \frac {\mathrm {d}}{\mathrm {d}t}(\nabla _{\mathbf {x}}\mathbf {X}) \right ) = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \nabla _{\mathbf {x}}\frac {\mathrm {d}\mathbf {X}}{\mathrm {d}t} \right ) \\ &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \nabla _{\mathbf {x}}\mathbf {v}(t,\mathbf {X}) \right ) = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \nabla _{\mathbf {X}}\mathbf {v}(t,\mathbf {X}) \nabla _{\mathbf {x}}\mathbf {X} \right ) \\ &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( \nabla _{\mathbf {X}}\mathbf {v}(t,\mathbf {X}) \nabla _{\mathbf {x}}\mathbf {X} (\nabla _{\mathbf {x}}\mathbf {X})^{-1} \right ) = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \mathrm {tr}\left ( \nabla _{\mathbf {X}}\mathbf {v}(t,\mathbf {X}) \right ) \\ &amp; = \mathrm {det}(\nabla _{\mathbf {x}}\mathbf {X}) \nabla _{\mathbf {X}}\cdot \mathbf {v}(t,\mathbf {X})  \end {align*}
+</p><!-- l. 2809 --><p class='indent'>    Therefore we have \( J(t,\mathbf {x}) = J(0,\mathbf {x}) = \rho (0,\mathbf {x}) = \mu (\mathbf {x}). \) When \(\mathbf {X}\) is the Lagrangian minimizer, the minimizer in Eulerian coordinates satisfies
 the Hamilton-Jacobi equation (<a class='eqref-fixed' href='#eq-eqn-HJ02-5-16' title='eqn:HJ02'>5.16</a>). This combined with \(\dot {\mathbf {X}}=\mathbf {v}(t,\mathbf {X})=\nabla \Phi (t,\mathbf {X})\), we have that \begin {align*}  \ddot {\mathbf {X}}(t,\mathbf {x}) = \frac {\mathrm {d}}{\mathrm {d}t}\nabla \Phi (t,\mathbf {X}) = \partial _t \nabla \Phi (t,\mathbf {X}) + \nabla ^2\Phi (t,\mathbf {X}) \frac {\mathrm {d}\mathbf {X}}{\mathrm {d}t} = \nabla _{\mathbf {X}} \partial _t\Phi (t,\mathbf {X}) + \nabla _{\mathbf {X}}\Big ( \frac {1}{2}\| \nabla \Phi (t,\mathbf {X}) \|_2^2 \Big ) = 0.  \end {align*}
-</p><!-- l. 2787 --><p class='indent'>    This implies that \(\dot {\mathbf {X}}\) is a constant with respect to \(t\) and \begin {align*}  \dot {\mathbf {X}}=\mathbf {v}(t,\mathbf {X}) = \int _0^1 \dot {\mathbf {X}}\ \dt = \mathbf {X}(1,\mathbf {x}) - \mathbf {X}(0,\mathbf {x}) := \mathbf {T}(\mathbf {x}) - \mathbf {x}.  \end {align*}
-</p><!-- l. 2791 --><p class='indent'>    It follows that \begin {align*}  \mathbf {X}(t,\mathbf {x}) = t\mathbf {T}(\mathbf {x}) + (1-t)\mathbf {x}.  \end {align*}
-</p><!-- l. 2795 --><p class='indent'>    Substituting the above equations into (<a class='eqref-fixed' href='#eq-eqn-CM_CBB_temp-5-19' title='eqn:CM_CBB_temp'>5.19</a>), we have \begin {align*}  \int _0^1 \int _{\Omega } \rho (t,\mathbf {x}) \|\mathbf {v}(t,\mathbf {x})\|_2^2 \ \dx \dt &amp; = \int _0^1 \int _{\Omega } \|\dot {\mathbf {X}}(t,\mathbf {x})\|_2^2 \ J(t,\mathbf {x})\mathrm {d}\mathbf {x}\dt \\ &amp; = \int _0^1 \int _{\Omega } \|\mathbf {T}(\mathbf {x})-\mathbf {x}\|_2^2 \ J(0,\mathbf {x})\mathrm {d}\mathbf {x}\dt \\ &amp; = \int _0^1 \int _{\Omega } \|\mathbf {T}(\mathbf {x})-\mathbf {x}\|_2^2 \ \mu (\mathbf {x})\mathrm {d}\mathbf {x}\dt .  \end {align*}
-</p><!-- l. 2802 --><p class='indent'>    Proof is completed.                                                                                                    □
+</p><!-- l. 2819 --><p class='indent'>    This implies that \(\dot {\mathbf {X}}\) is a constant with respect to \(t\) and \begin {align*}  \dot {\mathbf {X}}=\mathbf {v}(t,\mathbf {X}) = \int _0^1 \dot {\mathbf {X}}\ \dt = \mathbf {X}(1,\mathbf {x}) - \mathbf {X}(0,\mathbf {x}) := \mathbf {T}(\mathbf {x}) - \mathbf {x}.  \end {align*}
+</p><!-- l. 2823 --><p class='indent'>    It follows that \begin {align*}  \mathbf {X}(t,\mathbf {x}) = t\mathbf {T}(\mathbf {x}) + (1-t)\mathbf {x}.  \end {align*}
+</p><!-- l. 2827 --><p class='indent'>    Substituting the above equations into (<a class='eqref-fixed' href='#eq-eqn-CM_CBB_temp-5-19' title='eqn:CM_CBB_temp'>5.19</a>), we have \begin {align*}  \frac 12\int _0^1 \int _{\Omega } \rho (t,\mathbf {x}) \|\mathbf {v}(t,\mathbf {x})\|_2^2 \ \dx \dt &amp; = \frac 12\int _0^1 \int _{\Omega } \|\dot {\mathbf {X}}(t,\mathbf {x})\|_2^2 \ J(t,\mathbf {x})\mathrm {d}\mathbf {x}\dt \\ &amp; = \frac 12\int _0^1 \int _{\Omega } \|\mathbf {T}(\mathbf {x})-\mathbf {x}\|_2^2 \ J(0,\mathbf {x})\mathrm {d}\mathbf {x}\dt \\ &amp; = \frac 12\int _0^1 \int _{\Omega } \|\mathbf {T}(\mathbf {x})-\mathbf {x}\|_2^2 \ \mu (\mathbf {x})\mathrm {d}\mathbf {x}\dt =\frac 12 W_2^2(\mu ,\nu ).  \end {align*}
+</p><!-- l. 2834 --><p class='indent'>    Proof is completed.                                                                                                    □
 </p>
     </div>
 
-    <!-- l. 2808 -->
-<!-- l. 2808 -->
+    <!-- l. 2840 -->
+<!-- l. 2840 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse14.html">Previous</a>
         <a class="next-link" href="Notesse16.html">Next</a>

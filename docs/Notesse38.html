@@ -135,16 +135,16 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 4424 -->
+      <!-- l. 4461 -->
     <h3 class='sectionHead proposed' id='choosing-pairs'><span class='titlemark'>9.5   </span> <a id='x49-640009.5'></a>Optimal couplings, minibatches and a reproducible test</h3>
     <div class='revision'>
-<!-- l. 4427 --><p class='indent'>    By conditional Jensen and the Benamou–Brenier formula, \[ W_2^2(\rho _0,\rho _1)\leq \int _0^1\int |v_t|^2\,\dd \rho _t\dt \leq \int |x_1-x_0|^2\,\dd \pi . \] For a quadratic optimal coupling both
+<!-- l. 4464 --><p class='indent'>    By conditional Jensen and the Benamou–Brenier formula, \[ \tfrac 12 W_2^2(\rho _0,\rho _1)\leq \tfrac 12\int _0^1\int |v_t|^2\,\dd \rho _t\dt \leq \tfrac 12\int |x_1-x_0|^2\,\dd \pi . \] For a quadratic optimal coupling both
 inequalities are equalities, and the integrated conditional variance is zero. This explains why the choice of
 pairs affects the regression. With two independent minibatches of equal size we may first solve a discrete
 assignment within each batch, and then sample its matched indices <span class='cite'>[<a href='Notesli2.html#XreviewBatch'>38</a>]</span>. A batch of size one gives the
 independent coupling. An optimal assignment within a finite batch is not in general the population optimal
 coupling.
-</p><!-- l. 4434 --><p class='indent'>    For a numerical test take \(X_0\sim N(0,1)\) and \(X_1=m+sX_0\), \(s&gt;0\). The optimal path has mean \(tm\) and standard deviation \(b_t=1-t+ts\). Then \[ v_t(x)=m+\frac {s-1}{b_t}(x-tm),\qquad \int _0^1\mathbb E|v_t(X_t)|^2\,\dt =m^2+(s-1)^2 . \] At each
+</p><!-- l. 4471 --><p class='indent'>    For a numerical test take \(X_0\sim N(0,1)\) and \(X_1=m+sX_0\), \(s&gt;0\). The optimal path has mean \(tm\) and standard deviation \(b_t=1-t+ts\). Then \[ v_t(x)=m+\frac {s-1}{b_t}(x-tm),\qquad \frac 12\int _0^1\mathbb E|v_t(X_t)|^2\,\dt =\frac 12\big (m^2+(s-1)^2\big ) . \] At each
 sampled time a linear regression with intercept recovers this velocity from any two distinct noiseless
 pairs. With independently paired endpoints the variance becomes \((1-t)^2+t^2s^2\). Compare the learned mean,
 variance and action against these formulas. Repeat the integration with half the time step while
@@ -161,8 +161,8 @@ regression.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 4461 -->
-<!-- l. 4461 -->
+    <!-- l. 4498 -->
+<!-- l. 4498 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse37.html">Previous</a>
         <a class="next-link" href="Notesch10.html">Next</a>

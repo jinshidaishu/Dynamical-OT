@@ -135,19 +135,19 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 4090 -->
+      <!-- l. 4127 -->
     <h3 class='sectionHead proposed' id='flux-and-action'><span class='titlemark'>7.2   </span> <a id='x34-490007.2'></a>A discrete continuity equation and the Benamou–Brenier action</h3>
     <div class='revision'>
-<!-- l. 4093 --><p class='indent'>    Choose an orientation for writing each edge once. Let \(J_{ij}=-J_{ji}\) be the mass per unit time leaving \(i\) for \(j\). Then <a class="eq-target" id="eq-eq-review-graphce-7-1"></a>\begin {equation} \tag {7.1} \label {eq:review-graphce} \pi _i\dot \rho _i+\sum _jJ_{ij}=0.  \end {equation}<a id='x34-49001r1'></a> The
+<!-- l. 4130 --><p class='indent'>    Choose an orientation for writing each edge once. Let \(J_{ij}=-J_{ji}\) be the mass per unit time leaving \(i\) for \(j\). Then <a class="eq-target" id="eq-eq-review-graphce-7-1"></a>\begin {equation} \tag {7.1} \label {eq:review-graphce} \pi _i\dot \rho _i+\sum _jJ_{ij}=0.  \end {equation}<a id='x34-49001r1'></a> The
 total mass is preserved. Multiplying by a test function \(q_i\) and summing gives \(\sum _i\pi _i q_i\dot \rho _i=\sum _{i&lt;j}(q_j-q_i)J_{ij}\). This is the discrete
 integration by parts formula. Since the sum is over unoriented edges, there is no additional factor
 \(1/2\).
-</p><!-- l. 4101 --><p class='indent'>    Let \(\theta (a,b)\) be symmetric, positive for \(a,b&gt;0\), with \(\theta (a,a)=a\). Write \(\widehat \rho _{ij}=\theta (\rho _i,\rho _j)\). The squared transport distance in the following discussion
-uses the logarithmic mean specified below: <a class="eq-target" id="eq-eq-review-maas-7-2"></a>\begin {equation} \tag {7.2} \label {eq:review-maas} \mathcal W^2(\rho ^0,\rho ^1)= \inf _{\rho ,J}\int _0^1\sum _{\substack {i&lt;j\\ w_{ij}&gt;0}} \frac {J_{ij}^2}{w_{ij}\widehat \rho _{ij}}\,\dt .  \end {equation}<a id='x34-49002r2'></a> The constraints are (<a class='eqref-fixed' href='#eq-eq-review-graphce-7-1' title='eq:review-graphce'>7.1</a>), nonnegativity, zero flux on missing
-edges and prescribed endpoints. A zero denominator permits only zero flux with zero cost. In contrast to
-Chapter 2, an entry of \(J\) is signed. It is a rate across a neighboring pair, not the total amount sent between
-two endpoints.
-</p><!-- l. 4109 --><p class='indent'>    For positive \(\rho \), minimization at a fixed time for a prescribed tangent \(h\) gives \(J_{ij}=w_{ij}\widehat \rho _{ij}(\psi _j-\psi _i)\). To check this, subtract this
+</p><!-- l. 4138 --><p class='indent'>    Let \(\theta (a,b)\) be symmetric, positive for \(a,b&gt;0\), with \(\theta (a,a)=a\). Write \(\widehat \rho _{ij}=\theta (\rho _i,\rho _j)\). We use the logarithmic mean specified below. As in
+Chapter 5, the minimum action is half the squared transport distance: <a class="eq-target" id="eq-eq-review-maas-7-2"></a>\begin {equation} \tag {7.2} \label {eq:review-maas} \tfrac 12\mathcal W^2(\rho ^0,\rho ^1)= \inf _{\rho ,J}\int _0^1\sum _{\substack {i&lt;j\\ w_{ij}&gt;0}} \frac {J_{ij}^2}{2w_{ij}\widehat \rho _{ij}}\,\dt .  \end {equation}<a id='x34-49002r2'></a> The constraints are (<a class='eqref-fixed' href='#eq-eq-review-graphce-7-1' title='eq:review-graphce'>7.1</a>),
+nonnegativity, zero flux on missing edges and prescribed endpoints. A zero denominator permits only zero
+flux with zero cost. In contrast to Chapter 2, an entry of \(J\) is signed. It is a rate across a neighboring pair, not
+the total amount sent between two endpoints.
+</p><!-- l. 4146 --><p class='indent'>    For positive \(\rho \), minimization at a fixed time for a prescribed tangent \(h\) gives \(J_{ij}=w_{ij}\widehat \rho _{ij}(\psi _j-\psi _i)\). To check this, subtract this
 flux from any other feasible one. The difference has zero divergence and hence has zero pairing with the
 differences of \(\psi \). The equation for \(\psi \) is \[ h_i=(A_\rho \psi )_i:=\sum _jK_{ij}\widehat \rho _{ij}(\psi _i-\psi _j). \] The operator is self-adjoint for \(\langle f,g\rangle _\pi =\sum _i\pi _i f_i g_i\). Its quadratic form is \(\sum _{i&lt;j}w_{ij}\widehat \rho _{ij}(\psi _j-\psi _i)^2\). Connectivity
 implies that its kernel consists of constants. Thus \(\sum _i\pi _i h_i=0\) is necessary and sufficient in the interior, and fixing \(\sum _i\pi _i\psi _i=0\) gives
@@ -164,8 +164,8 @@ uniqueness. On the boundary the positive-mobility graph may disconnect. Compare 
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 4117 -->
-<!-- l. 4117 -->
+    <!-- l. 4154 -->
+<!-- l. 4154 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse24.html">Previous</a>
         <a class="next-link" href="Notesse26.html">Next</a>

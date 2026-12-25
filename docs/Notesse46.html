@@ -135,54 +135,57 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 5006 -->
+      <!-- l. 5045 -->
     <h3 class='sectionHead' id='nonlocal-ot-and-bb'><span class='titlemark'>10.8   </span> <a id='x58-7700010.8'></a>Nonlocal Optimal Transport and Nonlocal Benamou-Brenier</h3>
-<!-- l. 5010 --><p class='noindent'>The standard OT has a differential viewpoint from which one can derive the Benamou-Brenier
+<!-- l. 5049 --><p class='noindent'>The standard OT has a differential viewpoint from which one can derive the Benamou-Brenier
 formula.
-</p><!-- l. 5012 --><p class='indent'>    Let \(\Omega \subset \mathbb {R}^d\) be a convex set, \(\rho _0\in \mathcal {P}_2(\Omega )\) be a probability measure with finite 2nd moments, and \(v: [0,1]\times \Omega \rightarrow \mathbb {R}^d\) be a smooth bounded
+</p><!-- l. 5051 --><p class='indent'>    Let \(\Omega \subset \mathbb {R}^d\) be a convex set, \(\rho _0\in \mathcal {P}_2(\Omega )\) be a probability measure with finite 2nd moments, and \(v: [0,1]\times \Omega \rightarrow \mathbb {R}^d\) be a smooth bounded
 vector field tangent to the boundary of \(\Omega \). Let \(X(t,x)\) denote the flow of \(v\), namely <a class="eq-target" id="eq-eqn-X_eqn-10-29"></a>\begin {align} \tag {10.29} \label {eqn:X_eqn} \begin {cases} \dot {X}(t,x) = v(t,X(t,x)), \\ X(0,x) = x, \end {cases}  \end {align}
-</p><!-- l. 5019 --><p class='indent'>    and set <a class="eq-target" id="eq-eqn-rho_construction-10-30"></a>\begin {align} \tag {10.30} \label {eqn:rho_construction} \rho (t,\cdot ) = (X(t,\cdot ))_{\#} \rho _0.  \end {align}
+</p><!-- l. 5058 --><p class='indent'>    and set <a class="eq-target" id="eq-eqn-rho_construction-10-30"></a>\begin {align} \tag {10.30} \label {eqn:rho_construction} \rho (t,\cdot ) = (X(t,\cdot ))_{\#} \rho _0.  \end {align}
 </p>
     <div class='newtheorem'>
-<!-- l. 5025 --><p class='noindent'><span class='head'>
+<!-- l. 5064 --><p class='noindent'><span class='head'>
 <a id='x58-77001r1'></a>
 <span class='cmbx-10x-x-109'>Lemma 10.8.1.</span>  </span><span class='cmti-10x-x-109'>Let</span>  \(\rho = \rho (t,x)\)  <span class='cmti-10x-x-109'>be  defined  above,  then  it  satisfies  the  continuity  equation  </span>\[ \partial _t \rho + \nabla \cdot (v\rho ) = 0 \]  <span class='cmti-10x-x-109'>holds  in  the
 distributional sense.</span>
 </p>
     </div>
-<!-- l. 5031 --><p class='indent'>
+<!-- l. 5070 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 5033 --><p class='indent'>    <span class='head'>
+<!-- l. 5072 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>Take an arbitrary test function \(\psi \in C_c^{\infty }(\Omega )\), we have \begin {align*}  \int \partial _t\rho (t,x)\psi (x)\text {d}x &amp;= \frac {\text {d}}{\text {d}t} \int \rho (t,x)\psi (x) \text {d}x = \frac {\text {d}}{\text {d}t} \int \psi (X(t,x)) \rho _0(x) \text {d}x \\ &amp;= \int \nabla \psi (X(t,x))\cdot \dot {X}(t,x)\rho _0(x)\text {d}x \\ &amp; = \int \nabla \psi (X(t,x))\cdot v(t, X(t,x))\rho _0(x)\text {d}x \\ &amp; = \int \nabla \psi (x)\cdot v(t, x)\rho (t,x)\text {d}x = - \int \psi (x)\nabla \cdot (v(t,x)\rho (t,x)),  \end {align*}
-</p><!-- l. 5040 --><p class='indent'>    which leads to the continuity equation.                                                                          □
+</p><!-- l. 5079 --><p class='indent'>    which leads to the continuity equation.                                                                          □
 </p>
     </div>
     <div class='newtheorem'>
-<!-- l. 5044 --><p class='noindent'><span class='head'>
+<!-- l. 5083 --><p class='noindent'><span class='head'>
 <a id='x58-77002r2'></a>
 
-<span class='cmbx-10x-x-109'>Theorem 10.8.2 </span>(Benamou-Brenier formula)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given two probability measures</span> \(\rho _0,\rho _1 \in \mathcal {P}_2(\Omega )\)<span class='cmti-10x-x-109'>, it holds that</span>\begin {align*}  W_2^2(\rho _0,\rho _1) &amp;= \inf _{v,\rho } \left \{ \int _0^1 \int _{\Omega } |v(t,x)|^2 \rho (t,x)\mathrm {d}x\mathrm {d}t: \partial _t\rho + \nabla \cdot (v\rho ) = 0, \rho (0,x) = \rho _0, \rho (1,x) = \rho _1, v\cdot \nu |_{\partial \Omega } = 0 \right \}\\ &amp; = \int _0^1 W_{\rho }(\partial _t\rho ,\partial _t\rho )\ \mathrm {d}t.  \end {align*}
+<span class='cmbx-10x-x-109'>Theorem 10.8.2 </span>(Benamou-Brenier formula)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(\rho _0,\rho _1\in \mathcal P_2(\Omega )\)<span class='cmti-10x-x-109'>, with</span> \(\Omega \) <span class='cmti-10x-x-109'>convex. For the quadratic cost of Chapter 2, we
+have </span>\begin {align*}  \frac 12 W_2^2(\rho _0,\rho _1) &amp;=\inf _{\rho ,v}\frac 12\int _0^1\int _\Omega |v(t,x)|^2\,\dd \rho _t(x)\,\dt \\ &amp;=\inf _\rho \frac 12\int _0^1 W_\rho (\partial _t\rho ,\partial _t\rho )\,\dt ,  \end {align*}
+</p><!-- l. 5090 --><p class='indent'>    <span class='cmti-10x-x-109'>where both infima are over paths with the prescribed endpoints. The first also requires</span> \(\partial _t\rho +\nabla \cdot (v\rho )=0\) <span class='cmti-10x-x-109'>with zero normal
+flux.</span>
 </p>
     </div>
-<!-- l. 5050 --><p class='indent'>
+<!-- l. 5091 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 5052 --><p class='indent'>    <span class='head'>
+<!-- l. 5093 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>The constraint in Benamou-Brenier formula leads that \(\rho (t,x)\) is uniquely constructed by (<a class='eqref-fixed' href='#eq-eqn-X_eqn-10-29' title='eqn:X_eqn'>10.29</a>)
 and (<a class='eqref-fixed' href='#eq-eqn-rho_construction-10-30' title='eqn:rho_construction'>10.30</a>). More specifically \(X(1,\cdot )\) is a transport map from \(\rho _0\) to \(\rho _1\). By equations (<a class='eqref-fixed' href='#eq-eqn-X_eqn-10-29' title='eqn:X_eqn'>10.29</a>) and (<a class='eqref-fixed' href='#eq-eqn-rho_construction-10-30' title='eqn:rho_construction'>10.30</a>), we have
-\begin {align*}  \int _0^1 |v|^2 \rho \ dxdt &amp;= \int _0^1 \int _{\Omega } |v(t,X(t,x))|^2 \rho _0(x) dxdt = \int _0^1 \int _{\Omega } |\dot {X}(t,x)|^2 \rho _0 dxdt \\ &amp; = \int _{\Omega } \rho _0(x) \int _0^1 |\dot {X}(t,x)|^2 dtdx \ge \int _{\Omega } \rho _0(x) \left |\int _0^1 \dot {X}(t,x) dt \right |^2 dx\\ &amp; = \int _{\Omega } \rho _0(x) |X(1,x) - x|^2 dx \ge W_2^2(\rho _0,\rho _1).  \end {align*}
-</p><!-- l. 5058 --><p class='indent'>    The equality holds by taking \(T = \nabla \phi \) to be an optimal transport from \(\rho _0\) to \(\rho _1\), and constructing \(X(t,x) = x + t(T(x) - x)\) and
+\begin {align*}  \frac 12\int _0^1\int _\Omega |v(t,x)|^2\,\dd \rho _t(x)\,\dt &amp;=\frac 12\int _\Omega \int _0^1|\dot X(t,x)|^2\,\dt \,\dd \rho _0(x)\\ &amp;\geq \frac 12\int _\Omega |X(1,x)-x|^2\,\dd \rho _0(x)\\ &amp;\geq \frac 12 W_2^2(\rho _0,\rho _1).  \end {align*}
+</p><!-- l. 5100 --><p class='indent'>    The equality holds by taking \(T = \nabla \phi \) to be an optimal transport from \(\rho _0\) to \(\rho _1\), and constructing \(X(t,x) = x + t(T(x) - x)\) and
 \(\rho (t,\cdot ) = (X(t,x))_{\#}\rho _0\).
                                                                                            □
 </p>
     </div>
     <div class='revision'>
-<!-- l. 5063 --><p class='indent'>    <span class='cmbx-10x-x-109'>A qualification. </span>In the second line of the preceding formula one still needs to take the infimum over
-admissible density paths unless a minimizing path has already been specified. The argument with a single
-flow map also requires regularity. For a general pair of measures one can work with a distribution of paths, as
-in Chapter 5. Replacing the local gradient by differences along edges leads to the graph calculation in
-Chapter 7.
+<!-- l. 5105 --><p class='indent'>    <span class='cmbx-10x-x-109'>A qualification. </span>The integral of half the squared speed along any admissible path is an upper bound
+for the minimum action. Equality holds along a constant-speed geodesic. The argument with a single flow
+map also requires regularity. For a general pair of measures one can work with a distribution of paths, as in
+Chapter 5. Replacing the local gradient by differences along edges leads to the graph calculation in Chapter
+7.
 </p>
     <figure class="lab" data-plot="graph">
  <figcaption><strong></strong><span></span></figcaption>
@@ -194,8 +197,8 @@ Chapter 7.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 5068 -->
-<!-- l. 5068 -->
+    <!-- l. 5110 -->
+<!-- l. 5110 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse45.html">Previous</a>
         <a class="next-link" href="Notesch11.html">Next</a>

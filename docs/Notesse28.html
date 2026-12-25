@@ -135,18 +135,19 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 4162 -->
+      <!-- l. 4199 -->
     <h3 class='sectionHead proposed' id='computation'><span class='titlemark'>7.5   </span> <a id='x37-520007.5'></a>Computing the graph transport cost</h3>
     <div class='revision'>
-<!-- l. 4165 --><p class='indent'>    Let \(B\) be the incidence matrix with \(+1\) at the tail and \(-1\) at the head of an edge. For strictly positive masses
+<!-- l. 4202 --><p class='indent'>    Let \(B\) be the incidence matrix with \(+1\) at the tail and \(-1\) at the head of an edge. For strictly positive masses
 define the diagonal matrix \(D\) with entries \(w_{ij}\theta (p_i/\pi _i,p_j/\pi _j)\). Then \(\dot p+BJ=0\) and \(J=-DB^T\psi \). Given \(b=\dot p\), solve \(BDB^T\psi =b\) after fixing one value of \(\psi \). The squared
 norm is \(b^T\psi \). In a tree one can instead determine the flux by summing the mass derivatives on either side of an
 edge. In a graph with cycles this does not suffice.
-</p><!-- l. 4167 --><p class='indent'>    For a time grid with spacing \(k\), minimize \[ k\sum _n\sum _e (J_e^{n+1/2})^2/ D_{ee}((p^n+p^{n+1})/2),\qquad p^{n+1}-p^n+kBJ^{n+1/2}=0 . \] Use fixed endpoint masses and constrain every \(p^n\geq 0\). By (<a class='eqref-fixed' href='Notesse26.html#eq-eq-review-logmean-7-3' title='eq:review-logmean'>7.3</a>), the
-mean is concave as an integral of concave weighted geometric means. The quadratic perspective is convex and
-nonincreasing in its second argument, so the discrete problem is convex. A useful first test is the two-vertex
-problem: compute \(S\) by quadrature, invert it by bisection and compare both the cost and the time
-parametrization, rather than checking only mass conservation.
+</p><!-- l. 4204 --><p class='indent'>    For a time grid with spacing \(k\), minimize \[ \frac {k}{2}\sum _n\sum _e (J_e^{n+1/2})^2/ D_{ee}((p^n+p^{n+1})/2),\qquad p^{n+1}-p^n+kBJ^{n+1/2}=0 . \] Use fixed endpoint masses and constrain every \(p^n\geq 0\). By (<a class='eqref-fixed' href='Notesse26.html#eq-eq-review-logmean-7-3' title='eq:review-logmean'>7.3</a>), the
+mean is concave as an integral of concave weighted geometric means. The quadratic perspective is
+convex and nonincreasing in its second argument, so the discrete problem is convex. A useful first
+test is the two-vertex problem: compute \(S\) by quadrature, invert it by bisection and compare the
+discrete minimum with \(\tfrac 12|S(p_1)-S(p_0)|^2\) and check the time parametrization, rather than checking only mass
+conservation.
 </p>
     <figure class="lab" data-plot="cycle">
  <figcaption><strong></strong><span></span></figcaption>
@@ -158,8 +159,8 @@ parametrization, rather than checking only mass conservation.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 4178 -->
-<!-- l. 4178 -->
+    <!-- l. 4215 -->
+<!-- l. 4215 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse27.html">Previous</a>
         <a class="next-link" href="Notesch8.html">Next</a>

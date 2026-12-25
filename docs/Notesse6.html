@@ -135,29 +135,30 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 957 -->
+      <!-- l. 965 -->
     <h3 class='sectionHead' id='wasserstein-distance'><span class='titlemark'>2.3   </span> <a id='x10-110002.3'></a>Wasserstein Distance and Metric Property</h3>
-<!-- l. 960 --><p class='noindent'>Let \((X,d)\) be a locally compact and separable metric space. A model case is \((X,d) = (\mathbb {R}^n, \|x-y\|_2)\). Now we define the \(p\)-Wasserstein
+<!-- l. 968 --><p class='noindent'>Let \((X,d)\) be a locally compact and separable metric space. A model case is \((X,d) = (\mathbb {R}^n, \|x-y\|_2)\). Now we define the \(p\)-Wasserstein
 distance as follows:
 </p>
     <div class='newtheorem'>
-<!-- l. 961 --><p class='noindent'><span class='head'>
+<!-- l. 969 --><p class='noindent'><span class='head'>
 <a id='x10-11001r1'></a>
-<span class='cmbx-10x-x-109'>Definition 2.3.1 </span>(\(p\)-Wasserstein distance)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given </span>\(\mu , \nu \in \mathcal {P}(X)\)<span class='cmti-10x-x-109'>, we define their </span>\(p\)<span class='cmti-10x-x-109'>-Wasserstein distance as </span>\begin {align}  W_p(\mu , \nu ) := \left ( \inf _{\gamma \in \Gamma (\mu , \nu )} \int _{X \times X} d(x, y)^p \, d\gamma (x, y) \right )^{\frac {1}{p}}.  \tag {2.14} \end {align}
+<span class='cmbx-10x-x-109'>Definition 2.3.1 </span>(\(p\)-Wasserstein distance)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given</span> \(1\leq p&lt;\infty \) <span class='cmti-10x-x-109'>and</span> \(\mu ,\nu \in \mathcal P_p(X)\)<span class='cmti-10x-x-109'>, we define their</span> \(p\)<span class='cmti-10x-x-109'>-Wasserstein distance as</span>
+\begin {align}  W_p(\mu , \nu ) := \left ( \inf _{\gamma \in \Gamma (\mu , \nu )} \int _{X \times X} d(x, y)^p \, d\gamma (x, y) \right )^{\frac {1}{p}}.  \tag {2.14} \end {align}
 </p>
     </div>
-<!-- l. 966 --><p class='indent'>
+<!-- l. 974 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 968 --><p class='noindent'><span class='head'>
+<!-- l. 976 --><p class='noindent'><span class='head'>
 <a id='x10-11002r2'></a>
-<span class='cmbx-10x-x-109'>Theorem 2.3.2 </span>(Metric property)<span class='cmbx-10x-x-109'>.</span>  </span>\(W_p\) <span class='cmti-10x-x-109'>is a distance on the space</span> \(\mathcal {P}(X)\)<span class='cmti-10x-x-109'>, namely,</span> \(W_p\) <span class='cmti-10x-x-109'>is symmetric, nonnegative,</span> \(W_p(\mu ,\nu ) = 0\) <span class='cmti-10x-x-109'>if and
-only if</span> \(\mu = \nu \)<span class='cmti-10x-x-109'>, and it satisfies the triangle inequality: </span>\begin {align*}  W_p(\mu ,\nu ) \le W_p(\mu ,\sigma ) + W_p(\sigma ,\nu ), \quad \forall \mu ,\nu ,\sigma \in \mathcal {P}(X).  \end {align*}
+<span class='cmbx-10x-x-109'>Theorem 2.3.2 </span>(Metric property)<span class='cmbx-10x-x-109'>.</span>  </span>\(W_p\) <span class='cmti-10x-x-109'>is a distance on the space</span> \(\mathcal {P}_p(X)\)<span class='cmti-10x-x-109'>, namely,</span> \(W_p\) <span class='cmti-10x-x-109'>is symmetric, nonnegative,</span> \(W_p(\mu ,\nu ) = 0\) <span class='cmti-10x-x-109'>if and
+only if</span> \(\mu = \nu \)<span class='cmti-10x-x-109'>, and it satisfies the triangle inequality: </span>\begin {align*}  W_p(\mu ,\nu ) \le W_p(\mu ,\sigma ) + W_p(\sigma ,\nu ), \quad \forall \mu ,\nu ,\sigma \in \mathcal {P}_p(X).  \end {align*}
 </p>
     </div>
-<!-- l. 973 --><p class='indent'>
-</p><!-- l. 975 --><p class='indent'>    Define the discrete \(p\)-Wasserstein distance as \begin {align}  W_p(\mathbf {a},\mathbf {b}) : = \left (\min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \langle \mathbf {P}, \mathbf {D}^p \rangle \right )^{\frac {1}{p}} = \Big ( L_{\mathbf {D}^p}(\mathbf {a},\mathbf {b}) \Big )^{\frac {1}{p}},  \tag {2.15} \end {align}
-</p><!-- l. 979 --><p class='indent'>    where \(\mathbf {D} \in \mathbb {R}_+^{n\times n}\) is a distance on \([n]\), namely, </p>
+<!-- l. 981 --><p class='indent'>
+</p><!-- l. 983 --><p class='indent'>    For the discrete problem let \(C^{(p)}_{ij}=D_{ij}^p/p\), where \(D_{ij}\) denotes the ground distance. Then \begin {align}  W_p(\mathbf a,\mathbf b) =\left (p\min _{\mathbf P\in \mathbf U(\mathbf a,\mathbf b)} \langle \mathbf P,\mathbf C^{(p)}\rangle \right )^{1/p} =\left (p L_{\mathbf C^{(p)}}(\mathbf a,\mathbf b)\right )^{1/p},  \tag {2.15} \end {align}
+</p><!-- l. 990 --><p class='indent'>    where \(\mathbf {D} \in \mathbb {R}_+^{n\times n}\) is a distance on \([n]\), namely, </p>
      <ul class='itemize1'>
      <li class='itemize'>\(\mathbf {D} \in \mathbb {R}^{n \times n}_+\) is symmetric;
 
@@ -165,20 +166,20 @@ only if</span> \(\mu = \nu \)<span class='cmti-10x-x-109'>, and it satisfies the
      <li class='itemize'>\(D_{ij} = 0\) if and only if \(i = j\);
      </li>
      <li class='itemize'>\(D_{ik} \leq D_{ij} + D_{jk}\), for \(\forall (i, j, k) \in [n]^3\).</li></ul>
-<!-- l. 985 --><p class='noindent'>Then the \(p\)-Wasserstein distsnce \(W_p(\mathbf {a},\mathbf {b})\) is a distance on probability simplex \(\Sigma _n\).
+<!-- l. 996 --><p class='noindent'>Thus \(W_p\) is a distance on the probability simplex \(\Sigma _n\). In particular, for \(p=2\) we have \[ C_{ij}=\tfrac 12 D_{ij}^2,\qquad L_{\mathbf C}(\mathbf a,\mathbf b)=\tfrac 12 W_2^2(\mathbf a,\mathbf b),\qquad W_2(\mathbf a,\mathbf b)=\sqrt {2L_{\mathbf C}(\mathbf a,\mathbf b)}. \]
 </p>
     <div class='revision'>
-<!-- l. 988 --><p class='indent'>    <span class='cmbx-10x-x-109'>A distance between measures. </span>Let \(1\leq p&lt;\infty \). We take \(\mu ,\nu \) in \(\PP _p(X)\), i.e., probability measures having finite \(p\)-th
-moment with respect to a fixed point of \(X\). For \(c(x,y)=d(x,y)^p\) we denote the minimum cost by \(W_p^p(\mu ,\nu )\). Taking the \(p\)-th
-root is essential. For example, the squared distances between the three Dirac measures at \(0,1,2\) are
-\(1,1,4\).
-</p><!-- l. 990 --><p class='indent'>    To verify the triangle inequality, let \(\pi _{12}\) and \(\pi _{23}\) be optimal for \((\mu ,\sigma )\) and \((\sigma ,\nu )\), respectively. Disintegrate them with
-respect to the common marginal \(\sigma \). Given \(z\), draw \(x\) and \(y\) independently from their respective conditional laws.
-In this way we obtain a probability measure \(\gamma \) on triples \((x,z,y)\) having the prescribed two pairwise
-marginals. Since the \((x,y)\) marginal is feasible, we have \[ W_p(\mu ,\nu )\leq \|d(x,y)\|_{L^p(\gamma )} \leq \|d(x,z)\|_{L^p(\gamma )}+\|d(z,y)\|_{L^p(\gamma )} =W_p(\mu ,\sigma )+W_p(\sigma ,\nu ). \] Symmetry follows by interchanging the two
-coordinates. Zero cost forces an optimal plan to be supported on the diagonal and hence the
-two marginals coincide. In the discrete case the glued plan is \(\gamma _{ikj}=P_{ik}Q_{kj}/\sigma _k\) when \(\sigma _k&gt;0\), and zero otherwise. The
-matrix used for the cost is the entrywise \(p\)-th power of the ground distance matrix, not its matrix
+<!-- l. 1004 --><p class='indent'>    <span class='cmbx-10x-x-109'>A distance between measures. </span>Let \(1\leq p&lt;\infty \). We take \(\mu ,\nu \) in \(\PP _p(X)\), i.e., probability measures having finite \(p\)-th moment
+with respect to a fixed point of \(X\). For \(c_p(x,y)=d(x,y)^p/p\), the minimum cost is \(W_p^p(\mu ,\nu )/p\). The cost and the distance are different. For
+example, the squared distances between the three Dirac measures at \(0,1,2\) are \(1,1,4\). The corresponding quadratic costs
+are \(1/2,1/2,2\), whereas the distances are \(1,1,2\).
+</p><!-- l. 1007 --><p class='indent'>    To verify the triangle inequality, let \(\pi _{12}\) and \(\pi _{23}\) be optimal for \((\mu ,\sigma )\) and \((\sigma ,\nu )\), respectively. Disintegrate them with
+respect to the common marginal \(\sigma \). Given \(z\), draw \(x\) and \(y\) independently from their respective conditional laws. In
+this way we obtain a probability measure \(\gamma \) on triples \((x,z,y)\) having the prescribed two pairwise marginals.
+Since the \((x,y)\) marginal is feasible, we have \[ W_p(\mu ,\nu )\leq \|d(x,y)\|_{L^p(\gamma )} \leq \|d(x,z)\|_{L^p(\gamma )}+\|d(z,y)\|_{L^p(\gamma )} =W_p(\mu ,\sigma )+W_p(\sigma ,\nu ). \] Symmetry follows by interchanging the two coordinates.
+Zero cost forces an optimal plan to be supported on the diagonal and hence the two marginals
+coincide. In the discrete case the glued plan is \(\gamma _{ikj}=P_{ik}Q_{kj}/\sigma _k\) when \(\sigma _k&gt;0\), and zero otherwise. The matrix used for
+the cost is the entrywise \(p\)-th power of the ground distance matrix divided by \(p\), not a matrix
 power.
 </p>
     <figure class="lab" data-plot="triangle">
@@ -191,8 +192,8 @@ power.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 1026 -->
-<!-- l. 1026 -->
+    <!-- l. 1043 -->
+<!-- l. 1043 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse5.html">Previous</a>
         <a class="next-link" href="Notesch3.html">Next</a>

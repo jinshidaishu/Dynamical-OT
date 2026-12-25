@@ -135,23 +135,23 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 3922 -->
+      <!-- l. 3957 -->
     <h3 class='sectionHead' id='fishrao-problem'><span class='titlemark'>6.1   </span> <a id='x27-420006.1'></a>Fish-Rao Problem</h3>
-<!-- l. 3924 --><p class='noindent'>Fish-Rao (FR) problem solves the following minimization, \begin {align}  \mathrm {FR}(\bar {\rho }_0,\bar {\rho }_1) = \min _{(\rho ,g)\in \mathcal {C}_{\mathrm {FR}}} A_{\mathrm {FR}}(\bar {\rho }_0,\bar {\rho }_1) = \int _0^1 \int _X \rho _t(\bx ) g(\bx )^2 d\bx dt,  \tag {6.1} \end {align}
-</p><!-- l. 3928 --><p class='indent'>    with the feasibility set \(\mathcal {C}_{\mathrm {FR}}(\bar {\rho }_0,\bar {\rho }_1)\) defined as \begin {align}  \mathcal {C}_{\mathrm {FR}}(\bar {\rho }_0,\bar {\rho }_1) = \left \{ (\rho ,g) \ \middle | \ \partial _t\rho _t = \rho _t g_t, \rho _{0,1} = \bar {\rho }_{0,1} \right \}.  \tag {6.2} \end {align}
-</p><!-- l. 3933 --><p class='indent'>    Let \(r_t(\bx ) = \sqrt {\rho _t(\bx )}\), then \begin {align*}  \partial _t r_t = \frac {1}{2\sqrt {\rho _t}} \partial _t \rho _t = \frac {1}{2\sqrt {\rho _t}} \rho _t g_t = \frac {1}{2}\sqrt {\rho _t} g_t,  \end {align*}
-</p><!-- l. 3937 --><p class='indent'>    accordingly, FR becomes a Direclet problem \begin {align}  \mathrm {FR} = \min _{r} \left \{ \int _0^1 \int _X 4|\partial _t r_t|^2 dx dt \ \middle | \ r_{0,1} = \sqrt {\bar {\rho }_{0,1}} \right \}.  \tag {6.3} \end {align}
+<!-- l. 3959 --><p class='noindent'>Fish-Rao (FR) problem solves the following minimization, \begin {align}  \mathrm {FR}(\bar \rho _0,\bar \rho _1) =\inf _{(\rho ,g)\in \mathcal C_{\mathrm {FR}}} \frac 12\int _0^1\int _X \rho _t(\bx )g_t(\bx )^2\,\dx \dt ,  \tag {6.1} \end {align}
+</p><!-- l. 3965 --><p class='indent'>    with the feasibility set \(\mathcal {C}_{\mathrm {FR}}(\bar {\rho }_0,\bar {\rho }_1)\) defined as \begin {align}  \mathcal {C}_{\mathrm {FR}}(\bar {\rho }_0,\bar {\rho }_1) = \left \{ (\rho ,g) \ \middle | \ \partial _t\rho _t = \rho _t g_t, \rho _{0,1} = \bar {\rho }_{0,1} \right \}.  \tag {6.2} \end {align}
+</p><!-- l. 3970 --><p class='indent'>    Let \(r_t(\bx ) = \sqrt {\rho _t(\bx )}\), then \begin {align*}  \partial _t r_t = \frac {1}{2\sqrt {\rho _t}} \partial _t \rho _t = \frac {1}{2\sqrt {\rho _t}} \rho _t g_t = \frac {1}{2}\sqrt {\rho _t} g_t,  \end {align*}
+</p><!-- l. 3974 --><p class='indent'>    accordingly, FR becomes a Direclet problem \begin {align}  \mathrm {FR} = \min _{r} \left \{ \int _0^1 \int _X 2|\partial _t r_t|^2 dx dt \ \middle | \ r_{0,1} = \sqrt {\bar {\rho }_{0,1}} \right \}.  \tag {6.3} \end {align}
 </p>
     <div class='revision'>
-<!-- l. 3943 --><p class='indent'>    <span class='cmbx-10x-x-109'>Fisher–Rao interpolation. </span>Write \(r_t=\sqrt {\rho _t}\) as above. At each fixed \(\bx \), the two end values of \(r_t\) are given. By
+<!-- l. 3980 --><p class='indent'>    <span class='cmbx-10x-x-109'>Fisher–Rao interpolation. </span>Write \(r_t=\sqrt {\rho _t}\) as above. At each fixed \(\bx \), the two end values of \(r_t\) are given. By
 Cauchy–Schwarz, \[ \int _0^1|\partial _t r_t|^2\,\dt \geq |r_1-r_0|^2 . \] Equality holds if and only if \(r_t\) is affine in \(t\). Consequently <a class="eq-target" id="eq-eq-review-fr-6-4"></a>\begin {equation} \tag {6.4} \label {eq:review-fr} \rho _t=\big ((1-t)\sqrt {\bar \rho _0}+t\sqrt {\bar \rho _1}\big )^2,\qquad d_{\rm FR}^2=4\int _X(\sqrt {\bar \rho _1}-\sqrt {\bar \rho _0})^2\,\dx .  \end {equation}<a id='x27-42001r1'></a> Here the minimum action denoted
-by \(\mathrm {FR}\) above is the squared distance. We do not impose unit mass at the intermediate times. For finite
-measures take the two densities with respect to a common dominating measure, for instance \(\bar \rho _0+\bar \rho _1\), and
-integrate with respect to that measure. The value does not depend on the choice of dominating
+by \(\mathrm {FR}\) above is \(\tfrac 12 d_{\rm FR}^2\), in agreement with the convention of Chapter 5. We do not impose unit mass at the
+intermediate times. For finite measures take the two densities with respect to a common dominating measure,
+for instance \(\bar \rho _0+\bar \rho _1\), and integrate with respect to that measure. The value does not depend on the choice of
 
-measure.
-</p><!-- l. 3954 --><p class='indent'>    If the initial mass at a point is zero and the final mass is \(b&gt;0\), then \(\rho _t=t^2 b\) and \(g_t=2/t\) for \(t&gt;0\). How can the relative growth
-rate be singular and the action be finite? The integrand is \(\rho _t g_t^2=4b\). Thus requiring a bounded \(g_t\) up to \(t=0\) would rule out
+dominating measure.
+</p><!-- l. 3991 --><p class='indent'>    If the initial mass at a point is zero and the final mass is \(b&gt;0\), then \(\rho _t=t^2 b\) and \(g_t=2/t\) for \(t&gt;0\). How can the relative growth
+rate be singular and the action be finite? The integrand is \(\tfrac 12\rho _t g_t^2=2b\). Thus requiring a bounded \(g_t\) up to \(t=0\) would rule out
 precisely this example.
 </p>
     <figure class="lab" data-plot="fr">
@@ -164,8 +164,8 @@ precisely this example.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 3958 -->
-<!-- l. 3958 -->
+    <!-- l. 3995 -->
+<!-- l. 3995 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesch6.html">Previous</a>
         <a class="next-link" href="Notesse20.html">Next</a>

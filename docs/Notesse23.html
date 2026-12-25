@@ -135,17 +135,17 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 4040 -->
+      <!-- l. 4077 -->
     <h3 class='sectionHead proposed' id='a-discrete-solver'><span class='titlemark'>6.5   </span> <a id='x31-460006.5'></a>A conservative space-time discretization</h3>
     <div class='revision'>
-<!-- l. 4043 --><p class='indent'>    In one space dimension, let \(h\) be the cell width and \(k\) the time step. Use cell masses per unit length \(\rho _i^n\), edge
+<!-- l. 4080 --><p class='indent'>    In one space dimension, let \(h\) be the cell width and \(k\) the time step. Use cell masses per unit length \(\rho _i^n\), edge
 fluxes \(m_{i+1/2}^{n+1/2}\) and cell sources \(s_i^{n+1/2}\). Impose \[ \frac {\rho _i^{n+1}-\rho _i^n}{k} +\frac {m_{i+1/2}^{n+1/2}-m_{i-1/2}^{n+1/2}}{h} =s_i^{n+1/2} \] with zero boundary fluxes. Summing in \(i\) makes the internal fluxes cancel
-exactly. A convex objective uses the time average of the two adjacent densities for the cell reaction
-term and the average over both neighboring cells and times for the edge kinetic term. Multiply
-each sum by \(hk\). Unlike squaring a cell average of two opposite fluxes, this charges both fluxes
-separately.
-</p><!-- l. 4051 --><p class='indent'>    For the half action, the elementary proximal problem at a cell is \[ \min _{r\geq 0,z}\ \frac {(r-r_0)^2+|z-z_0|^2}{2} +\lambda \frac {|z|^2}{2r}. \] Here \(z\) denotes a flux or a rescaled
-source, with the appropriate corresponding metric in the splitting. For \(r&gt;0\), \(z=rz_0/(r+\lambda )\) and \(r-r_0-\lambda |z_0|^2/(2(r+\lambda )^2)=0\). The left hand side is strictly
+exactly. A convex objective uses the time average of the two adjacent densities for the cell reaction term and
+the average over both neighboring cells and times for the edge kinetic term. Weight the reaction term by \(\delta ^2\) and
+multiply the sum of the two terms by \(hk/2\). Unlike squaring a cell average of two opposite fluxes, this charges
+both fluxes separately.
+</p><!-- l. 4088 --><p class='indent'>    For this action, the elementary proximal problem at a cell is \[ \min _{r\geq 0,z}\ \frac {(r-r_0)^2+|z-z_0|^2}{2} +\lambda \frac {|z|^2}{2r}. \] Here \(z\) denotes a flux or a rescaled source,
+with the appropriate corresponding metric in the splitting. For \(r&gt;0\), \(z=rz_0/(r+\lambda )\) and \(r-r_0-\lambda |z_0|^2/(2(r+\lambda )^2)=0\). The left hand side is strictly
 increasing. If its value at zero is nonnegative, the minimizer is \((0,0)\); otherwise the positive root is obtained
 by bisection. In a primal-dual splitting keep the averages as linear operators, project onto the
 affine continuity constraints and apply this local proximal operator to the action variables. For
@@ -162,8 +162,8 @@ checked.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 4063 -->
-<!-- l. 4063 -->
+    <!-- l. 4100 -->
+<!-- l. 4100 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse22.html">Previous</a>
         <a class="next-link" href="Notesch7.html">Next</a>

@@ -135,15 +135,15 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 4303 -->
+      <!-- l. 4340 -->
     <h3 class='sectionHead proposed' id='discretization'><span class='titlemark'>8.5   </span> <a id='x43-580008.5'></a>Computing a synchronized path</h3>
     <div class='revision'>
-<!-- l. 4306 --><p class='indent'>    Discretize the primary continuity equation as in Chapter 6. With a fixed row stochastic matrix \(K\),
+<!-- l. 4343 --><p class='indent'>    Discretize the primary continuity equation as in Chapter 6. With a fixed row stochastic matrix \(K\),
 compute \(\xi ^n=K^T\rho ^n\) and \(s^{n+1/2}=K^Tr^{n+1/2}\) for cell mass vectors. With secondary incidence matrix \(B_Y\) require \[ B_Y\mathbf n^{n+1/2}=s^{n+1/2}-(\xi ^{n+1}-\xi ^n)/k=:b. \] For diagonal edge mobility \(D\),
-minimize \(\mathbf n^TD^{-1}\mathbf n\). Solve \(B_YDB_Y^T\psi =b\), then \(\mathbf n=DB_Y^T\psi \). The sign of \(\psi \) here corresponds to the prescribed divergence \(b\), not its negative. Check
+minimize \(\tfrac 12\mathbf n^TD^{-1}\mathbf n\). Solve \(B_YDB_Y^T\psi =b\), then \(\mathbf n=DB_Y^T\psi \). The sign of \(\psi \) here corresponds to the prescribed divergence \(b\), not its negative. Check
 compatibility on every positive-mobility component before solving. A pseudoinverse alone may silently
 project away an incompatible right hand side.
-</p><!-- l. 4312 --><p class='indent'>    As an alternative one may penalize the discrepancy between consecutive secondary snapshots by \(D_\delta ^2(\xi ^n,\xi ^{n+1})/(2k)\). This is
+</p><!-- l. 4349 --><p class='indent'>    As an alternative one may penalize the discrepancy between consecutive secondary snapshots by \(D_\delta ^2(\xi ^n,\xi ^{n+1})/(2k)\). This is
 the minimum action on a time interval of length \(k\) with only its endpoints prescribed. It relaxes the prescribed
 source and the intervening synchronization constraints. It should be regarded as a time-discrete
 approximation, not an identity for the original secondary action.
@@ -158,8 +158,8 @@ approximation, not an identity for the original secondary action.
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
     </div>
 
-    <!-- l. 4319 -->
-<!-- l. 4319 -->
+    <!-- l. 4356 -->
+<!-- l. 4356 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse32.html">Previous</a>
         <a class="next-link" href="Notesch9.html">Next</a>

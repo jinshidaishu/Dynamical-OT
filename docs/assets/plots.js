@@ -8,6 +8,7 @@ const fmt=(n,k=3)=>Number.isFinite(n)?n.toFixed(k):'∞';
 const interpolate=(a,b,t)=>a+(b-a)*t;
 const mean=(a,b)=>abs(a-b)<1e-8?(a+b)/2:(!a||!b?0:(a-b)/(log(a)-log(b)));
 const gaussian=(x,m,s)=>exp(-.5*((x-m)/s)**2)/s;
+const quadraticCost=(x,y)=>(x-y)**2/2;
 const rnd=i=>{const z=sin(i*23.17+12.83)*14523;return z-Math.floor(z)};
 const normal=i=>sqrt(-2*log(.001+.999*rnd(i)))*cos(2*PI*rnd(i+311));
 const t=['Time',0,1,.01,.42],step=(n,v=5)=>['Iteration',0,n,1,v],eps=['ε',.02,1,.01,.25];
@@ -149,7 +150,7 @@ function chart(canvas){
 }
 function scaling(name,n,param){
  const a=[.36,.19,.45],b=[.24,.54,.22],e=name==='sink'?param:.14;
- const K=range(3).map(i=>range(3).map(j=>name==='supervised'&&i===2&&j!==2?0:exp(-((i-j)**2)/e)));
+ const K=range(3).map(i=>range(3).map(j=>name==='supervised'&&i===2&&j!==2?0:exp(-quadraticCost(i,j)/e)));
  let u=[1,1,1],v=[1,1,1];
  const update=(p,q)=>name==='general'?(p/q)**(param/(param+e)):name==='supervised'?min(p/q,exp(param/e)):p/q;
  for(let k=0;k<n;k++){
@@ -301,7 +302,8 @@ function draw(fig,canvas,a,b,spin){
   const p=key==='plan'?a:0;
   link([[(1-p)/2,p/2],[p/2,(1-p)/2]]);
   if(key==='dual'){label('f = −'+out(a),.5,.46,blue);label('g = 0',.5,.57,blue)}
-  return key==='dual'?'Diagonal cost 0 · off-diagonal cost 1 · duality gap = '+out(a):'Cost 0 on the diagonal, 1 off it     ·     total cost = '+out(p);
+  const cost=quadraticCost(0,1);
+  return 'Diagonal cost 0 · off-diagonal cost '+cost+(key==='dual'?' · duality gap = '+out(a):' · total cost = '+out(cost*p));
  }
  case 'triangle':{
   line([[.07,.72],[.93,.72]],gray);
@@ -344,8 +346,8 @@ function draw(fig,canvas,a,b,spin){
   return 'Dykstra: ('+out(x[0])+', '+out(x[1])+')     ·     error '+out(Math.hypot(...x));
  }
  case 'partial':{
-  const f=m=>min(1,m)+9*max(m-1,0);
-  graph('Cost as a function of mass',f,0,10,0,2);
+  const f=m=>quadraticCost(0,1)*min(1,m)+quadraticCost(4,1)*max(m-1,0);
+  graph('Cost as a function of mass',f,0,f(2),0,2);
   return 'First source '+out(min(a,1))+'     ·     second source '+out(max(0,a-1))+'     ·     cost '+out(f(a));
  }
  case 'blocked':{
@@ -369,20 +371,20 @@ function draw(fig,canvas,a,b,spin){
  case 'gap':{
   const d=.5-a;
   curves([['Density',x=>abs(x)<1?a:d],['Flux magnitude',x=>min(1,2-abs(x))]],0,1.1,-2,2);
-  return 'Unit flux across [−1, 1]     ·     gap energy '+out(2/a)+'     ·     total energy '+out(2/a+2/(3*d));
+  return 'Unit flux across [−1, 1]     ·     gap energy '+out(1/a)+'     ·     total energy '+out(1/a+1/(3*d));
  }
  case 'power':{
   const F=x=>abs(1-a)<1e-8?-log(x):(1-x**(1-a))/(1-a);
   const f=x=>F(x)-2*(1-x**(3-a))/(3-a)+(1-x**(5-a))/(5-a);
   curves([['Density',x=>(a+1)*abs(x)**a/2],['Momentum',x=>(1-x*x)/2]],0,1.6,-1,1,b);
-  return 'Truncated energy '+out(f(b)/(a+1))+'     ·     full energy '+(a>=1?'∞':out(f(0)/(a+1)));
+  return 'Truncated energy '+out(f(b)/(2*(a+1)))+'     ·     full energy '+(a>=1?'∞':out(f(0)/(2*(a+1))));
  }
  case 'taylor':{
   curves([['Flow',exp],['Linear',x=>1+x],['Quadratic',x=>1+x+x*x/2]],0,2.8,-.8,1,a);
   return 'eˢ = '+out(exp(a))+'     ·     linear error '+out(exp(a)-1-a)+'     ·     quadratic error '+out(abs(exp(a)-1-a-a*a/2));
  }
  case 'discrete':{
-  const p=1/(1+exp(-(1+b)/.15)),q=1/(1+exp((1-b)/.15));
+  const cost=quadraticCost(0,1),p=1/(1+exp(-(cost+b)/.15)),q=1/(1+exp((cost-b)/.15));
   let v=.2;for(let n=0;n<a;n++)v=p*v+q*(1-v);
   bars([v,1-v],['Site 1','Site 2']);
   return 'ε = 0.15 · initial masses 0.2 and 0.8 · potential energy '+out(1-v);
@@ -394,16 +396,16 @@ function draw(fig,canvas,a,b,spin){
  }
  case 'fr':{
   curves([['Mass',x=>b*x*x],['√Mass',x=>sqrt(b)*x]],0,2,0,1,a);
-  return 'ρ = '+out(b*a*a)+'     ·     relative rate '+out(2/a)+'     ·     action = '+out(4*b);
+  return 'ρ = '+out(b*a*a)+'     ·     relative rate '+out(2/a)+'     ·     action = '+out(2*b);
  }
  case 'bounds':{
-  const cost=d=>8*d*d*(1-cos(min(PI/2,1/(2*d))));
-  curves([['Minimum',cost],['Balanced',()=>1],['Reaction',d=>8*d*d]],0,1.4,.08,.41,a);
-  return 'δ = '+out(a)+' · minimum '+out(cost(a))+' · balanced 1 · reaction '+out(8*a*a);
+  const reaction=d=>4*d*d,cost=d=>reaction(d)*(1-cos(min(PI/2,1/(2*d))));
+  curves([['Minimum',cost],['Balanced',()=>.5],['Reaction',reaction]],0,.7,.08,.41,a);
+  return 'δ = '+out(a)+' · minimum '+out(cost(a))+' · balanced 0.5 · reaction '+out(reaction(a));
  }
  case 'certificate':{
   const f=x=>8*x/(1+x)-2*x;
-  curves([['Dual bound',f],['Half action',()=>2]],-2,2.5,-.2,3,a);
+  curves([['Dual bound',f],['Action',()=>2]],-2,2.5,-.2,3,a);
   return 'Dual value '+out(f(a))+' · gap '+out(2-f(a));
  }
  case 'compat':{
@@ -431,7 +433,7 @@ function draw(fig,canvas,a,b,spin){
   label(b>PI?'Separate removal and creation':'Transport with changing mass',.5,.115,ink);
   line([[.14,.31],[.86,.31]],grid,3);
   dot(.14+.72*b/5,.31,5,blue);line([[.14+.72*PI/5,.25],[.14+.72*PI/5,.37]],rust,2);label('πδ',.14+.72*PI/5,.43,rust);
-  return 'a = b = 1     ·     mass '+out(mass)+'     ·     D² / δ² = '+out(8*(1-cos(angle)));
+  return 'a = b = 1     ·     mass '+out(mass)+'     ·     D² / (2δ²) = '+out(4*(1-cos(angle)));
  }
  case 'perspective':{
   const f=x=>x-b-a/(2*(x+a)**2);
@@ -459,7 +461,7 @@ function draw(fig,canvas,a,b,spin){
   return 'Relative entropy '+fmt(sum(v.map((p,i)=>p?p*log(rho[i]):0)),5)+'     ·     mass '+out(sum(v));
  }
  case 'edge':{
-  const f=p=>a*a/mean(p,1-p);
+  const f=p=>a*a/(2*mean(p,1-p));
   curves([['Edge action',f]],0,max(.01,f(.01)),.01,.99,b);
   return 'Mobility '+out(mean(b,1-b))+'     ·     action '+out(f(b));
  }
@@ -482,7 +484,7 @@ function draw(fig,canvas,a,b,spin){
    dot(.5,y,7,ink);label('J = '+out(v)+'   D = '+fmt(k,2),.5,y<.5?.064:.938);
   }
   dot(.11,.5,10,blue);dot(.89,.5,10,blue);
-  return 'Unit transfer · optimum upper split '+out(opt)+'     ·     excess action '+out(2*(b*b/a+(1-b)**2-1/(1+a)));
+  return 'Unit transfer · optimum upper split '+out(opt)+'     ·     excess action '+out(b*b/a+(1-b)**2-1/(1+a));
  }
 case 'sync':{
   const r=sqrt(2)*b,S=x=>r?.5*(x*sqrt(1+(r*x)**2)+Math.asinh(r*x)/r):x;
@@ -500,7 +502,7 @@ case 'sync':{
   const arr=(x,y,col)=>{let X=.18+.61*x,Y=.84-.70*y;line([[.18,.84],[X,Y]],col,3);dot(X,Y,6,col)};
   line([[.18,.12],[.18,.84],[.87,.84]],grid);arr(.5,.5,blue);arr(1/(1+a),a/(1+a),teal);
   label('Primary',.7,.48,blue);label('Secondary',.62,.095,teal);
-  return 'Cost of prescribed lift '+out((a+1)/4)+'     ·     minimum '+out(a/(1+a));
+  return 'Cost of prescribed lift '+out((a+1)/8)+'     ·     minimum '+out(a/(2*(1+a)));
  }
  case 'kernel':{
   const v=1-2*a;link([[(1-a)/2,a/2],[a/2,(1-a)/2]]);
@@ -521,7 +523,7 @@ case 'sync':{
     dot(.5+R*cos(q)/w,.5-R*sin(q)/h,3,i===0?rust:teal);
    }
   }
-  return 'Isotropic Gaussian · velocity ω(−y, x) · half action '+out(b*b)+'     ·     minimum 0';
+  return 'Isotropic Gaussian · velocity ω(−y, x) · action '+out(b*b)+'     ·     minimum 0';
  }
  case 'flow':{
   const d=t=>(1-t)**2+t*t+2*t*(1-t)*b,sd=t=>sqrt(d(t)),X=v=>.11+.78*v,Y=v=>.5-.168*v;
@@ -543,9 +545,9 @@ case 'sync':{
   let loss=0;
   for(let k=0;k<24;k+=a){
    const u=left.slice(k,k+a).sort((x,y)=>x-y),v=right.slice(k,k+a).sort((x,y)=>x-y);
-   u.forEach((x,i)=>{const y=v[i];line([[xs(x),.19],[xs(y),.81]],'#7bbab3',1.5);dot(xs(x),.19,4,teal);dot(xs(y),.81,4,rust);loss+=(x-y)**2});
+   u.forEach((x,i)=>{const y=v[i];line([[xs(x),.19],[xs(y),.81]],'#7bbab3',1.5);dot(xs(x),.19,4,teal);dot(xs(y),.81,4,rust);loss+=quadraticCost(x,y)});
   }
-  return '24 pairs · mean squared cost '+fmt(loss/24,5)+'     ·     batches '+Math.ceil(24/a);
+  return '24 pairs · mean transport cost '+fmt(loss/24,5)+'     ·     batches '+Math.ceil(24/a);
  }
  case 'attract':{
   for(const [y,m,col,text] of [[.27,0,teal,'Confinement'],[.75,.67,rust,'Interaction']]){
@@ -618,7 +620,7 @@ case 'sync':{
   for(let i=0;i<55;i++){
    const x=rnd(i+7)*2-1,y=.15*normal(i+33)+.18*x*x;
    const X=x*cos(th)-y*sin(th),Y=x*sin(th)+y*cos(th);
-   error+=(X-x)**2+(Y-y)**2;
+   error+=quadraticCost(X,x)+quadraticCost(Y,y);
    dot(.5+scale*x/w,.5+scale*y/h,3.4,teal);
    dot(.5+scale*X/w,.5+scale*Y/h,3.4,rust,true);
   }
@@ -627,7 +629,8 @@ case 'sync':{
  case 'fate':{
   const p=a/.6,q=(.3-a)/.4;
   matrix([[p,1-p],[q,1-q]],['Fate 1','Fate 2'],['Early 1','Early 2']);
-  return 'P(fate 2 | early 1) = '+out(1-p)+'     ·     P(early 1 | fate 2) = '+out((.6-a)/.7);
+  const cost=quadraticCost(0,1)*(.4+a)+quadraticCost(0,3)*(.6-a);
+  return 'Cost '+out(cost)+' · P(fate 2 | early 1) = '+out(1-p)+' · P(early 1 | fate 2) = '+out((.6-a)/.7);
  }
  case 'memory':{
   const q=2*a*(1-a);

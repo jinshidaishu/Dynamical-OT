@@ -135,16 +135,16 @@
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
 <div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 4270 -->
+      <!-- l. 4307 -->
     <h3 class='sectionHead proposed' id='kernel-synchronization'><span class='titlemark'>8.4   </span> <a id='x42-570008.4'></a>Synchronization by a Markov kernel</h3>
     <div class='revision'>
-<!-- l. 4273 --><p class='indent'>    Suppose that one primary state may correspond to several secondary states. Let \(\pi (\dd \by \mid \bx )\) be a conditional
+<!-- l. 4310 --><p class='indent'>    Suppose that one primary state may correspond to several secondary states. Let \(\pi (\dd \by \mid \bx )\) be a conditional
 probability measure and set \[ (\mathcal T\rho )(B)=\int _X\pi (B\mid \bx )\,\dd \rho (\bx ),\qquad (\mathcal T^*q)(\bx )=\int _Y q(\by )\,\pi (\dd \by \mid \bx ). \] The normalization in \(\by \) is essential. In particular \(\mathcal T^*1=1\) and mass is preserved. The map
 case is recovered by taking \(\pi (\dd \by \mid \bx )=\delta _{\bT (\bx )}(\dd \by )\). In a discrete calculation with joint table \(P\) and positive row totals \(a_i\), use \(K_{ij}=P_{ij}/a_i\). For
 column mass vectors \(\xi =K^T\rho \), not \(P^T\rho \).
-</p><!-- l. 4280 --><p class='indent'>    For prescribed \(\eta =-\nabla _{\bx }\cdot \bfm \), the minimal secondary transport cost at a fixed time is \[ \langle \mathcal T\eta ,(-\Delta _\xi )^{-1}\mathcal T\eta \rangle , \quad \xi =\mathcal T\rho , \] provided \(\mathcal T\eta \) is admissible, and is
+</p><!-- l. 4317 --><p class='indent'>    For prescribed \(\eta =-\nabla _{\bx }\cdot \bfm \), the minimal secondary transport cost at a fixed time is \[ \tfrac 12\langle \mathcal T\eta ,(-\Delta _\xi )^{-1}\mathcal T\eta \rangle , \quad \xi =\mathcal T\rho , \] provided \(\mathcal T\eta \) is admissible, and is
 infinite otherwise. Here the operator on distributions is defined by duality where the test functions permit it.
-The reaction contribution is \(\delta ^2\int _Y s^2/\xi \), where \(s=\mathcal T(\rho g)\). Under the joint measure \(\rho (\dd \bx )\pi (\dd \by \mid \bx )\), \(s/\xi \) stands for the conditional average of \(g\) given \(\by \).
+The reaction contribution is \(\tfrac 12\delta ^2\int _Y s^2/\xi \), where \(s=\mathcal T(\rho g)\). Under the joint measure \(\rho (\dd \bx )\pi (\dd \by \mid \bx )\), \(s/\xi \) stands for the conditional average of \(g\) given \(\by \).
 Consequently \[ \int _Xg^2\,\dd \rho -\int _Y(s/\xi )^2\,\dd \xi =\int _Y\operatorname {Var}(g\mid \by )\,\dd \xi \geq 0. \] On the vacuum set of \(\xi \), the ratio is immaterial and is taken to be zero. Equality holds when
 the growth rate is determined by the secondary state. Thus the secondary reaction generally cannot be
 replaced by the primary one.
@@ -157,20 +157,20 @@ replaced by the primary one.
  <div class="inputs"></div>
  
  <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
-<!-- l. 4293 --><p class='indent'>    <span class='cmbx-10x-x-109'>An explicit lift. </span>If for each \(i\) there is a finite-energy field \(\mathbf b_i(\by \mid \bx )\) solving \[ -\nabla _{\by }\cdot (\pi (\by \mid \bx )\mathbf b_i(\by \mid \bx )) =\partial _{x_i}\pi (\by \mid \bx ) \] with no flux, put \(\mathbf B_\pi =(\mathbf b_1,\ldots ,\mathbf b_d)\) and \(\mathbf n(\by )=\int _X\pi (\by \mid \bx )\mathbf B_\pi (\by \mid \bx )\bfm (\bx )\,\dx \). With
+<!-- l. 4330 --><p class='indent'>    <span class='cmbx-10x-x-109'>An explicit lift. </span>If for each \(i\) there is a finite-energy field \(\mathbf b_i(\by \mid \bx )\) solving \[ -\nabla _{\by }\cdot (\pi (\by \mid \bx )\mathbf b_i(\by \mid \bx )) =\partial _{x_i}\pi (\by \mid \bx ) \] with no flux, put \(\mathbf B_\pi =(\mathbf b_1,\ldots ,\mathbf b_d)\) and \(\mathbf n(\by )=\int _X\pi (\by \mid \bx )\mathbf B_\pi (\by \mid \bx )\bfm (\bx )\,\dx \). With
 sufficient integrability, differentiating weakly in \(\by \) and integrating by parts in \(\bx \) gives \(-\nabla _{\by }\cdot \mathbf n=\mathcal T\eta \). Prescribing this lift
 gives the trajectory-synchronized kernel model. Minimizing over all secondary fluxes gives the
 density-synchronized kernel model. In the Dirac case the derivative is distributional: acting on \(q\) gives
 \(\nabla q(\bT (\bx ))\cdot \partial _{x_i}\bT (\bx )\).
-</p><!-- l. 4300 --><p class='indent'>    <span class='cmbx-10x-x-109'>Does a lift always exist? </span>For \(0&lt;x&lt;1\) set \(\pi (y\mid x)=xp_1(y)+(1-x)p_2(y)\) as in Example <a href='Notesse17.html#x24-35004r19'>5.4.19<!-- tex4ht:ref: ex:gap  --></a>. Then \(\partial _x\pi =p_1-p_2\) has zero integral but fails (<a class='eqref-fixed' href='Notesse17.html#eq-eq-review-admissible-5-53' title='eq:review-admissible'>5.53</a>). Thus
+</p><!-- l. 4337 --><p class='indent'>    <span class='cmbx-10x-x-109'>Does a lift always exist? </span>For \(0&lt;x&lt;1\) set \(\pi (y\mid x)=xp_1(y)+(1-x)p_2(y)\) as in Example <a href='Notesse17.html#x24-35004r19'>5.4.19<!-- tex4ht:ref: ex:gap  --></a>. Then \(\partial _x\pi =p_1-p_2\) has zero integral but fails (<a class='eqref-fixed' href='Notesse17.html#eq-eq-review-admissible-5-53' title='eq:review-admissible'>5.53</a>). Thus
 normalization and differentiability in \(x\) alone do not guarantee a lift. This is one reason to separate the
 four models, according to the choice of map or kernel and the choice of density or trajectory
 synchronization.
 </p>
     </div>
 
-    <!-- l. 4303 -->
-<!-- l. 4303 -->
+    <!-- l. 4340 -->
+<!-- l. 4340 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse31.html">Previous</a>
         <a class="next-link" href="Notesse33.html">Next</a>
