@@ -90,15 +90,19 @@
       }
     };
   </script>
-  <script defer src="assets/site-20260530.js"></script>
-  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
-</head>
+  <script defer src="assets/review.js"></script>
+  <script async id="MathJax-script" src="assets/es5/tex-chtml-full.js"></script>
+<link rel="stylesheet" href="assets/review.css">
+ <meta name="robots" content="noindex,nofollow">
+ 
+ <script defer src="assets/plots.js"></script>
+ </head>
 <body class="content-page" data-page="Notesse7.html">
   
 <header class="site-header">
   <a class="mobile-brand" href="index.html">Dynamical OT</a>
-  <button class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Contents</button>
-  <nav aria-label="Site links">
+  <button aria-label="Contents" title="Contents" class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+  <nav aria-label="Site links"><span class="edition">Review edition</span>
     <a href="index.html">home</a>
     <a href="Notesli1.html">structure</a>
     <a href="Notesap2.html">exercises</a>
@@ -115,83 +119,59 @@
     </span>
   </a>
   <div class="sidebar-section">Forage</div>
-  <div class="toc-list">
-    <a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a>
-    <a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a>
-    <a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a>
-    <a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a>
-    <a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a>
-    <a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge v.s. Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-monge" data-page="Notesse5.html"><span>2.2.1</span>Discrete Monge</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-kantorovich" data-page="Notesse5.html"><span>2.2.2</span>Discrete Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a>
-    <a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a>
-    <a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Sinkhorn in Log-Domain</a>
-    <a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a>
-    <a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#dykstras-algorithm" data-page="Notesse10.html"><span>4.1.1</span>Dykstra’s Algorithm</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#alternative-derivations-of-dykstra" data-page="Notesse10.html"><span>4.1.2</span>Alternative Derivations of Dykstra</a>
-    <a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a>
-    <a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#sot-formulation" data-page="Notesse12.html"><span>4.3.1</span>sOT: Formulation</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#entropic-sot" data-page="Notesse12.html"><span>4.3.2</span>Entropic sOT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#general-sinkhorn-for-sot" data-page="Notesse12.html"><span>4.3.3</span>General Sinkhorn for sOT</a>
-    <a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wassertein Barycenter</a>
-    <a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a>
-    <a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a>
-    <a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a>
-    <a class="toc-link toc-subsection" href="Notesse16.html#continuous-normalizing-flows" data-page="Notesse16.html"><span>5.3.1</span>Continuous Normalizing Flows</a>
-    <a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product" data-page="Notesse17.html"><span>5.4.1</span>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#review-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.2</span>Review: Gradient Flow Dynamics</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.3</span>Wasserstein Gradient Flow Dynamics</a>
-    <a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-flow-implict-euler-scheme-in-wasserstein-metric" data-page="Notesse18.html"><span>5.5.1</span>JKO Flow: Implict Euler Scheme in Wasserstein Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-dynamical-form" data-page="Notesse18.html"><span>5.5.2</span>JKO Scheme in Dynamical Form</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-finite-dimensional-case" data-page="Notesse18.html"><span>5.5.3</span>JKO Scheme in Finite Dimensional Case</a>
-    <a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fish-Rao Problem</a>
-    <a class="toc-link toc-chapter" href="Notesch7.html#deep-learning-approaches" data-page="Notesch7.html"><span>7</span>Deep Learning Approaches</a>
-    <a class="toc-link toc-chapter" href="Notesch8.html#ext-dynamical-ot" data-page="Notesch8.html"><span>8</span>Ext. Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse20.html#wasserstein-gradient-flow" data-page="Notesse20.html"><span>8.1</span>Wasserstein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse21.html#transport-hessian-metric" data-page="Notesse21.html"><span>8.2</span>Transport Hessian Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-distance" data-page="Notesse21.html"><span>8.2.1</span>Transport Hessian Distance</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow" data-page="Notesse21.html"><span>8.2.2</span>Transport Hessian Gradient Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-newton-flow" data-page="Notesse21.html"><span>8.2.3</span>Transport Newton Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow-vs-stein-gradient-flow" data-page="Notesse21.html"><span>8.2.4</span>Transport Hessian Gradient Flow v.s. Stein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse22.html#nonlocal-ot-and-bb" data-page="Notesse22.html"><span>8.3</span>Nonlocal OT and BB</a>
-    <a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse23.html#proximal-operator1" data-page="Notesse23.html"><span>A.1</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse24.html#proximal-gradient-descent" data-page="Notesse24.html"><span>A.2</span>Proximal Gradient Descent</a>
-    <a class="toc-link toc-section" href="Notesse25.html#primaldual-algorithm" data-page="Notesse25.html"><span>A.3</span>Primal-dual Algorithm</a>
-    <a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a>
-  </div>
-</nav>
+  <div class="toc-list"><div class="chap-row"><a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-1" title="Sections of Preliminaries" aria-label="Sections of Preliminaries"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-1" hidden><a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a><a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a><a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-2" title="Sections of Static OT" aria-label="Sections of Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-2" hidden><a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge and Kantorovich</a><a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a><a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-3" title="Sections of Entropic Regularization" aria-label="Sections of Entropic Regularization"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-3" hidden><a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a><a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a><a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Log-domain Sinkhorn</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-4" title="Sections of Unbalanced Static OT" aria-label="Sections of Unbalanced Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-4" hidden><a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a><a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a><a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a><a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wasserstein barycenter</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-5" title="Sections of Dynamical OT" aria-label="Sections of Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-5" hidden><a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a><a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a><a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a><a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a><a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-6" title="Sections of Unbalanced Dynamical OT" aria-label="Sections of Unbalanced Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-6" hidden><a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fisher–Rao problem</a><a class="toc-link toc-section" href="Notesse20.html#transport-and-reaction" data-page="Notesse20.html"><span>6.2</span>Transport and reaction</a><a class="toc-link toc-section" href="Notesse21.html#optimality-equations" data-page="Notesse21.html"><span>6.3</span>Optimality equations</a><a class="toc-link toc-section" href="Notesse22.html#two-point-masses" data-page="Notesse22.html"><span>6.4</span>Two point masses</a><a class="toc-link toc-section" href="Notesse23.html#a-discrete-solver" data-page="Notesse23.html"><span>6.5</span>A discrete solver</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch7.html#ot-on-graphs" data-page="Notesch7.html"><span>7</span>OT on Graphs</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-7" title="Sections of OT on Graphs" aria-label="Sections of OT on Graphs"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-7" hidden><a class="toc-link toc-section" href="Notesse24.html#reversibility" data-page="Notesse24.html"><span>7.1</span>Reversibility</a><a class="toc-link toc-section" href="Notesse25.html#flux-and-action" data-page="Notesse25.html"><span>7.2</span>Flux and action</a><a class="toc-link toc-section" href="Notesse26.html#logarithmic-mean" data-page="Notesse26.html"><span>7.3</span>Logarithmic mean</a><a class="toc-link toc-section" href="Notesse27.html#two-vertices" data-page="Notesse27.html"><span>7.4</span>Two vertices</a><a class="toc-link toc-section" href="Notesse28.html#computation" data-page="Notesse28.html"><span>7.5</span>Computation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch8.html#syncot-and-unsyncot" data-page="Notesch8.html"><span>8</span>SyncOT and UnSyncOT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-8" title="Sections of SyncOT and UnSyncOT" aria-label="Sections of SyncOT and UnSyncOT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-8" hidden><a class="toc-link toc-section" href="Notesse29.html#two-spaces" data-page="Notesse29.html"><span>8.1</span>Two spaces</a><a class="toc-link toc-section" href="Notesse30.html#monge-synchronization" data-page="Notesse30.html"><span>8.2</span>Monge synchronization</a><a class="toc-link toc-section" href="Notesse31.html#density-synchronization" data-page="Notesse31.html"><span>8.3</span>Density synchronization</a><a class="toc-link toc-section" href="Notesse32.html#kernel-synchronization" data-page="Notesse32.html"><span>8.4</span>Kernel synchronization</a><a class="toc-link toc-section" href="Notesse33.html#discretization" data-page="Notesse33.html"><span>8.5</span>Discretization</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch9.html#deep-learning-approaches" data-page="Notesch9.html"><span>9</span>Deep learning</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-9" title="Sections of Deep learning" aria-label="Sections of Deep learning"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-9" hidden><a class="toc-link toc-section" href="Notesse34.html#neural-ode" data-page="Notesse34.html"><span>9.1</span>Neural ODE</a><a class="toc-link toc-section" href="Notesse35.html#continuous-normalizing-flows1" data-page="Notesse35.html"><span>9.2</span>Continuous normalizing flows</a><a class="toc-link toc-section" href="Notesse36.html#action-and-endpoint-loss" data-page="Notesse36.html"><span>9.3</span>Action and endpoint loss</a><a class="toc-link toc-section" href="Notesse37.html#flow-matching" data-page="Notesse37.html"><span>9.4</span>Flow matching</a><a class="toc-link toc-section" href="Notesse38.html#choosing-pairs" data-page="Notesse38.html"><span>9.5</span>Choosing pairs</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch10.html#wasserstein-gradient-flow" data-page="Notesch10.html"><span>10</span>Wasserstein Gradient Flow</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-10" title="Sections of Wasserstein Gradient Flow" aria-label="Sections of Wasserstein Gradient Flow"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-10" hidden><a class="toc-link toc-section" href="Notesse39.html#wasserstein-gradient-flow1" data-page="Notesse39.html"><span>10.1</span>The Wasserstein gradient</a><a class="toc-link toc-section" href="Notesse40.html#three-energies" data-page="Notesse40.html"><span>10.2</span>Three energies</a><a class="toc-link toc-section" href="Notesse41.html#displacement-convexity" data-page="Notesse41.html"><span>10.3</span>Displacement convexity</a><a class="toc-link toc-section" href="Notesse42.html#metric-formulation" data-page="Notesse42.html"><span>10.4</span>Metric formulation</a><a class="toc-link toc-section" href="Notesse43.html#evi-and-contraction" data-page="Notesse43.html"><span>10.5</span>EVI and contraction</a><a class="toc-link toc-section" href="Notesse44.html#minimizing-movements" data-page="Notesse44.html"><span>10.6</span>Minimizing movements</a><a class="toc-link toc-section" href="Notesse45.html#transport-hessian-metric" data-page="Notesse45.html"><span>10.7</span>Transport Hessian Metric</a><a class="toc-link toc-section" href="Notesse46.html#nonlocal-ot-and-bb" data-page="Notesse46.html"><span>10.8</span>Nonlocal OT and BB</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch11.html#singlecell-biology" data-page="Notesch11.html"><span>11</span>Single-cell biology</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-11" title="Sections of Single-cell biology" aria-label="Sections of Single-cell biology"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-11" hidden><a class="toc-link toc-section" href="Notesse47.html#data-and-sampling" data-page="Notesse47.html"><span>11.1</span>Data and sampling</a><a class="toc-link toc-section" href="Notesse48.html#preprocessing" data-page="Notesse48.html"><span>11.2</span>Preprocessing</a><a class="toc-link toc-section" href="Notesse49.html#ot-between-snapshots" data-page="Notesse49.html"><span>11.3</span>OT between snapshots</a><a class="toc-link toc-section" href="Notesse50.html#growth-and-fate" data-page="Notesse50.html"><span>11.4</span>Growth and fate</a><a class="toc-link toc-section" href="Notesse51.html#continuous-time" data-page="Notesse51.html"><span>11.5</span>Continuous time</a><a class="toc-link toc-section" href="Notesse52.html#other-designs" data-page="Notesse52.html"><span>11.6</span>Other designs</a><a class="toc-link toc-section" href="Notesse53.html#validation" data-page="Notesse53.html"><span>11.7</span>Validation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-A" title="Sections of Proximal Operator" aria-label="Sections of Proximal Operator"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-A" hidden><a class="toc-link toc-section" href="Notesse54.html#proximal-operator1" data-page="Notesse54.html"><span>A.1</span>Proximal Operator</a><a class="toc-link toc-section" href="Notesse55.html#proximal-gradient-descent" data-page="Notesse55.html"><span>A.2</span>Proximal Gradient Descent</a><a class="toc-link toc-section" href="Notesse56.html#primaldual-algorithm" data-page="Notesse56.html"><span>A.3</span>Primal-dual Algorithm</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a></div><div id="group-B" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 815 -->
+      <!-- l. 1039 -->
     <h3 class='sectionHead' id='entropic-regularization1'><span class='titlemark'>3.1   </span> <a id='x12-130003.1'></a>Entropic Regularization</h3>
-<!-- l. 817 --><p class='noindent'>The discrete entropy of a coupling matrix is defined as \begin {equation}  H(\mathbf {P}) := -\sum _{i,j} P_{ij} \log (P_{ij} - 1),  \tag {3.1} \end {equation}<a id='x12-13001r1'></a> with an analogous definition for vectors, with
+
+<!-- l. 1041 --><p class='noindent'>The discrete entropy of a coupling matrix is defined as \begin {equation}  H(\mathbf {P}) := -\sum _{i,j} P_{ij} \log (P_{ij} - 1),  \tag {3.1} \end {equation}<a id='x12-13001r1'></a> with an analogous definition for vectors, with
 the convention that \(\mathbf {H}(\mathbf {a}) = -\infty \) if one of the entries is \(0\) or negative. The function \(H\) is \(1\)-strongly concave,
 because its Hessian is \(\nabla ^2 H(P) = -\text {diag}(1/P_{ij})\) and \(P_{ij} \leq 1\). The idea of the entropic regularization of optimal transport is to use \(-H\)
 as a regularizing function to obtain approximate solutions to the original transport problem
 (<a class='eqref-fixed' href='Notesse5.html#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a>).
 </p>
     <div class='newtheorem'>
-<!-- l. 823 --><p class='noindent'><span class='head'>
+<!-- l. 1047 --><p class='noindent'><span class='head'>
 <a id='x12-13002r1'></a>
-
-<span class='cmbx-10x-x-109'>Definition 3.1.1.</span>  </span><span class='cmti-10x-x-109'>The entropic regularization of the Kantorovich OT is defined as </span><a id='eq-eqn-OT_entropic-3-2'></a>\begin {align} \tag {3.2} \label {eqn:OT_entropic} L_{\mathbf {C}}^{\epsilon }(\mathbf {a}, \mathbf {b}) = W_{\epsilon }(\mathbf {a}, \mathbf {b}) = \min _{\mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}).  \end {align}
+<span class='cmbx-10x-x-109'>Definition 3.1.1.</span>  </span><span class='cmti-10x-x-109'>The entropic regularization of the Kantorovich OT is defined as </span><a class="eq-target" id="eq-eqn-OT_entropic-3-2"></a>\begin {align} \tag {3.2} \label {eqn:OT_entropic} L_{\mathbf {C}}^{\epsilon }(\mathbf {a}, \mathbf {b}) = W_{\epsilon }(\mathbf {a}, \mathbf {b}) = \min _{\mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}).  \end {align}
 </p>
     </div>
-<!-- l. 828 --><p class='indent'>     Here we use two notations for the entropic approximation. The two notations \(L_{\mathbf {C}}^{\epsilon }(\mathbf {a}, \mathbf {b})\) and \(W_{\epsilon }(\mathbf {a}, \mathbf {b})\) will be used
+<!-- l. 1052 --><p class='indent'>
+</p>
+    <div class='revision'>
+<!-- l. 1055 --><p class='indent'>    <span class='cmbx-10x-x-109'>The sign of the entropy term. </span>Let \(U(a,b)\) be the set of feasible matrices in Section 2.2. For \(\epsilon &gt;0\) we solve \[ \min _{P\in U(a,b)} \langle C,P\rangle +\epsilon R(P), \qquad R(P)=\sum _{ij}P_{ij}(\log P_{ij}-1). \] Here \(0\log 0=0\)
+by continuity. The entropy in this convention is \(H=-R\). In particular, the subtraction of \(1\) is outside the logarithm.
+This choice gives \(\partial R/\partial P_{ij}=\log P_{ij}\) in the interior. Since \(R\) is strictly convex and the feasible set is compact and convex, the
+minimizer \(P_\epsilon \) exists and is unique for finite costs.
+</p><!-- l. 1062 --><p class='indent'>    Take \(a=b=(1/2,1/2)^T\) and \(C_{11}=C_{22}=0\), \(C_{12}=C_{21}=c&gt;0\). If \(P_{12}=s\), then \(P_{21}=s\) and \(P_{11}=P_{22}=1/2-s\). Differentiating with respect to \(s\) gives \[ 2c+2\epsilon \log \frac {s}{1/2-s}=0,\qquad s=\frac {1}{2(1+\exp (c/\epsilon ))}. \] Thus the off-diagonal entries are
+positive for any \(\epsilon &gt;0\), although neither of them is used in the unregularized problem.
+</p>
+    <figure class="lab" data-plot="entropy">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+<!-- l. 1071 --><p class='indent'>    Here we use two notations for the entropic approximation. The two notations \(L_{\mathbf {C}}^{\epsilon }(\mathbf {a}, \mathbf {b})\) and \(W_{\epsilon }(\mathbf {a}, \mathbf {b})\) will be used
 interchangeably hereafter.
-</p><!-- l. 831 --><p class='indent'>    Since the objective is an \(\epsilon \)-strongly convex function, Problem (<a class='eqref-fixed' href='#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) has a unique optimal solution. The
+</p><!-- l. 1073 --><p class='indent'>    Since the objective is an \(\epsilon \)-strongly convex function, Problem (<a class='eqref-fixed' href='#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) has a unique optimal solution. The
 idea to regularize the optimal transport problem by an entropic term can be traced back to modeling ideas in
 transportation theory: Actual traffic patterns in a network do not agree with those predicted by
 the solution of the optimal transport problem. Indeed, the former are more diffuse than the
@@ -201,33 +181,51 @@ that is able to form a more “blurred” prediction of traffic given marginals 
 costs.
 </p>
     <div class='newtheorem'>
-<!-- l. 833 --><p class='noindent'><span class='head'>
+<!-- l. 1075 --><p class='noindent'><span class='head'>
 <a id='x12-13003r2'></a>
+
 <span class='cmbx-10x-x-109'>Proposition 3.1.2 </span>(Convergence with \(\epsilon \))<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The unique solution </span>\(\mathbf {P}_{\epsilon }^*\) <span class='cmti-10x-x-109'>of (</span><a class='eqref-fixed' href='#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a><span class='cmti-10x-x-109'>) converges to the optimal solution with
 maximal entropy within the set of all optimal solutions of the Kantorovich problem, namely </span>\begin {equation}  \lim _{\epsilon \to 0}\mathbf {P}^*_{\epsilon } = \underset { \mathbf {P}}{\mathrm {argmin}} \left \{-H(\mathbf {P}) : \mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b}), \ \ \langle \mathbf {P}, \mathbf {C} \rangle = L_{\mathbf {C}}(\mathbf {a}, \mathbf {b})\right \},  \tag {3.3} \end {equation}<a id='x12-13004r2'></a> <span class='cmti-10x-x-109'>so that in
 particular </span>\begin {equation}  \lim _{\epsilon \to 0} L_{C}^{\epsilon }(\mathbf {a}, \mathbf {b}) = L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}).  \tag {3.4} \end {equation}<a id='x12-13005r3'></a> <span class='cmti-10x-x-109'>One also has </span>\begin {equation}  \lim _{\epsilon \to \infty }\mathbf {P}^*_{\epsilon } = \mathbf {a} \otimes \mathbf {b} = \mathbf {a}\mathbf {b}^{\mathrm {T}} = (a_i b_j)_{i,j}.  \tag {3.5} \end {equation}<a id='x12-13006r4'></a>
 </p>
     </div>
-<!-- l. 846 --><p class='indent'>
-</p><!-- l. 848 --><p class='indent'>    Defining the Kullback–Leibler divergence between couplings as \begin {equation}  \text {KL}(\mathbf {P}|\mathbf {K}) = \sum _{i,j} P_{ij} \log \left (\frac {P_{ij}}{K_{ij}}\right ) -P_{ij} + K_{ij}, \tag {4.6}  \end {equation}<a id='x12-13007r5'></a> the unique solution \(\mathbf {P}^*_{\epsilon }\) of (<a class='eqref-fixed' href='#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) is a
+<!-- l. 1088 --><p class='indent'>
+</p>
+    <div class='revision'>
+<!-- l. 1091 --><p class='indent'>    <span class='cmbx-10x-x-109'>Which optimizer is selected? </span>Denote by \(P_0\) a minimizer of the unregularized problem having the
+largest entropy among all minimizers. Comparing \(P_\epsilon \) with \(P_0\), we obtain \[ 0\leq \langle C,P_\epsilon -P_0\rangle \leq \epsilon (R(P_0)-R(P_\epsilon )). \] The right hand side tends to zero as \(\epsilon \to 0\),
+since \(R\) is bounded on \(U(a,b)\). Hence every accumulation point is optimal for the linear program. On the other hand, \(R(P_\epsilon )\leq R(P_0)\),
+so strict convexity selects precisely \(P_0\). This proves convergence of the whole sequence. Dividing the objective by
+\(\epsilon \) and letting \(\epsilon \to \infty \) gives the minimizer of \(R\) alone, namely \(ab^T\) for probability vectors. This last assertion follows also by
+expanding \(\KL (P\mid ab^T)\).
+</p>
+    </div>
+<!-- l. 1100 --><p class='indent'>    Defining the Kullback–Leibler divergence between couplings as \begin {equation}  \text {KL}(\mathbf {P}|\mathbf {K}) = \sum _{i,j} P_{ij} \log \left (\frac {P_{ij}}{K_{ij}}\right ) -P_{ij} + K_{ij}, \tag {4.6}  \end {equation}<a id='x12-13007r5'></a> the unique solution \(\mathbf {P}^*_{\epsilon }\) of (<a class='eqref-fixed' href='#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) is a
 projection onto \(\mathbf {U}(\mathbf {a}, \mathbf {b})\) of the Gibbs kernel associated to the cost matrix \(\mathbf {C}\) as \[ \mathbf {K} := e^{-\frac {\mathbf {C}}{\epsilon }}. \] Indeed one has that using the
-definition above that <a id='eq-eqn-KL_proj-3-6'></a>\begin {equation} \tag {3.6} \label {eqn:KL_proj} \mathbf {P}^*_{\epsilon } = \text {Proj}_{\mathbf {U}(\mathbf {a},\mathbf {b})}^{\text {KL}}(\mathbf {K}) := \underset { \mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})}{\mathrm {argmin}} \text {KL}(\mathbf {P} | \mathbf {K}).  \end {equation}<a id='x12-13008r6'></a> In other words, the unique solution of the entropic OT is the projection of \(\mathbf {K}\) onto \(\mathbf {U}(\mathbf {a},\mathbf {b})\) with
+definition above that <a class="eq-target" id="eq-eqn-KL_proj-3-6"></a>\begin {equation} \tag {3.6} \label {eqn:KL_proj} \mathbf {P}^*_{\epsilon } = \text {Proj}_{\mathbf {U}(\mathbf {a},\mathbf {b})}^{\text {KL}}(\mathbf {K}) := \underset { \mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})}{\mathrm {argmin}} \text {KL}(\mathbf {P} | \mathbf {K}).  \end {equation}<a id='x12-13008r6'></a> In other words, the unique solution of the entropic OT is the projection of \(\mathbf {K}\) onto \(\mathbf {U}(\mathbf {a},\mathbf {b})\) with
 respect to KL divergence.
 </p>
     <div class='newtheorem'>
-<!-- l. 862 --><p class='noindent'><span class='head'>
+<!-- l. 1114 --><p class='noindent'><span class='head'>
 <a id='x12-13009r3'></a>
 <span class='cmbx-10x-x-109'>Definition 3.1.3 </span>(Entropic regularization between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>For discrete measures of the form
 (</span><a class='eqref-fixed' href='Notesse5.html#eq-eqn-discrete_measure02-2-5' title='eqn:discrete_measure02'>2.5</a><span class='cmti-10x-x-109'>), the definition of regularized optimal transport extends naturally to </span>\begin {equation}  \mathcal {L}_{c}^{\epsilon }(\alpha , \beta ) := L_{\mathbf {C}}^{\epsilon }(a, b),  \tag {3.7} \end {equation}<a id='x12-13010r7'></a> <span class='cmti-10x-x-109'>with cost </span>\( C_{ij} = c(x_i, y_j) \)<span class='cmti-10x-x-109'>, to emphasize the
 dependency with respect to the positions </span>\( (x_i, y_j) \) <span class='cmti-10x-x-109'>supporting the input measures.</span>
-
 </p>
     </div>
-<!-- l. 868 --><p class='indent'>
-
+<!-- l. 1120 --><p class='indent'>
 </p>
-    <!-- l. 875 -->
-<!-- l. 875 -->
+    <div class='revision'>
+<!-- l. 1123 --><p class='indent'>    <span class='cmbx-10x-x-109'>KL projection. </span>For nonnegative matrices of the same size let \[ \KL (P\mid K)=\sum _{ij}\left (P_{ij}\log \frac {P_{ij}}{K_{ij}}-P_{ij}+K_{ij}\right ). \] An entry \(P_{ij}&gt;0\) with \(K_{ij}=0\) has infinite cost; two
+zero entries contribute zero. Let \(K_{ij}=\exp (-C_{ij}/\epsilon )\). Substitution gives \(\epsilon \KL (P\mid K)=\langle C,P\rangle +\epsilon R(P)+\epsilon \sum _{ij}K_{ij}\). Since the last term is independent of \(P\), we only need
+to project \(K\) onto \(U(a,b)\) in the sense of KL. The locations of the particles enter this problem through
+\(K\).
+</p>
+
+    </div>
+
+    <!-- l. 1138 -->
+<!-- l. 1138 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesch3.html">Previous</a>
         <a class="next-link" href="Notesse8.html">Next</a>

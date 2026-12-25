@@ -90,15 +90,19 @@
       }
     };
   </script>
-  <script defer src="assets/site-20260530.js"></script>
-  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
-</head>
+  <script defer src="assets/review.js"></script>
+  <script async id="MathJax-script" src="assets/es5/tex-chtml-full.js"></script>
+<link rel="stylesheet" href="assets/review.css">
+ <meta name="robots" content="noindex,nofollow">
+ 
+ <script defer src="assets/plots.js"></script>
+ </head>
 <body class="content-page" data-page="Notesse12.html">
   
 <header class="site-header">
   <a class="mobile-brand" href="index.html">Dynamical OT</a>
-  <button class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Contents</button>
-  <nav aria-label="Site links">
+  <button aria-label="Contents" title="Contents" class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+  <nav aria-label="Site links"><span class="edition">Review edition</span>
     <a href="index.html">home</a>
     <a href="Notesli1.html">structure</a>
     <a href="Notesap2.html">exercises</a>
@@ -115,68 +119,25 @@
     </span>
   </a>
   <div class="sidebar-section">Forage</div>
-  <div class="toc-list">
-    <a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a>
-    <a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a>
-    <a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a>
-    <a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a>
-    <a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a>
-    <a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge v.s. Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-monge" data-page="Notesse5.html"><span>2.2.1</span>Discrete Monge</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-kantorovich" data-page="Notesse5.html"><span>2.2.2</span>Discrete Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a>
-    <a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a>
-    <a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Sinkhorn in Log-Domain</a>
-    <a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a>
-    <a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#dykstras-algorithm" data-page="Notesse10.html"><span>4.1.1</span>Dykstra’s Algorithm</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#alternative-derivations-of-dykstra" data-page="Notesse10.html"><span>4.1.2</span>Alternative Derivations of Dykstra</a>
-    <a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a>
-    <a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#sot-formulation" data-page="Notesse12.html"><span>4.3.1</span>sOT: Formulation</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#entropic-sot" data-page="Notesse12.html"><span>4.3.2</span>Entropic sOT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#general-sinkhorn-for-sot" data-page="Notesse12.html"><span>4.3.3</span>General Sinkhorn for sOT</a>
-    <a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wassertein Barycenter</a>
-    <a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a>
-    <a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a>
-    <a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a>
-    <a class="toc-link toc-subsection" href="Notesse16.html#continuous-normalizing-flows" data-page="Notesse16.html"><span>5.3.1</span>Continuous Normalizing Flows</a>
-    <a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product" data-page="Notesse17.html"><span>5.4.1</span>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#review-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.2</span>Review: Gradient Flow Dynamics</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.3</span>Wasserstein Gradient Flow Dynamics</a>
-    <a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-flow-implict-euler-scheme-in-wasserstein-metric" data-page="Notesse18.html"><span>5.5.1</span>JKO Flow: Implict Euler Scheme in Wasserstein Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-dynamical-form" data-page="Notesse18.html"><span>5.5.2</span>JKO Scheme in Dynamical Form</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-finite-dimensional-case" data-page="Notesse18.html"><span>5.5.3</span>JKO Scheme in Finite Dimensional Case</a>
-    <a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fish-Rao Problem</a>
-    <a class="toc-link toc-chapter" href="Notesch7.html#deep-learning-approaches" data-page="Notesch7.html"><span>7</span>Deep Learning Approaches</a>
-    <a class="toc-link toc-chapter" href="Notesch8.html#ext-dynamical-ot" data-page="Notesch8.html"><span>8</span>Ext. Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse20.html#wasserstein-gradient-flow" data-page="Notesse20.html"><span>8.1</span>Wasserstein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse21.html#transport-hessian-metric" data-page="Notesse21.html"><span>8.2</span>Transport Hessian Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-distance" data-page="Notesse21.html"><span>8.2.1</span>Transport Hessian Distance</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow" data-page="Notesse21.html"><span>8.2.2</span>Transport Hessian Gradient Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-newton-flow" data-page="Notesse21.html"><span>8.2.3</span>Transport Newton Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow-vs-stein-gradient-flow" data-page="Notesse21.html"><span>8.2.4</span>Transport Hessian Gradient Flow v.s. Stein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse22.html#nonlocal-ot-and-bb" data-page="Notesse22.html"><span>8.3</span>Nonlocal OT and BB</a>
-    <a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse23.html#proximal-operator1" data-page="Notesse23.html"><span>A.1</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse24.html#proximal-gradient-descent" data-page="Notesse24.html"><span>A.2</span>Proximal Gradient Descent</a>
-    <a class="toc-link toc-section" href="Notesse25.html#primaldual-algorithm" data-page="Notesse25.html"><span>A.3</span>Primal-dual Algorithm</a>
-    <a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a>
-  </div>
-</nav>
+  <div class="toc-list"><div class="chap-row"><a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-1" title="Sections of Preliminaries" aria-label="Sections of Preliminaries"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-1" hidden><a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a><a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a><a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-2" title="Sections of Static OT" aria-label="Sections of Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-2" hidden><a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge and Kantorovich</a><a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a><a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-3" title="Sections of Entropic Regularization" aria-label="Sections of Entropic Regularization"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-3" hidden><a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a><a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a><a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Log-domain Sinkhorn</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-4" title="Sections of Unbalanced Static OT" aria-label="Sections of Unbalanced Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-4" hidden><a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a><a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a><a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a><a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wasserstein barycenter</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-5" title="Sections of Dynamical OT" aria-label="Sections of Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-5" hidden><a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a><a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a><a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a><a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a><a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-6" title="Sections of Unbalanced Dynamical OT" aria-label="Sections of Unbalanced Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-6" hidden><a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fisher–Rao problem</a><a class="toc-link toc-section" href="Notesse20.html#transport-and-reaction" data-page="Notesse20.html"><span>6.2</span>Transport and reaction</a><a class="toc-link toc-section" href="Notesse21.html#optimality-equations" data-page="Notesse21.html"><span>6.3</span>Optimality equations</a><a class="toc-link toc-section" href="Notesse22.html#two-point-masses" data-page="Notesse22.html"><span>6.4</span>Two point masses</a><a class="toc-link toc-section" href="Notesse23.html#a-discrete-solver" data-page="Notesse23.html"><span>6.5</span>A discrete solver</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch7.html#ot-on-graphs" data-page="Notesch7.html"><span>7</span>OT on Graphs</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-7" title="Sections of OT on Graphs" aria-label="Sections of OT on Graphs"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-7" hidden><a class="toc-link toc-section" href="Notesse24.html#reversibility" data-page="Notesse24.html"><span>7.1</span>Reversibility</a><a class="toc-link toc-section" href="Notesse25.html#flux-and-action" data-page="Notesse25.html"><span>7.2</span>Flux and action</a><a class="toc-link toc-section" href="Notesse26.html#logarithmic-mean" data-page="Notesse26.html"><span>7.3</span>Logarithmic mean</a><a class="toc-link toc-section" href="Notesse27.html#two-vertices" data-page="Notesse27.html"><span>7.4</span>Two vertices</a><a class="toc-link toc-section" href="Notesse28.html#computation" data-page="Notesse28.html"><span>7.5</span>Computation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch8.html#syncot-and-unsyncot" data-page="Notesch8.html"><span>8</span>SyncOT and UnSyncOT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-8" title="Sections of SyncOT and UnSyncOT" aria-label="Sections of SyncOT and UnSyncOT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-8" hidden><a class="toc-link toc-section" href="Notesse29.html#two-spaces" data-page="Notesse29.html"><span>8.1</span>Two spaces</a><a class="toc-link toc-section" href="Notesse30.html#monge-synchronization" data-page="Notesse30.html"><span>8.2</span>Monge synchronization</a><a class="toc-link toc-section" href="Notesse31.html#density-synchronization" data-page="Notesse31.html"><span>8.3</span>Density synchronization</a><a class="toc-link toc-section" href="Notesse32.html#kernel-synchronization" data-page="Notesse32.html"><span>8.4</span>Kernel synchronization</a><a class="toc-link toc-section" href="Notesse33.html#discretization" data-page="Notesse33.html"><span>8.5</span>Discretization</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch9.html#deep-learning-approaches" data-page="Notesch9.html"><span>9</span>Deep learning</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-9" title="Sections of Deep learning" aria-label="Sections of Deep learning"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-9" hidden><a class="toc-link toc-section" href="Notesse34.html#neural-ode" data-page="Notesse34.html"><span>9.1</span>Neural ODE</a><a class="toc-link toc-section" href="Notesse35.html#continuous-normalizing-flows1" data-page="Notesse35.html"><span>9.2</span>Continuous normalizing flows</a><a class="toc-link toc-section" href="Notesse36.html#action-and-endpoint-loss" data-page="Notesse36.html"><span>9.3</span>Action and endpoint loss</a><a class="toc-link toc-section" href="Notesse37.html#flow-matching" data-page="Notesse37.html"><span>9.4</span>Flow matching</a><a class="toc-link toc-section" href="Notesse38.html#choosing-pairs" data-page="Notesse38.html"><span>9.5</span>Choosing pairs</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch10.html#wasserstein-gradient-flow" data-page="Notesch10.html"><span>10</span>Wasserstein Gradient Flow</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-10" title="Sections of Wasserstein Gradient Flow" aria-label="Sections of Wasserstein Gradient Flow"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-10" hidden><a class="toc-link toc-section" href="Notesse39.html#wasserstein-gradient-flow1" data-page="Notesse39.html"><span>10.1</span>The Wasserstein gradient</a><a class="toc-link toc-section" href="Notesse40.html#three-energies" data-page="Notesse40.html"><span>10.2</span>Three energies</a><a class="toc-link toc-section" href="Notesse41.html#displacement-convexity" data-page="Notesse41.html"><span>10.3</span>Displacement convexity</a><a class="toc-link toc-section" href="Notesse42.html#metric-formulation" data-page="Notesse42.html"><span>10.4</span>Metric formulation</a><a class="toc-link toc-section" href="Notesse43.html#evi-and-contraction" data-page="Notesse43.html"><span>10.5</span>EVI and contraction</a><a class="toc-link toc-section" href="Notesse44.html#minimizing-movements" data-page="Notesse44.html"><span>10.6</span>Minimizing movements</a><a class="toc-link toc-section" href="Notesse45.html#transport-hessian-metric" data-page="Notesse45.html"><span>10.7</span>Transport Hessian Metric</a><a class="toc-link toc-section" href="Notesse46.html#nonlocal-ot-and-bb" data-page="Notesse46.html"><span>10.8</span>Nonlocal OT and BB</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch11.html#singlecell-biology" data-page="Notesch11.html"><span>11</span>Single-cell biology</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-11" title="Sections of Single-cell biology" aria-label="Sections of Single-cell biology"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-11" hidden><a class="toc-link toc-section" href="Notesse47.html#data-and-sampling" data-page="Notesse47.html"><span>11.1</span>Data and sampling</a><a class="toc-link toc-section" href="Notesse48.html#preprocessing" data-page="Notesse48.html"><span>11.2</span>Preprocessing</a><a class="toc-link toc-section" href="Notesse49.html#ot-between-snapshots" data-page="Notesse49.html"><span>11.3</span>OT between snapshots</a><a class="toc-link toc-section" href="Notesse50.html#growth-and-fate" data-page="Notesse50.html"><span>11.4</span>Growth and fate</a><a class="toc-link toc-section" href="Notesse51.html#continuous-time" data-page="Notesse51.html"><span>11.5</span>Continuous time</a><a class="toc-link toc-section" href="Notesse52.html#other-designs" data-page="Notesse52.html"><span>11.6</span>Other designs</a><a class="toc-link toc-section" href="Notesse53.html#validation" data-page="Notesse53.html"><span>11.7</span>Validation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-A" title="Sections of Proximal Operator" aria-label="Sections of Proximal Operator"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-A" hidden><a class="toc-link toc-section" href="Notesse54.html#proximal-operator1" data-page="Notesse54.html"><span>A.1</span>Proximal Operator</a><a class="toc-link toc-section" href="Notesse55.html#proximal-gradient-descent" data-page="Notesse55.html"><span>A.2</span>Proximal Gradient Descent</a><a class="toc-link toc-section" href="Notesse56.html#primaldual-algorithm" data-page="Notesse56.html"><span>A.3</span>Primal-dual Algorithm</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a></div><div id="group-B" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 1756 -->
+      <!-- l. 2165 -->
     <h3 class='sectionHead' id='supervised-ot'><span class='titlemark'>4.3   </span> <a id='x18-210004.3'></a>Supervised Optimal Transport</h3>
-<!-- l. 1758 --><p class='noindent'>While unbalanced OT and partial OT address issues with unbalanced marginals, other significant limitations
+<!-- l. 2167 --><p class='noindent'>While unbalanced OT and partial OT address issues with unbalanced marginals, other significant limitations
 remain in the standard OT framework, particularly with natural constraints on transport plans that arise in
 practical applications. For example, in scenarios where ground transportation is disrupted by natural
 disasters, certain locations demanding resources cannot be accessed from specific supply points.
@@ -184,63 +145,90 @@ This necessitates incorporating constraints directly into the optimal transport 
 setting some transport plan entries to zero. This scenario complicates the optimal transport
 problem as it turns the total possible transported mass into an uncertain variable due to these
 blockages.
-</p><!-- l. 1760 --><p class='indent'>    In the work of Cang et al. <span class='cite'>[<a href='Notesli2.html#Xcang2022supervised'>6</a>]</span>, the concept of supervised optimal transport (sOT) is introduced. This
+</p><!-- l. 2169 --><p class='indent'>    In the work of Cang et al. <span class='cite'>[<a href='Notesli2.html#Xcang2022supervised'>8</a>]</span>, the concept of supervised optimal transport (sOT) is introduced. This
 variant supervises the transport plan by imposing specific elementwise constraints, thereby optimizing both
 the total transported mass and the transport plan simultaneously. Unlike the partial OT problems that
-handle constraints through pre-defined inequalities <span class='cite'>[<a href='Notesli2.html#Xbenamou2015augmented'>3</a>]</span>, the constraints in sOT are dynamically determined
+handle constraints through pre-defined inequalities <span class='cite'>[<a href='Notesli2.html#Xbenamou2015augmented'>4</a>]</span>, the constraints in sOT are dynamically determined
 during the optimization process, based on the presence of ’infinity’ entries in the cost matrix. This method
-links closely with the unbalanced OT framework <span class='cite'>[<a href='Notesli2.html#Xchizat2018unbalanced'>12</a>]</span>, showcasing how sOT can be reformulated to integrate
+links closely with the unbalanced OT framework <span class='cite'>[<a href='Notesli2.html#Xchizat2018unbalanced'>16</a>]</span>, showcasing how sOT can be reformulated to integrate
 with these existing models, offering a novel approach to handling complex transport scenarios with inherent
 spatial constraints.
-</p><!-- l. 1765 --><p class='noindent'>
+</p><!-- l. 2174 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='sot-formulation'><span class='titlemark'>4.3.1   </span> <a id='x18-220004.3.1'></a>sOT: Formulation</h4>
-<!-- l. 1768 --><p class='noindent'>In the framework of sOT, the marginal measures \((\mathbf {a},\mathbf {b})\in \mathbb {R}_+^n\times \mathbb {R}_+^m\) do not necessarily have the same sum, and we
+<!-- l. 2177 --><p class='noindent'>In the framework of sOT, the marginal measures \((\mathbf {a},\mathbf {b})\in \mathbb {R}_+^n\times \mathbb {R}_+^m\) do not necessarily have the same sum, and we
 are interested in the cost matrix \(\mathbf {C} = (C_{ij})\) that contains \(\infty \) entries. The \(\infty \)-pattern of \(\mathbf {C}\) is defined as the set
-<a id='eq-eqn-infinifty_pattern-4-28'></a>\begin {align} \tag {4.28} \label {eqn:infinifty_pattern} \mathcal {P}_{\infty }(\mathbf {C}) = \{ (i,j): C_{ij} = \infty , \ i = 1,2,\cdots ,n, \ j = 1,2,\cdots ,m \},  \end {align}
-</p><!-- l. 1772 --><p class='indent'>    of positions of \(\mathbf {C}\) containing an infinity element. Similarly one can define 0-pattern of a transport plan \(\mathbf {P}\). By
+<a class="eq-target" id="eq-eqn-infinifty_pattern-4-28"></a>\begin {align} \tag {4.28} \label {eqn:infinifty_pattern} \mathcal {P}_{\infty }(\mathbf {C}) = \{ (i,j): C_{ij} = \infty , \ i = 1,2,\cdots ,n, \ j = 1,2,\cdots ,m \},  \end {align}
+</p><!-- l. 2181 --><p class='indent'>    of positions of \(\mathbf {C}\) containing an infinity element. Similarly one can define 0-pattern of a transport plan \(\mathbf {P}\). By
 virtue of the optimal transport, the 0-pattern of the optimal plan \(\mathbf {P}^*\) must contain the \(\infty \)-pattern of
 \(\mathbf {C}\), namely, \(\mathcal {P}_0(\mathbf {P}^*)\supseteq \mathcal {P}_{\infty }(\mathbf {C})\). We further define a feasible set \(\mathcal {A}_{\mathbf {C}}\) for the <span class='cmti-10x-x-109'>marginal blocked distribution</span> \((\boldsymbol \upmu ,\boldsymbol \upnu )\) as follows:
 \begin {align}  \mathcal {A}_{\mathbf {C}} = \Big \{ (\boldsymbol \upmu ,\boldsymbol \upnu )\in [0,\mathbf {a}]\times [0,\mathbf {b}] \ \Big |\ \exists \mathbf {P} \in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu , \mathbf {b}-\boldsymbol \upnu ) \text {\ such\ that\ } \langle \mathbf {P}, \mathbf {C} \rangle &lt; \infty \Big \},  \tag {4.29} \end {align}
-</p><!-- l. 1776 --><p class='indent'>    in which the inclusion \((\boldsymbol \upmu ,\boldsymbol \upnu )\in [0,\mathbf {a}]\times [0,\mathbf {b}]\) is entrywise, namely, \(\mu _i\in [0,a_i], i=1,2,\cdots n\) and \(\nu _j\in [0,b_j], j=1,2,\cdots m\).
-</p><!-- l. 1778 --><p class='indent'>    We define sOT as the following minimization problem <a id='eq-eqn-UUOT_formI-4-30'></a>\begin {align} \tag {4.30} \label {eqn:UUOT_formI} L_{\text {sOT}}(\mathbf {a},\mathbf {b};\mathbf {C}) := \min _{(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {B}} \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu , \mathbf {b}-\boldsymbol \upnu )} \langle \mathbf {P}, \mathbf {C} \rangle  \end {align}
-</p><!-- l. 1782 --><p class='indent'>    where \(\mathcal {B}:= \text {argmin}_{(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {A}_{\mathbf {C}}}\ \|\boldsymbol \upmu \|_1 + \|\boldsymbol \upnu \|_1\). In other words, we aim to find the optimal transport plan \(\mathbf {P}\) which transports the most marginal
+</p><!-- l. 2185 --><p class='indent'>    in which the inclusion \((\boldsymbol \upmu ,\boldsymbol \upnu )\in [0,\mathbf {a}]\times [0,\mathbf {b}]\) is entrywise, namely, \(\mu _i\in [0,a_i], i=1,2,\cdots n\) and \(\nu _j\in [0,b_j], j=1,2,\cdots m\).
+</p><!-- l. 2187 --><p class='indent'>    We define sOT as the following minimization problem <a class="eq-target" id="eq-eqn-UUOT_formI-4-30"></a>\begin {align} \tag {4.30} \label {eqn:UUOT_formI} L_{\text {sOT}}(\mathbf {a},\mathbf {b};\mathbf {C}) := \min _{(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {B}} \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu , \mathbf {b}-\boldsymbol \upnu )} \langle \mathbf {P}, \mathbf {C} \rangle  \end {align}
+</p><!-- l. 2191 --><p class='indent'>    where \(\mathcal {B}:= \text {argmin}_{(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {A}_{\mathbf {C}}}\ \|\boldsymbol \upmu \|_1 + \|\boldsymbol \upnu \|_1\). In other words, we aim to find the optimal transport plan \(\mathbf {P}\) which transports the most marginal
 density (blocks the least \((\boldsymbol \upmu ,\boldsymbol \upnu )\)) with minimal cost.
 
-</p><!-- l. 1784 --><p class='indent'>    The sOT in the forms (<a class='eqref-fixed' href='#eq-eqn-UUOT_formI-4-30' title='eqn:UUOT_formI'>4.30</a>) is a double optimization problem which is computationally challenging. Here,
-we recast it to the form of a single optimization: <a id='eq-eqn-UUOT_formII-4-31'></a>\begin {align} \tag {4.31} \label {eqn:UUOT_formII} L_{\text {sOT}}(\mathbf {a},\mathbf {b};\mathbf {C}) = \min _{\substack {(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {A}_{\mathbf {C}}\\ \mathbf {P}\in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu ,\mathbf {b}-\boldsymbol \upnu )}} \langle \mathbf {P}, \mathbf {C} \rangle + \gamma (\|\boldsymbol \upmu \|_1 + \|\boldsymbol \upnu \|_1)  \end {align}
-</p><!-- l. 1788 --><p class='indent'>    for sufficiently large \(\gamma \) depending on \(\mathbf {C}\). The equivalence between (<a class='eqref-fixed' href='#eq-eqn-UUOT_formI-4-30' title='eqn:UUOT_formI'>4.30</a>) and (<a class='eqref-fixed' href='#eq-eqn-UUOT_formII-4-31' title='eqn:UUOT_formII'>4.31</a>) is summarized in lemma
+</p><!-- l. 2193 --><p class='indent'>    The sOT in the forms (<a class='eqref-fixed' href='#eq-eqn-UUOT_formI-4-30' title='eqn:UUOT_formI'>4.30</a>) is a double optimization problem which is computationally challenging. Here,
+we recast it to the form of a single optimization: <a class="eq-target" id="eq-eqn-UUOT_formII-4-31"></a>\begin {align} \tag {4.31} \label {eqn:UUOT_formII} L_{\text {sOT}}(\mathbf {a},\mathbf {b};\mathbf {C}) = \min _{\substack {(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {A}_{\mathbf {C}}\\ \mathbf {P}\in \mathbf {U}(\mathbf {a}-\boldsymbol \upmu ,\mathbf {b}-\boldsymbol \upnu )}} \langle \mathbf {P}, \mathbf {C} \rangle + \gamma (\|\boldsymbol \upmu \|_1 + \|\boldsymbol \upnu \|_1)  \end {align}
+</p><!-- l. 2197 --><p class='indent'>    for sufficiently large \(\gamma \) depending on \(\mathbf {C}\). The equivalence between (<a class='eqref-fixed' href='#eq-eqn-UUOT_formI-4-30' title='eqn:UUOT_formI'>4.30</a>) and (<a class='eqref-fixed' href='#eq-eqn-UUOT_formII-4-31' title='eqn:UUOT_formII'>4.31</a>) is summarized in lemma
 <a href='#x18-22001r1'>4.3.1<!-- tex4ht:ref: lemma:equivalence  --></a>.
 </p>
     <div class='newtheorem'>
-<!-- l. 1790 --><p class='noindent'><span class='head'>
+<!-- l. 2199 --><p class='noindent'><span class='head'>
 <a id='x18-22001r1'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.3.1.</span>  </span> <span class='cmti-10x-x-109'>Given a cost matrix</span> \(\mathbf {C}\) <span class='cmti-10x-x-109'>with</span> \(\infty \)<span class='cmti-10x-x-109'>-pattern</span> \(\mathcal {P}_{\infty }(\mathbf {C})\)<span class='cmti-10x-x-109'>, The two sOT formulations (</span><a class='eqref-fixed' href='#eq-eqn-UUOT_formI-4-30' title='eqn:UUOT_formI'>4.30</a><span class='cmti-10x-x-109'>) and (</span><a class='eqref-fixed' href='#eq-eqn-UUOT_formII-4-31' title='eqn:UUOT_formII'>4.31</a><span class='cmti-10x-x-109'>) are
 equivalent for sufficiently large</span> \(\gamma \)<span class='cmti-10x-x-109'>.</span>
 </p>
     </div>
-<!-- l. 1792 --><p class='indent'>
-</p><!-- l. 1794 --><p class='indent'>    Note that \(\mathcal {A}_{\mathbf {C}}\) is always non-empty, we can therefore rewrite the formulation (<a class='eqref-fixed' href='#eq-eqn-UUOT_formII-4-31' title='eqn:UUOT_formII'>4.31</a>) in a simpler form:
-<a id='eq-eqn-UUOT_formIII-4-32'></a>\begin {align} \tag {4.32} \label {eqn:UUOT_formIII} L_{\text {sOT}}(\mathbf {a},\mathbf {b};\mathbf {C}) = \min _{\mathbf {P}\in \mathbf {U}(\le \mathbf {a},\le \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle + \gamma (\|\mathbf {a}-\mathbf {P}\mathbb {1}\|_1 + \|\mathbf {b}-\mathbf {P}^{\mathrm {T}}\mathbb {1}\|_1).  \end {align}
-</p><!-- l. 1802 --><p class='noindent'>
+<!-- l. 2201 --><p class='indent'>
+</p><!-- l. 2203 --><p class='indent'>    Note that \(\mathcal {A}_{\mathbf {C}}\) is always non-empty, we can therefore rewrite the formulation (<a class='eqref-fixed' href='#eq-eqn-UUOT_formII-4-31' title='eqn:UUOT_formII'>4.31</a>) in a simpler form:
+<a class="eq-target" id="eq-eqn-UUOT_formIII-4-32"></a>\begin {align} \tag {4.32} \label {eqn:UUOT_formIII} L_{\text {sOT}}(\mathbf {a},\mathbf {b};\mathbf {C}) = \min _{\mathbf {P}\in \mathbf {U}(\le \mathbf {a},\le \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle + \gamma (\|\mathbf {a}-\mathbf {P}\mathbb {1}\|_1 + \|\mathbf {b}-\mathbf {P}^{\mathrm {T}}\mathbb {1}\|_1).  \end {align}
+</p>
+    <div class='revision'>
+<!-- l. 2209 --><p class='indent'>    <span class='cmbx-10x-x-109'>When some pairs are forbidden. </span>Let \(E=\{(i,j):C_{ij}&lt;\infty \}\). We first maximize \(\sum _{ij}P_{ij}\) subject to the two upper bounds and \(P_{ij}=0\)
+outside \(E\). Among all maximizers we minimize the transport cost <span class='cite'>[<a href='Notesli2.html#Xcang2022supervised'>8</a>]</span>. Setting a forbidden entry to a very large
+finite number and insisting on exact marginals solves a different problem.
+</p><!-- l. 2211 --><p class='indent'>    For instance, let \(a=(0.7,0.3)\), \(b=(0.4,0.6)\). Suppose that the first source can reach only the first target while the second can
+reach both. The largest transported mass is \(0.4+0.3=0.7\). For the penalized formulation the two residuals together
+contribute \(\gamma (\sum _i a_i+\sum _j b_j-2\sum _{ij}P_{ij})\). Thus each transported unit earns \(2\gamma \). On a finite polytope a sufficiently large \(\gamma \) enforces the maximal
+mass: compare the objective at its finitely many vertices. This argument is for the linear problem, before
+adding entropy.
+</p>
+    <figure class="lab" data-plot="blocked">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+<!-- l. 2219 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='entropic-sot'><span class='titlemark'>4.3.2   </span> <a id='x18-230004.3.2'></a>Entropic sOT</h4>
-<!-- l. 1806 --><p class='noindent'>We now consider the entropic regularization of sOT (<a class='eqref-fixed' href='#eq-eqn-UUOT_formII-4-31' title='eqn:UUOT_formII'>4.31</a>): <a id='eq-eqn-EntropicUUOT_formI-4-33'></a>\begin {align} \tag {4.33} \label {eqn:EntropicUUOT_formI} \min _{\substack {(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {A}_{\textbf {C}}\\ \textbf {P}\in \mathbf {U}(\textbf {a}-\boldsymbol \upmu ,\textbf {b}-\boldsymbol \upnu )}} \langle \textbf {P}, \textbf {C} \rangle - \epsilon H(\textbf {P}) + \gamma (\|\boldsymbol \upmu \|_1 + \|\boldsymbol \upnu \|_1)  \end {align}
-</p><!-- l. 1810 --><p class='indent'>    or equivalently <a id='eq-eqn-EntropicUUOT_formII-4-34'></a>\begin {align} \tag {4.34} \label {eqn:EntropicUUOT_formII} \min _{\textbf {P} \in \mathbf {U}(\le \textbf {a}, \le \textbf {b})} \langle \textbf {P}, \textbf {C} \rangle - \epsilon H(\textbf {P}) + \gamma (\|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1) .  \end {align}
-</p><!-- l. 1814 --><p class='indent'>    It is well known that the unique solution \(\textbf {P}_{\epsilon }^*\) of (<a class='eqref-fixed' href='#eq-eqn-EntropicUUOT_formII-4-34' title='eqn:EntropicUUOT_formII'>4.34</a>) converges to the optimal solution with maximal
-entropy within the set of all optimal solutions of the problem (<a class='eqref-fixed' href='#eq-eqn-UUOT_formIII-4-32' title='eqn:UUOT_formIII'>4.32</a>).
-</p><!-- l. 1816 --><p class='indent'>    Taking \(\textbf {K} = \exp (-\textbf {C}/\epsilon )\) as the Gibbs kernel, sOT problem (<a class='eqref-fixed' href='#eq-eqn-EntropicUUOT_formII-4-34' title='eqn:EntropicUUOT_formII'>4.34</a>) can be rewritten in terms of the KL divergence as:
-<a id='eq-eqn-KLUUOT_formI-4-35'></a>\begin {align} \tag {4.35} \label {eqn:KLUUOT_formI} \min _{\textbf {P} \in \mathbf {U}(\le \textbf {a}, \le \textbf {b})} \epsilon \text {KL}(\textbf {P}|\textbf {K}) + \gamma (\|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1),  \end {align}
-</p><!-- l. 1820 --><p class='indent'>    or equivalently <a id='eq-eqn-KLUUOT_formII-4-36'></a>\begin {align} \tag {4.36} \label {eqn:KLUUOT_formII} \min _{\textbf {P} \in \mathbb {R}_{+}^{n\times m}} \epsilon \text {KL}(\textbf {P}|\textbf {K}) + \gamma \|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \iota _{[0,\textbf {a}]}(\textbf {P}\mathbb {1}) + \gamma \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1 + \iota _{[0,\textbf {b}]}(\textbf {P}^{\mathrm {T}}\mathbb {1}).  \end {align}
-</p><!-- l. 1825 --><p class='indent'>    Note that the entropic sOT (<a class='eqref-fixed' href='#eq-eqn-KLUUOT_formII-4-36' title='eqn:KLUUOT_formII'>4.36</a>) matches with the unbalanced OT (<a class='eqref-fixed' href='Notesse10.html#eq-eqn-OT_unbalanced-4-1' title='eqn:OT_unbalanced'>4.1</a>) with the choices:
-<a id='eq-eqn-psi1_psi2-4-37'></a>\begin {align} \tag {4.37} \label {eqn:psi1_psi2} \phi _1(\mathbf {P}) &amp;= \psi _1(\mathbf {P}\mathbb {1}) = \gamma \|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \iota _{[0,\textbf {a}]}(\textbf {P}\mathbb {1}), \\ \phi _2(\mathbf {P}) &amp;= \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}) = \gamma \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1 + \iota _{[0,\textbf {b}]}(\textbf {P}^{\mathrm {T}}\mathbb {1}).  \tag {4.38} \end {align}
-</p><!-- l. 1830 --><p class='indent'>    Therefore we only need to compute the proximal operators \(\mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}}(\cdot )\) and insert them into the general Sinkhorn
-(<a class='eqref-fixed' href='Notesse10.html#eq-eqn-generalSinkhorn-4-20' title='eqn:generalSinkhorn'>4.20</a>).
-</p><!-- l. 1835 --><p class='noindent'>
-</p>
+<!-- l. 2223 --><p class='noindent'>We now consider the entropic regularization of sOT (<a class='eqref-fixed' href='#eq-eqn-UUOT_formII-4-31' title='eqn:UUOT_formII'>4.31</a>): <a class="eq-target" id="eq-eqn-EntropicUUOT_formI-4-33"></a>\begin {align} \tag {4.33} \label {eqn:EntropicUUOT_formI} \min _{\substack {(\boldsymbol \upmu ,\boldsymbol \upnu )\in \mathcal {A}_{\textbf {C}}\\ \textbf {P}\in \mathbf {U}(\textbf {a}-\boldsymbol \upmu ,\textbf {b}-\boldsymbol \upnu )}} \langle \textbf {P}, \textbf {C} \rangle - \epsilon H(\textbf {P}) + \gamma (\|\boldsymbol \upmu \|_1 + \|\boldsymbol \upnu \|_1)  \end {align}
+</p><!-- l. 2227 --><p class='indent'>    or equivalently <a class="eq-target" id="eq-eqn-EntropicUUOT_formII-4-34"></a>\begin {align} \tag {4.34} \label {eqn:EntropicUUOT_formII} \min _{\textbf {P} \in \mathbf {U}(\le \textbf {a}, \le \textbf {b})} \langle \textbf {P}, \textbf {C} \rangle - \epsilon H(\textbf {P}) + \gamma (\|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1) .  \end {align}
+</p><!-- l. 2231 --><p class='indent'>    It is well known that the unique solution \(\textbf {P}_{\epsilon }^*\) of (<a class='eqref-fixed' href='#eq-eqn-EntropicUUOT_formII-4-34' title='eqn:EntropicUUOT_formII'>4.34</a>) converges to the optimal solution with maximal
 
+entropy within the set of all optimal solutions of the problem (<a class='eqref-fixed' href='#eq-eqn-UUOT_formIII-4-32' title='eqn:UUOT_formIII'>4.32</a>).
+</p><!-- l. 2233 --><p class='indent'>    Taking \(\textbf {K} = \exp (-\textbf {C}/\epsilon )\) as the Gibbs kernel, sOT problem (<a class='eqref-fixed' href='#eq-eqn-EntropicUUOT_formII-4-34' title='eqn:EntropicUUOT_formII'>4.34</a>) can be rewritten in terms of the KL divergence as:
+<a class="eq-target" id="eq-eqn-KLUUOT_formI-4-35"></a>\begin {align} \tag {4.35} \label {eqn:KLUUOT_formI} \min _{\textbf {P} \in \mathbf {U}(\le \textbf {a}, \le \textbf {b})} \epsilon \text {KL}(\textbf {P}|\textbf {K}) + \gamma (\|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1),  \end {align}
+</p><!-- l. 2237 --><p class='indent'>    or equivalently <a class="eq-target" id="eq-eqn-KLUUOT_formII-4-36"></a>\begin {align} \tag {4.36} \label {eqn:KLUUOT_formII} \min _{\textbf {P} \in \mathbb {R}_{+}^{n\times m}} \epsilon \text {KL}(\textbf {P}|\textbf {K}) + \gamma \|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \iota _{[0,\textbf {a}]}(\textbf {P}\mathbb {1}) + \gamma \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1 + \iota _{[0,\textbf {b}]}(\textbf {P}^{\mathrm {T}}\mathbb {1}).  \end {align}
+</p><!-- l. 2242 --><p class='indent'>    Note that the entropic sOT (<a class='eqref-fixed' href='#eq-eqn-KLUUOT_formII-4-36' title='eqn:KLUUOT_formII'>4.36</a>) matches with the unbalanced OT (<a class='eqref-fixed' href='Notesse10.html#eq-eqn-OT_unbalanced-4-1' title='eqn:OT_unbalanced'>4.1</a>) with the choices:
+<a class="eq-target" id="eq-eqn-sOT-penalties-4-37"></a>\begin {align} \tag {4.37} \label {eqn:sOT-penalties} \phi _1(\mathbf {P}) &amp;= \psi _1(\mathbf {P}\mathbb {1}) = \gamma \|\textbf {a} - \textbf {P}\mathbb {1} \|_1 + \iota _{[0,\textbf {a}]}(\textbf {P}\mathbb {1}), \\ \phi _2(\mathbf {P}) &amp;= \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}) = \gamma \|\textbf {b} - \textbf {P}^{\mathrm {T}}\mathbb {1} \|_1 + \iota _{[0,\textbf {b}]}(\textbf {P}^{\mathrm {T}}\mathbb {1}).  \tag {4.38} \end {align}
+</p><!-- l. 2247 --><p class='indent'>    Therefore we only need to compute the proximal operators \(\mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}}(\cdot )\) and insert them into the general Sinkhorn
+(<a class='eqref-fixed' href='Notesse10.html#eq-eqn-generalSinkhorn-4-20' title='eqn:generalSinkhorn'>4.20</a>).
+</p>
+    <div class='revision'>
+<!-- l. 2250 --><p class='indent'>    <span class='cmbx-10x-x-109'>Effect of the regularization. </span>In the kernel set \(K_{ij}=0\) outside \(E\). For an allowed row with upper bound \(a_i\), the
+reduced problem is to minimize \(\epsilon \KL (r_i\mid q_i)+\gamma (a_i-r_i)\) for \(0\leq r_i\leq a_i\). Its unconstrained minimizer is \(q_i e^{\gamma /\epsilon }\). By convexity it suffices to truncate this
+value at \(a_i\). For \(q_i=0\) the only finite choice is zero.
+</p>
+    </div>
+<!-- l. 2257 --><p class='noindent'>
+</p>
     <h4 class='subsectionHead' id='general-sinkhorn-for-sot'><span class='titlemark'>4.3.3   </span> <a id='x18-240004.3.3'></a>General Sinkhorn for sOT</h4>
-<!-- l. 1839 --><p class='noindent'>To derive the genral Sinkhorn for sOT, we need to consider several minimization problems listed in the
+<!-- l. 2261 --><p class='noindent'>To derive the genral Sinkhorn for sOT, we need to consider several minimization problems listed in the
 following lemmas.
 </p>
     <figure class='figure' id='x18-24001r1'><span id='schematic-of-minimization-of-lemma-ref-lemmaotmin-for-scalar-case-and-lemma-ref-lemmaotmin-for-vector-case-'></span> 
@@ -249,21 +237,21 @@ following lemmas.
 
                                                                                             
 <div class='center'>
-<!-- l. 1843 --><p class='noindent'>
-</p><!-- l. 1844 --><p class='noindent'><img alt='PIC' height='369' src='Figures/OT_min.png' width='369' /></p></div>
+<!-- l. 2265 --><p class='noindent'>
+</p><!-- l. 2266 --><p class='noindent'><img alt='PIC' height='369' src='Figures/OT_min.png' width='369' /></p></div>
 <figcaption class='caption'><span class='id'>Figure 4.1: </span><span class='content'><span class='cmr-10'>Schematic of minimization of Lemma </span><a href='#x18-24002r2'><span class='cmr-10'>4.3.2</span><!-- tex4ht:ref: lemma:OT_min  --></a> <span class='cmr-10'>for scalar case and Lemma </span><a href='#x18-24002r2'><span class='cmr-10'>4.3.2</span><!-- tex4ht:ref: lemma:OT_min  --></a> <span class='cmr-10'>for vector case. </span></span></figcaption><!-- tex4ht:label?: x18-24001r1  -->
 
     </figure>
     <div class='newtheorem'>
-<!-- l. 1853 --><p class='noindent'><span class='head'>
+<!-- l. 2275 --><p class='noindent'><span class='head'>
 <a id='x18-24002r2'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.3.2.</span>  </span> <span class='cmti-10x-x-109'>The following scalar minimization problem has the solution: </span>\begin {align}  \underset {p\le b}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(p|k) + M \| p-b \|_1 = \min \{ ke^{\frac {M}{\epsilon }}, b \}.  \tag {4.39} \end {align}
 </p>
     </div>
-<!-- l. 1858 --><p class='indent'>
+<!-- l. 2280 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1860 --><p class='indent'>    <span class='head'>
+<!-- l. 2282 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>If \(b\le k\), the minimum is attained at \(p^*=b\) because both \(\mathrm {KL}(p|k)\) and \(\|p-b\|_1\) are decreasing functions over the domain
 \(p\le b\). If \(k&lt;b\), then taking the first order optimality condition gives \[ \epsilon \log \frac {p}{k} - M = 0 \Rightarrow p = e^{\frac {M}{\epsilon }}k. \] If \(e^{\frac {M}{\epsilon }}k \le b\), then the minimum is attained at \(p^* = e^{\frac {M}{\epsilon }}k\).; on
 the other hand, if \(e^{\frac {M}{\epsilon }}k &gt; b\), it indicates that the objective function keeps decreasing over the domain \(p&lt;b\) (and
@@ -272,69 +260,84 @@ conclusion. See a schematic of the proof in Figure <a href='#schematic-of-minimi
 </p>
     </div>
     <div class='newtheorem'>
-<!-- l. 1868 --><p class='noindent'><span class='head'>
+<!-- l. 2290 --><p class='noindent'><span class='head'>
 <a id='x18-24003r3'></a>
 <span class='cmbx-10x-x-109'>Corollary 4.3.3.</span>  </span><span class='cmti-10x-x-109'>The following scalar minimization problem has the solution: </span>\begin {align}  \underset {p\ge 0}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(p|k) + M \| p - b \|_1 = \min \left \{ ke^{\frac {M}{\epsilon }}, \max \left \{ke^{-\frac {M}{\epsilon }}, b \right \} \right \}.  \tag {4.40} \end {align}
 </p>
     </div>
-<!-- l. 1873 --><p class='indent'>
-</p><!-- l. 1877 --><p class='indent'>    The lemma above can be extended into vector case as follows,
+<!-- l. 2295 --><p class='indent'>
+</p><!-- l. 2299 --><p class='indent'>    The lemma above can be extended into vector case as follows,
 </p>
     <div class='newtheorem'>
-<!-- l. 1878 --><p class='noindent'><span class='head'>
+<!-- l. 2300 --><p class='noindent'><span class='head'>
 <a id='x18-24004r4'></a>
 
 <span class='cmbx-10x-x-109'>Lemma 4.3.4.</span>  </span> <span class='cmti-10x-x-109'>Let</span> \(\mathbf {p}, \mathbf {k}\in \mathbb {R}_+^n\)<span class='cmti-10x-x-109'>, then </span>\begin {align}  \underset {\mathbf {P}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {p}|\mathbf {k}) + M \| \mathbf {p}^{\mathrm {T}}\mathbb {1}-\mathbf {b} \|_1 = \min \left \{ e^{\frac {M}{\epsilon }}, \frac {b}{\mathbf {k}^{\mathrm {T}}\mathbb {1}} \right \} \mathbf {k}.  \tag {4.41} \end {align}
 </p>
     </div>
-<!-- l. 1883 --><p class='indent'>
+<!-- l. 2305 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1885 --><p class='indent'>    <span class='head'>
+<!-- l. 2307 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>The proof is similar as that of the previous one. If \(\mathbf {k}\) is beyond the domain \(\mathbf {p}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}\), both \(\epsilon \mathrm {KL}(\mathbf {p}|\mathbf {k})\) and \(M \| \mathbf {p}^{\mathrm {T}}\mathbb {1}-\mathbf {b} \|_1 \) are
 convex, and the minimal point \(\mathbf {p} = e^{\frac {M}{\epsilon }}\mathbf {k}\) is also beyond the domain \(\mathbf {p}^{\mathrm {T}}\mathbb {1}\le b\), then the minimum is attained on the
 domain boundary \(\mathbf {p}^{\mathrm {T}}\mathbb {1} = \mathbf {b}\). Minimizing \(\epsilon \mathrm {KL}(\mathbf {p}|\mathbf {k})\) over \(\mathbf {p}^{\mathrm {T}}\mathbb {1} = \mathbf {b}\) yields \(\mathbf {p}^* = \frac {\mathbf {k}}{\mathbf {k}^{\mathrm {T}}\mathbb {1}}\mathbf {b}\).
-</p><!-- l. 1887 --><p class='indent'>    On the other hand, if \(\mathbf {k}\) is in the domain \(\mathbf {p}^{\mathrm {T}}\mathbb {1} \le \mathbf {b}\), namely, \(\mathbf {k}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}\), then we get the minimal point \(\mathbf {p}^* = e^{\frac {M}{\epsilon }}\mathbf {k}\) of \(\epsilon \mathrm {KL}(\mathbf {p}|\mathbf {k}) + M ( \mathbf {p}^{\mathrm {T}}\mathbb {1}-\mathbf {b} )\). If it is also
+</p><!-- l. 2309 --><p class='indent'>    On the other hand, if \(\mathbf {k}\) is in the domain \(\mathbf {p}^{\mathrm {T}}\mathbb {1} \le \mathbf {b}\), namely, \(\mathbf {k}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}\), then we get the minimal point \(\mathbf {p}^* = e^{\frac {M}{\epsilon }}\mathbf {k}\) of \(\epsilon \mathrm {KL}(\mathbf {p}|\mathbf {k}) + M ( \mathbf {p}^{\mathrm {T}}\mathbb {1}-\mathbf {b} )\). If it is also
 in the domain \(\mathbf {p}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}\), then it is the expected minimizer \(\mathbf {p}^* = e^{\frac {M}{\epsilon }}\mathbf {k}\); on the other hand, if \(\mathbf {p}^{*,\mathrm {T}}\mathbb {1} = e^{\frac {M}{\epsilon }}\mathbf {k}^{\mathrm {T}}\mathbb {1} &gt; \mathbf {b}\), the minimum of the original
 problem is reached on the domain boundary, leading to \(\mathbf {p}^* = \frac {\mathbf {k}}{\mathbf {k}^{\mathrm {T}}\mathbb {1}}\mathbf {b}\). Proof is completed.                              □
 </p>
     </div>
-<!-- l. 1890 --><p class='indent'>    We can further extend the conclusion to matrix case.
+<!-- l. 2312 --><p class='indent'>    We can further extend the conclusion to matrix case.
 </p>
     <div class='newtheorem'>
-<!-- l. 1891 --><p class='noindent'><span class='head'>
+<!-- l. 2313 --><p class='noindent'><span class='head'>
 <a id='x18-24005r5'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.3.5.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(\mathbf {P}, \mathbf {K}\in \mathbb {R}_+^{n\times n}, \mathbf {a}, \mathbf {b}\in \mathbb {R}_+^n\)<span class='cmti-10x-x-109'>, the following minimization problems have the solutions: </span>\begin {align}  &amp; \underset {\mathbf {P}\mathbb {1} \leq \mathbf {a}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {P}|\mathbf {K}) + M \| \mathbf {P}\mathbb {1} -\mathbf {a} \|_1 = \mathrm {diag}\left (\min \left \{ \frac {\mathbf {a}}{\mathbf {K}\mathbb {1}}, e^{\frac {M}{\epsilon }}\mathbb {1} \right \} \right ) \mathbf {K}, \tag {4.42} \\ &amp;\underset {\mathbf {P}^{\mathrm {T}}\mathbb {1}\le \mathbf {b}}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {P}|\mathbf {K}) + M \| \mathbf {P}^{\mathrm {T}}\mathbb {1} -\mathbf {b} \|_1 = \mathbf {K} \mathrm {diag}\left (\min \left \{ \frac {\mathbf {b}}{\mathbf {K}^{\mathrm {T}}\mathbb {1}}, e^{\frac {M}{\epsilon }}\mathbb {1} \right \} \right ).  \tag {4.43} \end {align}
 </p>
     </div>
-<!-- l. 1897 --><p class='indent'>
-</p><!-- l. 1901 --><p class='indent'>    Now using the idea of Lemma <a href='#x18-24004r4'>4.3.4<!-- tex4ht:ref: lemma:OT_min02  --></a>, we can compute the proximal operators \(\mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}}(\cdot )\) which is summarized in the
+<!-- l. 2319 --><p class='indent'>
+</p><!-- l. 2323 --><p class='indent'>    Now using the idea of Lemma <a href='#x18-24004r4'>4.3.4<!-- tex4ht:ref: lemma:OT_min02  --></a>, we can compute the proximal operators \(\mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}}(\cdot )\) which is summarized in the
 following lemma.
 </p>
     <div class='newtheorem'>
-<!-- l. 1903 --><p class='noindent'><span class='head'>
+<!-- l. 2325 --><p class='noindent'><span class='head'>
 <a id='x18-24006r6'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.3.6.</span>  </span> <span class='cmti-10x-x-109'>Let</span> \(\psi _i(\cdot ) = \gamma \|\mathbf {a}_i-\cdot \|_1 + \iota _{[0,\mathbf {a}_i]}(\cdot ), i = 1, 2\) <span class='cmti-10x-x-109'>with</span> \(\mathbf {a}_1=\mathbf {a}\) <span class='cmti-10x-x-109'>and</span> \(\mathbf {a}_2 = \mathbf {b}\)<span class='cmti-10x-x-109'>, then the proximal operator of</span> \(\psi _i\) <span class='cmti-10x-x-109'>with respect the</span> \(\mathrm {KL}\) <span class='cmti-10x-x-109'>divergence is given as</span>
 \begin {align}  \mathrm {prox}_{\psi _i}^{\epsilon \mathrm {KL}} (\mathbf {q}) = \min \{e^{\gamma /\epsilon }\mathbf {q}, \mathbf {a}_i\}, \ i = 1, 2.  \tag {4.44} \end {align}
 
 </p>
     </div>
-<!-- l. 1908 --><p class='indent'>
+<!-- l. 2330 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1911 --><p class='indent'>    <span class='head'>
+<!-- l. 2333 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>By definition of the proximal operator with respect to the KL divergence, we have \begin {align*}  \mathrm {prox}_{\gamma \|\textbf {a}_i-\cdot \| + \iota _{[0,\textbf {a}_i]}(\cdot )}^{\epsilon \mathrm {KL}}(\mathbf {q}) &amp;= \underset {\mathbf {p}\in [0,\mathbf {a}_i]}{\mathrm {argmin}}\ \epsilon \mathrm {KL}(\mathbf {p}|\mathbf {q}) + \gamma \|\textbf {a}_i-\textbf {p}\|  \end {align*}
-</p><!-- l. 1916 --><p class='indent'>    If \(\mathbf {a}_i\le \mathbf {q}\), both \(\mathrm {KL}(\cdot |\mathbf {q})\) and \(\|\mathbf {a}_i-\cdot \|\) decrease over domain \([0,\mathbf {a}_i]\), so the minimum is attained at \(\mathbf {p} = \mathbf {a}_i\); if \(\mathbf {a}_i \ge \mathbf {q}\), taking the derivative of \(\epsilon \mathrm {KL}(\mathbf {p}|\mathbf {q}) + \gamma \|\mathbf {a}_i-\mathbf {p}\|\) with
+</p><!-- l. 2338 --><p class='indent'>    If \(\mathbf {a}_i\le \mathbf {q}\), both \(\mathrm {KL}(\cdot |\mathbf {q})\) and \(\|\mathbf {a}_i-\cdot \|\) decrease over domain \([0,\mathbf {a}_i]\), so the minimum is attained at \(\mathbf {p} = \mathbf {a}_i\); if \(\mathbf {a}_i \ge \mathbf {q}\), taking the derivative of \(\epsilon \mathrm {KL}(\mathbf {p}|\mathbf {q}) + \gamma \|\mathbf {a}_i-\mathbf {p}\|\) with
 respect to \(\mathbf {p}\) and set it to zero, we find \(\mathbf {p} = \min \{e^{\gamma /\epsilon }\mathbf {q}, \mathbf {a}_i\}\). Combining both two cases yields the result.                      □
 </p>
     </div>
-<!-- l. 1919 --><p class='indent'>    Inserting Lemma <a href='#x18-24006r6'>4.3.6<!-- tex4ht:ref: lemma:prox_OptionI  --></a> to the general Dykstra algorithm for KL divergence (<a class='eqref-fixed' href='Notesse10.html#eq-eqn-generalSinkhorn-4-20' title='eqn:generalSinkhorn'>4.20</a>), we obtain the
+<!-- l. 2341 --><p class='indent'>    Inserting Lemma <a href='#x18-24006r6'>4.3.6<!-- tex4ht:ref: lemma:prox_OptionI  --></a> to the general Dykstra algorithm for KL divergence (<a class='eqref-fixed' href='Notesse10.html#eq-eqn-generalSinkhorn-4-20' title='eqn:generalSinkhorn'>4.20</a>), we obtain the
 generalized Sinkhorn iteration for entropic sOT: Given \(\textbf {u}^0 = \textbf {v}^0 = \mathbb {1}\), for any \(k=0,1,2,\cdots \), execute the following steps:
 \begin {align}  \textbf {u}^{(\ell +1)} &amp;= \frac {\min \{ e^{\gamma /\epsilon }\textbf {K}\textbf {v}^{(\ell )}, \textbf {a}\}}{\textbf {K} \textbf {v}^{(\ell )}} = \min \left \{ e^{\frac {\gamma }{\epsilon }}\mathbb {1}, \frac {\textbf {a}}{\textbf {K}\textbf {v}^{(\ell )}} \right \}; \tag {4.45} \\ \textbf {v}^{(\ell +1)} &amp;= \frac {\min \{ e^{\gamma /\epsilon }\textbf {K}^{\mathrm {T}}\textbf {u}^{(\ell +1)}, \textbf {b}\}}{\textbf {K}^{\mathrm {T}} \textbf {u}^{(\ell +1)}} = \min \left \{ e^{\frac {\gamma }{\epsilon }}\mathbb {1}, \frac {\textbf {b}}{\textbf {K}^{\mathrm {T}}\textbf {u}^{(\ell +1)}} \right \}.  \tag {4.46} \end {align}
-
 </p>
-    <!-- l. 1931 -->
-<!-- l. 1931 -->
+    <div class='revision'>
+<!-- l. 2348 --><p class='indent'>    <span class='cmbx-10x-x-109'>Implementation for supervised OT. </span>The preceding calculation gives the updates on nonzero rows
+and columns: \[ u_i=\min \{a_i/(Kv)_i,e^{\gamma /\epsilon }\},\qquad v_j=\min \{b_j/(K^Tu)_j,e^{\gamma /\epsilon }\}. \] An isolated vertex transports no mass and can be removed before the iteration.
+To avoid overflow, take the minimum of the logarithms instead of computing the exponential
+explicitly.
+</p>
+    <figure class="lab" data-plot="supervised">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+
+    <!-- l. 2363 -->
+<!-- l. 2363 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse11.html">Previous</a>
         <a class="next-link" href="Notesse13.html">Next</a>

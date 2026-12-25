@@ -90,15 +90,19 @@
       }
     };
   </script>
-  <script defer src="assets/site-20260530.js"></script>
-  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
-</head>
+  <script defer src="assets/review.js"></script>
+  <script async id="MathJax-script" src="assets/es5/tex-chtml-full.js"></script>
+<link rel="stylesheet" href="assets/review.css">
+ <meta name="robots" content="noindex,nofollow">
+ 
+ <script defer src="assets/plots.js"></script>
+ </head>
 <body class="content-page" data-page="Notesse10.html">
   
 <header class="site-header">
   <a class="mobile-brand" href="index.html">Dynamical OT</a>
-  <button class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Contents</button>
-  <nav aria-label="Site links">
+  <button aria-label="Contents" title="Contents" class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+  <nav aria-label="Site links"><span class="edition">Review edition</span>
     <a href="index.html">home</a>
     <a href="Notesli1.html">structure</a>
     <a href="Notesap2.html">exercises</a>
@@ -115,133 +119,108 @@
     </span>
   </a>
   <div class="sidebar-section">Forage</div>
-  <div class="toc-list">
-    <a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a>
-    <a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a>
-    <a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a>
-    <a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a>
-    <a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a>
-    <a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge v.s. Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-monge" data-page="Notesse5.html"><span>2.2.1</span>Discrete Monge</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-kantorovich" data-page="Notesse5.html"><span>2.2.2</span>Discrete Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a>
-    <a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a>
-    <a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Sinkhorn in Log-Domain</a>
-    <a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a>
-    <a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#dykstras-algorithm" data-page="Notesse10.html"><span>4.1.1</span>Dykstra’s Algorithm</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#alternative-derivations-of-dykstra" data-page="Notesse10.html"><span>4.1.2</span>Alternative Derivations of Dykstra</a>
-    <a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a>
-    <a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#sot-formulation" data-page="Notesse12.html"><span>4.3.1</span>sOT: Formulation</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#entropic-sot" data-page="Notesse12.html"><span>4.3.2</span>Entropic sOT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#general-sinkhorn-for-sot" data-page="Notesse12.html"><span>4.3.3</span>General Sinkhorn for sOT</a>
-    <a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wassertein Barycenter</a>
-    <a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a>
-    <a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a>
-    <a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a>
-    <a class="toc-link toc-subsection" href="Notesse16.html#continuous-normalizing-flows" data-page="Notesse16.html"><span>5.3.1</span>Continuous Normalizing Flows</a>
-    <a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product" data-page="Notesse17.html"><span>5.4.1</span>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#review-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.2</span>Review: Gradient Flow Dynamics</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.3</span>Wasserstein Gradient Flow Dynamics</a>
-    <a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-flow-implict-euler-scheme-in-wasserstein-metric" data-page="Notesse18.html"><span>5.5.1</span>JKO Flow: Implict Euler Scheme in Wasserstein Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-dynamical-form" data-page="Notesse18.html"><span>5.5.2</span>JKO Scheme in Dynamical Form</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-finite-dimensional-case" data-page="Notesse18.html"><span>5.5.3</span>JKO Scheme in Finite Dimensional Case</a>
-    <a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fish-Rao Problem</a>
-    <a class="toc-link toc-chapter" href="Notesch7.html#deep-learning-approaches" data-page="Notesch7.html"><span>7</span>Deep Learning Approaches</a>
-    <a class="toc-link toc-chapter" href="Notesch8.html#ext-dynamical-ot" data-page="Notesch8.html"><span>8</span>Ext. Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse20.html#wasserstein-gradient-flow" data-page="Notesse20.html"><span>8.1</span>Wasserstein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse21.html#transport-hessian-metric" data-page="Notesse21.html"><span>8.2</span>Transport Hessian Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-distance" data-page="Notesse21.html"><span>8.2.1</span>Transport Hessian Distance</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow" data-page="Notesse21.html"><span>8.2.2</span>Transport Hessian Gradient Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-newton-flow" data-page="Notesse21.html"><span>8.2.3</span>Transport Newton Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow-vs-stein-gradient-flow" data-page="Notesse21.html"><span>8.2.4</span>Transport Hessian Gradient Flow v.s. Stein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse22.html#nonlocal-ot-and-bb" data-page="Notesse22.html"><span>8.3</span>Nonlocal OT and BB</a>
-    <a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse23.html#proximal-operator1" data-page="Notesse23.html"><span>A.1</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse24.html#proximal-gradient-descent" data-page="Notesse24.html"><span>A.2</span>Proximal Gradient Descent</a>
-    <a class="toc-link toc-section" href="Notesse25.html#primaldual-algorithm" data-page="Notesse25.html"><span>A.3</span>Primal-dual Algorithm</a>
-    <a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a>
-  </div>
-</nav>
+  <div class="toc-list"><div class="chap-row"><a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-1" title="Sections of Preliminaries" aria-label="Sections of Preliminaries"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-1" hidden><a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a><a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a><a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-2" title="Sections of Static OT" aria-label="Sections of Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-2" hidden><a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge and Kantorovich</a><a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a><a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-3" title="Sections of Entropic Regularization" aria-label="Sections of Entropic Regularization"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-3" hidden><a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a><a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a><a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Log-domain Sinkhorn</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-4" title="Sections of Unbalanced Static OT" aria-label="Sections of Unbalanced Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-4" hidden><a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a><a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a><a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a><a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wasserstein barycenter</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-5" title="Sections of Dynamical OT" aria-label="Sections of Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-5" hidden><a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a><a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a><a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a><a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a><a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-6" title="Sections of Unbalanced Dynamical OT" aria-label="Sections of Unbalanced Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-6" hidden><a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fisher–Rao problem</a><a class="toc-link toc-section" href="Notesse20.html#transport-and-reaction" data-page="Notesse20.html"><span>6.2</span>Transport and reaction</a><a class="toc-link toc-section" href="Notesse21.html#optimality-equations" data-page="Notesse21.html"><span>6.3</span>Optimality equations</a><a class="toc-link toc-section" href="Notesse22.html#two-point-masses" data-page="Notesse22.html"><span>6.4</span>Two point masses</a><a class="toc-link toc-section" href="Notesse23.html#a-discrete-solver" data-page="Notesse23.html"><span>6.5</span>A discrete solver</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch7.html#ot-on-graphs" data-page="Notesch7.html"><span>7</span>OT on Graphs</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-7" title="Sections of OT on Graphs" aria-label="Sections of OT on Graphs"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-7" hidden><a class="toc-link toc-section" href="Notesse24.html#reversibility" data-page="Notesse24.html"><span>7.1</span>Reversibility</a><a class="toc-link toc-section" href="Notesse25.html#flux-and-action" data-page="Notesse25.html"><span>7.2</span>Flux and action</a><a class="toc-link toc-section" href="Notesse26.html#logarithmic-mean" data-page="Notesse26.html"><span>7.3</span>Logarithmic mean</a><a class="toc-link toc-section" href="Notesse27.html#two-vertices" data-page="Notesse27.html"><span>7.4</span>Two vertices</a><a class="toc-link toc-section" href="Notesse28.html#computation" data-page="Notesse28.html"><span>7.5</span>Computation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch8.html#syncot-and-unsyncot" data-page="Notesch8.html"><span>8</span>SyncOT and UnSyncOT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-8" title="Sections of SyncOT and UnSyncOT" aria-label="Sections of SyncOT and UnSyncOT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-8" hidden><a class="toc-link toc-section" href="Notesse29.html#two-spaces" data-page="Notesse29.html"><span>8.1</span>Two spaces</a><a class="toc-link toc-section" href="Notesse30.html#monge-synchronization" data-page="Notesse30.html"><span>8.2</span>Monge synchronization</a><a class="toc-link toc-section" href="Notesse31.html#density-synchronization" data-page="Notesse31.html"><span>8.3</span>Density synchronization</a><a class="toc-link toc-section" href="Notesse32.html#kernel-synchronization" data-page="Notesse32.html"><span>8.4</span>Kernel synchronization</a><a class="toc-link toc-section" href="Notesse33.html#discretization" data-page="Notesse33.html"><span>8.5</span>Discretization</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch9.html#deep-learning-approaches" data-page="Notesch9.html"><span>9</span>Deep learning</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-9" title="Sections of Deep learning" aria-label="Sections of Deep learning"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-9" hidden><a class="toc-link toc-section" href="Notesse34.html#neural-ode" data-page="Notesse34.html"><span>9.1</span>Neural ODE</a><a class="toc-link toc-section" href="Notesse35.html#continuous-normalizing-flows1" data-page="Notesse35.html"><span>9.2</span>Continuous normalizing flows</a><a class="toc-link toc-section" href="Notesse36.html#action-and-endpoint-loss" data-page="Notesse36.html"><span>9.3</span>Action and endpoint loss</a><a class="toc-link toc-section" href="Notesse37.html#flow-matching" data-page="Notesse37.html"><span>9.4</span>Flow matching</a><a class="toc-link toc-section" href="Notesse38.html#choosing-pairs" data-page="Notesse38.html"><span>9.5</span>Choosing pairs</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch10.html#wasserstein-gradient-flow" data-page="Notesch10.html"><span>10</span>Wasserstein Gradient Flow</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-10" title="Sections of Wasserstein Gradient Flow" aria-label="Sections of Wasserstein Gradient Flow"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-10" hidden><a class="toc-link toc-section" href="Notesse39.html#wasserstein-gradient-flow1" data-page="Notesse39.html"><span>10.1</span>The Wasserstein gradient</a><a class="toc-link toc-section" href="Notesse40.html#three-energies" data-page="Notesse40.html"><span>10.2</span>Three energies</a><a class="toc-link toc-section" href="Notesse41.html#displacement-convexity" data-page="Notesse41.html"><span>10.3</span>Displacement convexity</a><a class="toc-link toc-section" href="Notesse42.html#metric-formulation" data-page="Notesse42.html"><span>10.4</span>Metric formulation</a><a class="toc-link toc-section" href="Notesse43.html#evi-and-contraction" data-page="Notesse43.html"><span>10.5</span>EVI and contraction</a><a class="toc-link toc-section" href="Notesse44.html#minimizing-movements" data-page="Notesse44.html"><span>10.6</span>Minimizing movements</a><a class="toc-link toc-section" href="Notesse45.html#transport-hessian-metric" data-page="Notesse45.html"><span>10.7</span>Transport Hessian Metric</a><a class="toc-link toc-section" href="Notesse46.html#nonlocal-ot-and-bb" data-page="Notesse46.html"><span>10.8</span>Nonlocal OT and BB</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch11.html#singlecell-biology" data-page="Notesch11.html"><span>11</span>Single-cell biology</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-11" title="Sections of Single-cell biology" aria-label="Sections of Single-cell biology"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-11" hidden><a class="toc-link toc-section" href="Notesse47.html#data-and-sampling" data-page="Notesse47.html"><span>11.1</span>Data and sampling</a><a class="toc-link toc-section" href="Notesse48.html#preprocessing" data-page="Notesse48.html"><span>11.2</span>Preprocessing</a><a class="toc-link toc-section" href="Notesse49.html#ot-between-snapshots" data-page="Notesse49.html"><span>11.3</span>OT between snapshots</a><a class="toc-link toc-section" href="Notesse50.html#growth-and-fate" data-page="Notesse50.html"><span>11.4</span>Growth and fate</a><a class="toc-link toc-section" href="Notesse51.html#continuous-time" data-page="Notesse51.html"><span>11.5</span>Continuous time</a><a class="toc-link toc-section" href="Notesse52.html#other-designs" data-page="Notesse52.html"><span>11.6</span>Other designs</a><a class="toc-link toc-section" href="Notesse53.html#validation" data-page="Notesse53.html"><span>11.7</span>Validation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-A" title="Sections of Proximal Operator" aria-label="Sections of Proximal Operator"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-A" hidden><a class="toc-link toc-section" href="Notesse54.html#proximal-operator1" data-page="Notesse54.html"><span>A.1</span>Proximal Operator</a><a class="toc-link toc-section" href="Notesse55.html#proximal-gradient-descent" data-page="Notesse55.html"><span>A.2</span>Proximal Gradient Descent</a><a class="toc-link toc-section" href="Notesse56.html#primaldual-algorithm" data-page="Notesse56.html"><span>A.3</span>Primal-dual Algorithm</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a></div><div id="group-B" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 1174 -->
+      <!-- l. 1500 -->
     <h3 class='sectionHead' id='unbalanced-ot'><span class='titlemark'>4.1   </span> <a id='x16-170004.1'></a>Unbalanced Optimal Transport</h3>
-
-<!-- l. 1176 --><p class='noindent'>The unbalanced OT is proposed as follows <span class='cite'>[<a href='Notesli2.html#Xchizat2017unbalanced'>10</a>]</span> <a id='eq-eqn-OT_unbalanced-4-1'></a>\begin {align} \tag {4.1} \label {eqn:OT_unbalanced} \min _{\mathbf {P}\ge 0} \ \langle \mathbf {P}, \mathbf {C} \rangle + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}),  \end {align}
-</p><!-- l. 1180 --><p class='indent'>    in which \(\phi _1, \phi _2\) are two lower-semicontinuous convex functions. The corresponding entropic regularization
-reads: <a id='eq-eqn-OT_unbalanced_entropy-4-2'></a>\begin {align} \tag {4.2} \label {eqn:OT_unbalanced_entropy} \min _{\mathbf {P}} \ \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}).  \end {align}
-</p><!-- l. 1184 --><p class='indent'>    Note that when taking \[ \phi _1(\mathbf {P}) = \iota _{\{\mathbf {P}\mathbb {1}=\mathbf {a}\}}(\mathbf {P}), \phi _2(\mathbf {P}) = \iota _{\{\mathbf {P}^{\mathrm {T}}\mathbb {1}=\mathbf {b}\}}(\mathbf {P}), \] the unbalanced OT (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced-4-1' title='eqn:OT_unbalanced'>4.1</a>) reduces to balanced OT in (<a class='eqref-fixed' href='Notesse5.html#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a>), and the entropy
+<!-- l. 1502 --><p class='noindent'>The unbalanced OT is proposed as follows <span class='cite'>[<a href='Notesli2.html#Xchizat2017unbalanced'>14</a>]</span> <a class="eq-target" id="eq-eqn-OT_unbalanced-4-1"></a>\begin {align} \tag {4.1} \label {eqn:OT_unbalanced} \min _{\mathbf {P}\ge 0} \ \langle \mathbf {P}, \mathbf {C} \rangle + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}),  \end {align}
+</p><!-- l. 1506 --><p class='indent'>    in which \(\phi _1, \phi _2\) are two lower-semicontinuous convex functions. The corresponding entropic regularization
+reads: <a class="eq-target" id="eq-eqn-OT_unbalanced_entropy-4-2"></a>\begin {align} \tag {4.2} \label {eqn:OT_unbalanced_entropy} \min _{\mathbf {P}} \ \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}).  \end {align}
+</p><!-- l. 1510 --><p class='indent'>    Note that when taking \[ \phi _1(\mathbf {P}) = \iota _{\{\mathbf {P}\mathbb {1}=\mathbf {a}\}}(\mathbf {P}), \phi _2(\mathbf {P}) = \iota _{\{\mathbf {P}^{\mathrm {T}}\mathbb {1}=\mathbf {b}\}}(\mathbf {P}), \] the unbalanced OT (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced-4-1' title='eqn:OT_unbalanced'>4.1</a>) reduces to balanced OT in (<a class='eqref-fixed' href='Notesse5.html#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a>), and the entropy
 regularized unbalanced OT (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced_entropy-4-2' title='eqn:OT_unbalanced_entropy'>4.2</a>) reduces to the entropy regularized OT (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>).
-</p><!-- l. 1190 --><p class='indent'>    The entropy regularized unbalanced OT (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced_entropy-4-2' title='eqn:OT_unbalanced_entropy'>4.2</a>) has a more generalized form <span class='cite'>[<a href='Notesli2.html#Xpeyre2015entropic'>18</a>]</span>: <a id='eq-eqn-OT_unbalanced_entropy02-4-3'></a>\begin {align} \tag {4.3} \label {eqn:OT_unbalanced_entropy02} \min _{\mathbf {P}} \ B_{\omega }(\mathbf {P}|\mathbf {K}) + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}),  \end {align}
-</p><!-- l. 1194 --><p class='indent'>    in which \(B_{\omega }(\mathbf {P}|\mathbf {K})\) is the Bregman divergence: \begin {align}  B_{\omega }(x,y) = \omega (x) - \omega (y) - \langle \nabla \omega (y), x - y \rangle ,  \tag {4.4} \end {align}
-</p><!-- l. 1198 --><p class='indent'>    with respect to a convex and differentialbe function \(\omega \).
+</p><!-- l. 1516 --><p class='indent'>    The entropy regularized unbalanced OT (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced_entropy-4-2' title='eqn:OT_unbalanced_entropy'>4.2</a>) has a more generalized form <span class='cite'>[<a href='Notesli2.html#Xpeyre2015entropic'>32</a>]</span>: <a class="eq-target" id="eq-eqn-OT_unbalanced_entropy02-4-3"></a>\begin {align} \tag {4.3} \label {eqn:OT_unbalanced_entropy02} \min _{\mathbf {P}} \ B_{\omega }(\mathbf {P}|\mathbf {K}) + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}),  \end {align}
+</p><!-- l. 1520 --><p class='indent'>    in which \(B_{\omega }(\mathbf {P}|\mathbf {K})\) is the Bregman divergence: \begin {align}  B_{\omega }(x,y) = \omega (x) - \omega (y) - \langle \nabla \omega (y), x - y \rangle ,  \tag {4.4} \end {align}
+</p><!-- l. 1524 --><p class='indent'>    with respect to a convex and differentialbe function \(\omega \).
 </p>
     <div class='newtheorem'>
-<!-- l. 1200 --><p class='noindent'><span class='head'>
+<!-- l. 1526 --><p class='noindent'><span class='head'>
 <a id='x16-17001r1'></a>
 <span class='cmbx-10x-x-109'>Remark 4.1.1.</span>  </span><span class='cmti-10x-x-109'>Take</span> \(\omega (x) = x(\log x -1)\)<span class='cmti-10x-x-109'>, then</span> \(B_{\omega }(x,y) = \operatorname {KL}(x|y)\)<span class='cmti-10x-x-109'>.</span>
 </p>
     </div>
-<!-- l. 1202 --><p class='indent'>
+<!-- l. 1528 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 1204 --><p class='noindent'><span class='head'>
+<!-- l. 1530 --><p class='noindent'><span class='head'>
 <a id='x16-17002r2'></a>
 <span class='cmbx-10x-x-109'>Definition 4.1.2 </span>(Proximal operator)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Proximal operator of</span> \(f\) <span class='cmti-10x-x-109'>is defined as </span>\begin {align}  \operatorname {prox}_f(\mathbf {x}): = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + \frac {1}{2}\|\mathbf {u}-\mathbf {x}\|_2^2.  \tag {4.5} \end {align}
-</p><!-- l. 1209 --><p class='indent'>    <span class='cmti-10x-x-109'>The proximal operator of</span> \(f\) <span class='cmti-10x-x-109'>with respect to the Bregman divergence</span> \(B_{\omega }\) <span class='cmti-10x-x-109'>is defined as </span>\begin {align}  \operatorname {prox}^{B_{\omega }}_f(\mathbf {x}): = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + B_{\omega }(\mathbf {u},\mathbf {x}).  \tag {4.6} \end {align}
-</p>
-    </div>
-<!-- l. 1213 --><p class='indent'>
-</p>
-    <div class='newtheorem'>
-<!-- l. 1215 --><p class='noindent'><span class='head'>
-<a id='x16-17003r3'></a>
-<span class='cmbx-10x-x-109'>Remark 4.1.3.</span>  </span><span class='cmti-10x-x-109'>The generalized proximal operator with respect to Bregman divergence can be rewritten as</span>
-\begin {align*}  \operatorname {prox}^{B_{\omega }}_f(\mathbf {x})&amp; = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + B_{\omega }(\mathbf {u},\mathbf {x}) \\ &amp; = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + \omega (\mathbf {u}) - \omega (\mathbf {x}) - \langle \nabla \omega (\mathbf {x}), \mathbf {u} - \mathbf {x} \rangle \\ &amp; = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + \omega (\mathbf {u}) - \langle \nabla \omega (\mathbf {x}), \mathbf {u} \rangle .  \end {align*}
+</p><!-- l. 1535 --><p class='indent'>    <span class='cmti-10x-x-109'>The proximal operator of</span> \(f\) <span class='cmti-10x-x-109'>with respect to the Bregman divergence</span> \(B_{\omega }\) <span class='cmti-10x-x-109'>is defined as </span>\begin {align}  \operatorname {prox}^{B_{\omega }}_f(\mathbf {x}): = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + B_{\omega }(\mathbf {u},\mathbf {x}).  \tag {4.6} \end {align}
 
 </p>
     </div>
-<!-- l. 1222 --><p class='indent'>
-</p><!-- l. 1226 --><p class='noindent'>
+<!-- l. 1539 --><p class='indent'>
+</p>
+    <div class='newtheorem'>
+<!-- l. 1541 --><p class='noindent'><span class='head'>
+<a id='x16-17003r3'></a>
+<span class='cmbx-10x-x-109'>Remark 4.1.3.</span>  </span><span class='cmti-10x-x-109'>The generalized proximal operator with respect to Bregman divergence can be rewritten as</span>
+\begin {align*}  \operatorname {prox}^{B_{\omega }}_f(\mathbf {x})&amp; = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + B_{\omega }(\mathbf {u},\mathbf {x}) \\ &amp; = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + \omega (\mathbf {u}) - \omega (\mathbf {x}) - \langle \nabla \omega (\mathbf {x}), \mathbf {u} - \mathbf {x} \rangle \\ &amp; = \operatorname {argmin}_\mathbf {u} f(\mathbf {u}) + \omega (\mathbf {u}) - \langle \nabla \omega (\mathbf {x}), \mathbf {u} \rangle .  \end {align*}
+</p>
+    </div>
+<!-- l. 1548 --><p class='indent'>
+</p>
+    <div class='revision'>
+<!-- l. 1551 --><p class='indent'>    <span class='cmbx-10x-x-109'>Relaxing the two marginal constraints. </span>Denote \(r=P\mathbf 1\) and \(s=P^T\mathbf 1\). Instead of requiring \(r=a\) and \(s=b\), we solve \[ \min _{P\geq 0}\ \epsilon \KL (P\mid K)+\psi _1(r)+\psi _2(s). \] For the
+indicator functions of \(\{a\}\) and \(\{b\}\) we recover Chapter 3. For \(\psi _1(r)=\tau _1\KL (r\mid a)\) and \(\psi _2(s)=\tau _2\KL (s\mid b)\) we obtain the KL penalized formulation
+<span class='cite'>[<a href='Notesli2.html#Xchizat2018scaling'>15</a>]</span>. Notice that \(r\) and \(s\) always have the same sum. What is relaxed is their agreement with the
+data.
+</p><!-- l. 1557 --><p class='indent'>    For a single pair with \(a,b&gt;0\), cost \(c\) and transported mass \(p\), differentiating gives \[ c+\epsilon \log p+\tau _1\log (p/a)+\tau _2\log (p/b)=0,\qquad p=\exp \left (\frac {\tau _1\log a+\tau _2\log b-c}{\epsilon +\tau _1+\tau _2}\right ). \] Even for \(a=b=1\), \(p\) is less than one if \(c&gt;0\).
+In particular this formulation need not transport all the available mass when the two totals are
+equal.
+</p>
+    <figure class="lab" data-plot="relax">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+<!-- l. 1569 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='dykstras-algorithm'><span class='titlemark'>4.1.1   </span> <a id='x16-180004.1.1'></a>Dykstra’s Algorithm</h4>
-<!-- l. 1228 --><p class='noindent'>In this section, we introduce the Dykstra’s algorihm, which is used to solve the generalized unbalanced OT
+<!-- l. 1571 --><p class='noindent'>In this section, we introduce the Dykstra’s algorihm, which is used to solve the generalized unbalanced OT
 (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced_entropy02-4-3' title='eqn:OT_unbalanced_entropy02'>4.3</a>). The algorithm is summarized in the following theorem.
 </p>
     <div class='newtheorem'>
-<!-- l. 1229 --><p class='noindent'><span class='head'>
+<!-- l. 1572 --><p class='noindent'><span class='head'>
 <a id='x16-18001r4'></a>
+
 <span class='cmbx-10x-x-109'>Theorem 4.1.4 </span>(Dykstra’s algorithm)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>The Dykstra’s algorithm for solving the entropy regularized
 unbalanced OT</span> (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced_entropy02-4-3' title='eqn:OT_unbalanced_entropy02'>4.3</a>) <span class='cmti-10x-x-109'>reads: Given</span> \(\mathbf {P}^{(0)} = \mathbf {K}, \lambda ^{(-1)} = \lambda ^{(0)} = 0\)<span class='cmti-10x-x-109'>, conduct the following iterations </span>\begin {align}  \mathbf {P}^{(2\ell +1)} &amp;= \operatorname {prox}^{B_{\omega }}_{\phi _1} \left \{ \nabla \omega ^* \left [ \nabla \omega (\mathbf {P}^{(2\ell )}) + \lambda ^{(2\ell -1)} \right ] \right \},\tag {4.7} \\ \lambda ^{(2\ell +1)} &amp;= \lambda ^{(2\ell -1)} + \nabla \omega (\mathbf {P}^{(2\ell )}) - \nabla \omega (\mathbf {P}^{(2\ell +1)}),\tag {4.8} \\ \mathbf {P}^{(2\ell +2)} &amp;= \operatorname {prox}^{B_{\omega }}_{\phi _2} \left \{ \nabla \omega ^* \left [ \nabla \omega (\mathbf {P}^{(2\ell +1)}) + \lambda ^{(2\ell )} \right ] \right \},\tag {4.9} \\ \lambda ^{(2\ell +2)} &amp;= \lambda ^{(2\ell )} + \nabla \omega (\mathbf {P}^{(2\ell +1)}) - \nabla \omega (\mathbf {P}^{(2\ell +2)}).  \tag {4.10} \end {align}
 </p>
     </div>
-<!-- l. 1237 --><p class='indent'>     The derivation of the Dykstra’s algorithm is due to the fact that Dykstra is equivalent to the block
+<!-- l. 1580 --><p class='indent'>     The derivation of the Dykstra’s algorithm is due to the fact that Dykstra is equivalent to the block
 minimization method on dual form. To derive the algorithm, we need several definitions and
 lemmas.
 </p>
     <div class='newtheorem'>
-<!-- l. 1240 --><p class='noindent'><span class='head'>
+<!-- l. 1583 --><p class='noindent'><span class='head'>
 <a id='x16-18002r5'></a>
 <span class='cmbx-10x-x-109'>Definition 4.1.5 </span>(Legendre transform)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given</span> \(f(\bx )\)<span class='cmti-10x-x-109'>, </span>\begin {align*}  f^*(\by ) : = \max _\bx \ \langle \by , \bx \rangle - f(\bx )  \end {align*}
-</p><!-- l. 1245 --><p class='indent'>    <span class='cmti-10x-x-109'>is called the Legendre conjugate of</span> \(f\)<span class='cmti-10x-x-109'>. The transform from</span> \(f\) <span class='cmti-10x-x-109'>to</span> \(f^*\) <span class='cmti-10x-x-109'>is called Legendre transform.</span>
+</p><!-- l. 1588 --><p class='indent'>    <span class='cmti-10x-x-109'>is called the Legendre conjugate of</span> \(f\)<span class='cmti-10x-x-109'>. The transform from</span> \(f\) <span class='cmti-10x-x-109'>to</span> \(f^*\) <span class='cmti-10x-x-109'>is called Legendre transform.</span>
 </p>
     </div>
-<!-- l. 1246 --><p class='indent'>
+<!-- l. 1589 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 1248 --><p class='noindent'><span class='head'>
+<!-- l. 1591 --><p class='noindent'><span class='head'>
 <a id='x16-18003r6'></a>
-
 <span class='cmbx-10x-x-109'>Lemma 4.1.6.</span>  </span> <span class='cmti-10x-x-109'>Here we list several properties for the Legendre transform.</span>
      </p><ol class='enumerate1'>
 <li class='enumerate' id='x16-18005x1'><span class='cmti-10x-x-109'>Fenchel’s inequality:</span> \(f(\mathbf {x})+f^*(\mathbf {y}) \ge \langle \mathbf {x}, \mathbf {y} \rangle , \ \forall \mathbf {x}, \mathbf {y} \in \mathbb {R}^n\)<span class='cmti-10x-x-109'>.</span>
@@ -249,14 +228,15 @@ lemmas.
 <li class='enumerate' id='x16-18007x2'>\(f^{**}(\mathbf {x})\le f(\mathbf {x})\) <span class='cmti-10x-x-109'>for real-valued</span> \(f(\mathbf {x})\)<span class='cmti-10x-x-109'>;</span> \(f^{**}(\mathbf {x}) = f(\mathbf {x})\) <span class='cmti-10x-x-109'>for closed and convex</span> \(f(\mathbf {x})\)<span class='cmti-10x-x-109'>.</span>
      </li>
 <li class='enumerate' id='x16-18009x3'>\(\nabla f\) <span class='cmti-10x-x-109'>and</span> \(\nabla f^*\) <span class='cmti-10x-x-109'>are inverse to each other.</span>
+
      </li>
 <li class='enumerate' id='x16-18011x4'><span class='cmti-10x-x-109'>If</span> \(f^*(\mathbf {y})\) <span class='cmti-10x-x-109'>is the Legendre transform of</span> \(f(\mathbf {x})\)<span class='cmti-10x-x-109'>, then</span> \(L^*(\mathbf {y})-\mathbf {c}\cdot \mathbf {y}\) <span class='cmti-10x-x-109'>is the Legendre transform of</span> \(L(\mathbf {x}+\mathbf {c})\)<span class='cmti-10x-x-109'>; and</span> \(L^*(\mathbf {y}+\mathbf {c})\) <span class='cmti-10x-x-109'>is the Legendre
      transform of</span> \(L(\mathbf {x})-\mathbf {c}\cdot \mathbf {x}\)<span class='cmti-10x-x-109'>.</span></li></ol>
     </div>
-<!-- l. 1256 --><p class='indent'>
+<!-- l. 1599 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1258 --><p class='indent'>    <span class='head'>
+<!-- l. 1601 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>Results 1 and 4 are straightforward, so we omit them. Result 2 is non-trivial, we recommend
 interesting readers refer to standard textbook. For Result 3, we assume \(f: \mathbb {R}^n\rightarrow \mathbb {R}\) is strictly convex, then by
 the definition of the Legendre transform, we have \[ \by - f(\bar {\bx }) = 0, \quad \forall \by \] in which \(\bar {\bx }\) is the unique maximizer in the definition
@@ -265,213 +245,269 @@ as \[ f^*(\by ) = y\cdot (\nabla f)^{-1}(\by ) - f((\nabla f)^{-1}(\by )). \] Ta
 </p>
     </div>
     <div class='newtheorem'>
-<!-- l. 1273 --><p class='noindent'><span class='head'>
+<!-- l. 1616 --><p class='noindent'><span class='head'>
 <a id='x16-18012r7'></a>
-
 <span class='cmbx-10x-x-109'>Lemma 4.1.7 </span>(Fenchel’s Duality)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(f, g\) <span class='cmti-10x-x-109'>be convex functions, and</span> \(f\) <span class='cmti-10x-x-109'>be differentiable. Then the primal problem</span>
 \begin {align*}  \min _\mathbf {x} f(\mathbf {x}) + g(\mathbf {x})  \end {align*}
-</p><!-- l. 1278 --><p class='indent'>    <span class='cmti-10x-x-109'>has a corresponding dual problem </span>\begin {align*}  \max _{\lambda } -f^*(-\lambda ) - g^*(\lambda )  \end {align*}
-</p><!-- l. 1282 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation given as </span>\begin {align*}  \mathbf {x}^* = \nabla f^*(-\lambda ^*).  \end {align*}
+</p><!-- l. 1621 --><p class='indent'>    <span class='cmti-10x-x-109'>has a corresponding dual problem </span>\begin {align*}  \max _{\lambda } -f^*(-\lambda ) - g^*(\lambda )  \end {align*}
+</p><!-- l. 1625 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation given as </span>\begin {align*}  \mathbf {x}^* = \nabla f^*(-\lambda ^*).  \end {align*}
 </p>
     </div>
-<!-- l. 1286 --><p class='indent'>
+<!-- l. 1629 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1288 --><p class='indent'>    <span class='head'>
+<!-- l. 1631 --><p class='indent'>    <span class='head'>
+
 <span class='cmti-10x-x-109'>Proof.</span> </span>Rewrite the primal problem as \begin {align*}  \min _{\mathbf {x}=\mathbf {z}} f(\mathbf {x})+g(\mathbf {z})  \end {align*}
-</p><!-- l. 1292 --><p class='indent'>    and consider the Lagrangian \begin {align*}  \mathcal {L}(\mathbf {x},\mathbf {z};\lambda ) = f(\mathbf {x})+g(\mathbf {z}) + \langle \lambda , \mathbf {x}-\mathbf {z} \rangle ,  \end {align*}
-</p><!-- l. 1296 --><p class='indent'>    then the first-order condition gives \begin {align*}  \frac {\partial \mathcal {L}}{\partial \mathbf {x}} &amp;= \nabla f(\mathbf {x}) + \lambda = 0 \Rightarrow \nabla f(\mathbf {x}) = -\lambda \Rightarrow \mathbf {x} = \nabla f^*(-\lambda ).  \end {align*}
-</p><!-- l. 1300 --><p class='indent'>    Furthermore, using the definition of Legendre conjugate, we have \begin {align*}  \min _{\mathbf {x}, \mathbf {z}} \mathcal {L}(\mathbf {x}, \mathbf {z}; \lambda ) &amp; = \min _{\mathbf {x}} \left [ f(\mathbf {x}) + \langle \lambda , \mathbf {x} \rangle \right ] + \min _{\mathbf {z}} \left [ g(\mathbf {z}) - \langle \lambda , \mathbf {z} \rangle \right ] \\ &amp;= \min _{\mathbf {x}} \left [ f(\mathbf {x}) - \langle -\lambda , \mathbf {x} \rangle \right ] + \min _{\mathbf {z}} \left [ g(\mathbf {z}) - \langle \lambda , \mathbf {z} \rangle \right ] \\ &amp;= -\max _{\mathbf {x}} \left [ \langle -\lambda , \mathbf {x} \rangle - f(\mathbf {x}) \right ] - \max _{\mathbf {z}} \left [ \langle \lambda , \mathbf {z} \rangle - g(\mathbf {z}) \right ] \\ &amp;= - f^*(-\lambda ) - g^*(\lambda ) \\ &amp; : = q(\lambda ).  \end {align*}
-</p><!-- l. 1308 --><p class='indent'>    Then the dual form is obtained \(\max _{\lambda } q(\lambda )\).                                                                                  □
+</p><!-- l. 1635 --><p class='indent'>    and consider the Lagrangian \begin {align*}  \mathcal {L}(\mathbf {x},\mathbf {z};\lambda ) = f(\mathbf {x})+g(\mathbf {z}) + \langle \lambda , \mathbf {x}-\mathbf {z} \rangle ,  \end {align*}
+</p><!-- l. 1639 --><p class='indent'>    then the first-order condition gives \begin {align*}  \frac {\partial \mathcal {L}}{\partial \mathbf {x}} &amp;= \nabla f(\mathbf {x}) + \lambda = 0 \Rightarrow \nabla f(\mathbf {x}) = -\lambda \Rightarrow \mathbf {x} = \nabla f^*(-\lambda ).  \end {align*}
+</p><!-- l. 1643 --><p class='indent'>    Furthermore, using the definition of Legendre conjugate, we have \begin {align*}  \min _{\mathbf {x}, \mathbf {z}} \mathcal {L}(\mathbf {x}, \mathbf {z}; \lambda ) &amp; = \min _{\mathbf {x}} \left [ f(\mathbf {x}) + \langle \lambda , \mathbf {x} \rangle \right ] + \min _{\mathbf {z}} \left [ g(\mathbf {z}) - \langle \lambda , \mathbf {z} \rangle \right ] \\ &amp;= \min _{\mathbf {x}} \left [ f(\mathbf {x}) - \langle -\lambda , \mathbf {x} \rangle \right ] + \min _{\mathbf {z}} \left [ g(\mathbf {z}) - \langle \lambda , \mathbf {z} \rangle \right ] \\ &amp;= -\max _{\mathbf {x}} \left [ \langle -\lambda , \mathbf {x} \rangle - f(\mathbf {x}) \right ] - \max _{\mathbf {z}} \left [ \langle \lambda , \mathbf {z} \rangle - g(\mathbf {z}) \right ] \\ &amp;= - f^*(-\lambda ) - g^*(\lambda ) \\ &amp; : = q(\lambda ).  \end {align*}
+</p><!-- l. 1651 --><p class='indent'>    Then the dual form is obtained \(\max _{\lambda } q(\lambda )\).                                                                                  □
 </p>
     </div>
+    <div class='revision'>
+<!-- l. 1655 --><p class='indent'>    <span class='cmbx-10x-x-109'>Why do we need a correction in Dykstra’s algorithm? </span>For a closed proper convex function \(G\) let \(G^*(q)=\sup _z\{\langle q,z\rangle -G(z)\}\).
+Then \(G(z)+G^*(q)\geq \langle q,z\rangle \), with equality precisely when \(q\in \partial G(z)\). For differentiable strictly convex \(h\) on the interior of its domain define \[ D_h(z,x)=h(z)-h(x)-\langle \nabla h(x),z-x\rangle . \]
+Minimizing \(D_h(z,x)+G_1(z)+G_2(z)\) requires \(\nabla h(x)-\nabla h(z)=q_1+q_2\), with \(q_i\in \partial G_i(z)\), under the usual relative interior qualification. The two contributions have to be
+kept separately. Projecting the latest iterate without remembering the other contribution need not solve this
+equation.
+</p><!-- l. 1662 --><p class='indent'>    For example, in Euclidean geometry take \(x=(2,1)\) and impose \(z_1\leq 0\) and \(z_1+z_2\leq 0\). The successive projections give \((0,1)\) and \((-1/2,1/2)\). This
+last point is feasible. Nevertheless the nearest point is \((0,0)\), as follows by writing \((2,1)=(1,0)+(1,1)\) in the normal cone at the
+origin.
+</p>
+    <figure class="lab" data-plot="dykstra">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
     <div class='newtheorem'>
-<!-- l. 1311 --><p class='noindent'><span class='head'>
+<!-- l. 1667 --><p class='noindent'><span class='head'>
 <a id='x16-18013r8'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.1.8.</span>  </span> <span class='cmti-10x-x-109'>We have the following minimization problem in primal and dual forms </span>\begin {align*}  (\mathrm {P})\quad &amp;\min _{\mathbf {P}} \ \omega (\mathbf {P}) - \langle \alpha , \mathbf {P} \rangle + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}), \\ (\mathrm {D})\quad &amp;\max _{\lambda _1,\lambda _2} \ - \omega ^*(\alpha -\lambda _1-\lambda _2) - \phi _1^*(\lambda _1) - \phi _2^*(\lambda _2),  \end {align*}
-</p><!-- l. 1317 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation</span> \( \mathbf {P}^* = \nabla \omega ^*(\alpha - \lambda _1^* - \lambda _2^*). \)
+</p><!-- l. 1673 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation</span> \( \mathbf {P}^* = \nabla \omega ^*(\alpha - \lambda _1^* - \lambda _2^*). \)
 </p>
     </div>
-<!-- l. 1321 --><p class='indent'>
+<!-- l. 1677 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1324 --><p class='indent'>    <span class='head'>
-
+<!-- l. 1680 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>The proof is similar to that of the Fenchel’s duality. We omit it.                                     □
+
 </p>
     </div>
     <div class='newtheorem'>
-<!-- l. 1328 --><p class='noindent'><span class='head'>
+<!-- l. 1684 --><p class='noindent'><span class='head'>
 <a id='x16-18014r9'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.1.9.</span>  </span> <span class='cmti-10x-x-109'>We have the following minimization problem in primal and dual forms </span>\begin {align*}  (\mathrm {P})\quad &amp; \min _{\mathbf {P}} \ \omega (\mathbf {P}) - \langle \alpha , \mathbf {P} \rangle + \phi _1(\mathbf {P}), \\ (\mathrm {D})\quad &amp; \max _{\lambda _1}\ - \omega ^*(\alpha -\lambda _1) - \phi _1^*(\lambda _1),  \end {align*}
-</p><!-- l. 1334 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation</span> \( \mathbf {P}^* = \nabla \omega ^*(\alpha - \lambda _1^*). \)
+</p><!-- l. 1690 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation</span> \( \mathbf {P}^* = \nabla \omega ^*(\alpha - \lambda _1^*). \)
 </p>
     </div>
-<!-- l. 1338 --><p class='indent'>
-</p><!-- l. 1340 --><p class='indent'>    Now we can derive the the Dykstra’s algorithm.
+<!-- l. 1694 --><p class='indent'>
+</p><!-- l. 1696 --><p class='indent'>    Now we can derive the the Dykstra’s algorithm.
 </p>
     <div class='proof'>
-<!-- l. 1341 --><p class='indent'>    <span class='head'>
+<!-- l. 1697 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof of Theorem </span><a href='#x16-18001r4'><span class='cmti-10x-x-109'>4.1.4</span><!-- tex4ht:ref: theorem:Dykstra  --></a><span class='cmti-10x-x-109'>.</span> </span> The entropy regularized unbalanced OT (<a class='eqref-fixed' href='#eq-eqn-OT_unbalanced_entropy02-4-3' title='eqn:OT_unbalanced_entropy02'>4.3</a>) can be recast as \begin {align}  \min _{\mathbf {P}} \omega (\mathbf {P}) - \langle \alpha , \mathbf {P} \rangle + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}) \tag {P}  \end {align}
-</p><!-- l. 1346 --><p class='indent'>    with \(\alpha = \nabla \omega (\mathbf {K})\). By Lemma <a href='#x16-18013r8'>4.1.8<!-- tex4ht:ref: lemma:primal_dual_twophi  --></a>, it is converted into the equivalent dual form <a id='eq-eqn-dual_temp-D'></a>\begin {align} \label {eqn:dual_temp} \max _{\lambda _1,\lambda _2} - \omega ^*(\alpha -\lambda _1-\lambda _2) - \phi _1^*(\lambda _1) - \phi _2^*(\lambda _2). \tag {D}  \end {align}
-</p><!-- l. 1350 --><p class='indent'>    Given \((\lambda _1^{(0)}, \lambda _2^{(0)})\), we apply the block minimization on the dual problem (<a class='eqref-fixed' href='#eq-eqn-dual_temp-D' title='eqn:dual_temp'>D</a>): <a id='eq-eqn-D1_temp-D1'></a><a id='eq-eqn-D2_temp-D2'></a>\begin {align}  \lambda _1^{(\ell +1)} &amp;= \operatorname {argmax}_{\lambda _1} - \omega ^*(\alpha -\lambda _1-\lambda _2^{(\ell )}) - \phi _1^*(\lambda _1), \tag {D1} \label {eqn:D1_temp}\\ \lambda _2^{(\ell +1)} &amp;= \operatorname {argmax}_{\lambda _2} - \omega ^*(\alpha -\lambda _1^{(\ell +1)}-\lambda _2) - \phi _2^*(\lambda _2). \tag {D2} \label {eqn:D2_temp}  \end {align}
-</p><!-- l. 1355 --><p class='indent'>    Now use Lemma <a href='#x16-18014r9'>4.1.9<!-- tex4ht:ref: lemma:primal_dual_onephi  --></a> backward, we get the corresponding primal problems for (<a class='eqref-fixed' href='#eq-eqn-D1_temp-D1' title='eqn:D1_temp'>D1</a>) and (<a class='eqref-fixed' href='#eq-eqn-D2_temp-D2' title='eqn:D2_temp'>D2</a>):
-<a id='eq-eqn-primal1-P1'></a><a id='eq-eqn-primal2_dual2-P2-D2'></a>\begin {align}  \mathbf {P}^{(\ell +1)} &amp;= \operatorname {argmin}_{\mathbf {P}}\ \omega (\mathbf {P}) - \langle \alpha - \lambda _2^{(\ell )}, \mathbf {P} \rangle + \phi _1(\mathbf {P}) \nonumber \\ &amp;= \operatorname {argmin}_{\mathbf {P}}\ B_{\omega }\Big (\mathbf {P}|\nabla \omega ^*(\alpha -\lambda _2^{(\ell )})\Big ) + \phi _1(\mathbf {P}) \nonumber \\ &amp;= \operatorname {prox}_{\phi _1}^{B_{\omega }}\left \{ \nabla \omega ^*\Big (\alpha -\lambda _2^{(\ell )}\Big ) \right \}, \tag {P1} \label {eqn:primal1}\\ \mathbf {P}^{(\ell +1)} &amp;= \nabla \omega ^*\left (\alpha - \lambda _1^{(\ell +1)} - \lambda _2^{(\ell )}\right ), \tag {P1-D1} \\ \mathbf {Q}^{(\ell +1)} &amp;= \operatorname {argmin}_{\mathbf {Q}}\ \omega (\mathbf {Q}) - \langle \alpha - \lambda _1^{(\ell +1)}, \mathbf {Q} \rangle + \phi _2(\mathbf {Q}) \nonumber \\ &amp;= \operatorname {argmin}_{\mathbf {Q}}\ B_{\omega }\Big (\mathbf {Q}|\nabla \omega ^*(\alpha -\lambda _1^{(\ell +1)})\Big ) + \phi _2(\mathbf {Q}) \nonumber \\ &amp;= \operatorname {prox}_{\phi _2}^{B_{\omega }}\left \{ \nabla \omega ^*\Big (\alpha -\lambda _1^{(\ell +1)}\Big ) \right \}, \tag {P2} \\ \mathbf {Q}^{(\ell +1)} &amp;= \nabla \omega ^*\left (\alpha - \lambda _1^{(\ell +1)} - \lambda _2^{(\ell +1)}\right ). \tag {P2-D2} \label {eqn:primal2_dual2}  \end {align}
-</p><!-- l. 1366 --><p class='indent'>    Primal-dual relation (<a class='eqref-fixed' href='#eq-eqn-primal2_dual2-P2-D2' title='eqn:primal2_dual2'>P2-D2</a>) indicates \[ \mathbf {Q}^{(\ell )} = \nabla \omega ^*\left (\alpha - \lambda _1^{(\ell )} - \lambda _2^{(\ell )}\right ) \Rightarrow \alpha - \lambda _2^{(\ell )} = \nabla \omega (\mathbf {Q}^{(\ell )}) + \lambda _1^{(\ell )}. \] Inserting this equation into (<a class='eqref-fixed' href='#eq-eqn-primal1-P1' title='eqn:primal1'>P1</a>) we get \begin {align}  \mathbf {P}^{(\ell +1)} = \operatorname {prox}_{\phi _1}^{B_{\omega }}\left \{ \nabla \omega ^*\Big [ \nabla \omega (\mathbf {Q}^{(\ell )}) + \lambda _1^{(\ell )} \Big ] \right \}.  \tag {4.11} \end {align}
-</p><!-- l. 1375 --><p class='indent'>    The update of \(\lambda _1^{(\ell )}\) is obtained by substracting the two primal-dual relations \begin {align*}  \begin {cases} \nabla \omega (\mathbf {Q}^{(\ell )}) = \alpha - \lambda _1^{(\ell )} - \lambda _2^{(\ell )}, \\ \nabla \omega (\mathbf {P}^{(\ell +1)}) = \alpha - \lambda _1^{(\ell +1)} - \lambda _2^{(\ell )}, \end {cases} \Rightarrow \lambda _1^{(\ell +1)} = \lambda _1^{(\ell )} + \nabla w(\mathbf {Q}^{(\ell )}) - \nabla w(\mathbf {P}^{(\ell +1)}).  \end {align*}
-</p><!-- l. 1384 --><p class='indent'>    Similarly, we also have \begin {align*}  &amp; \mathbf {Q}^{(\ell +1)} = \operatorname {prox}_{\phi _2}^{B_{\omega }}\left \{ \nabla \omega ^*\Big [ \nabla \omega (\mathbf {P}^{(\ell +1)}) + \lambda _2^{(\ell )} \Big ] \right \} \\ &amp; \lambda _2^{(\ell +1)} = \lambda _2^{(\ell )} + \nabla w(\mathbf {P}^{(\ell +1)}) - \nabla w(\mathbf {Q}^{(\ell +1)}).  \end {align*}
-</p><!-- l. 1389 --><p class='indent'>    Re-indexing \(\mathbf {Q}^{(\ell )} \rightarrow \mathbf {P}^{(2\ell )}, \mathbf {P}^{(\ell +1)} \rightarrow \mathbf {P}^{(2\ell +1)}, \lambda _1^{(\ell )} \rightarrow \lambda ^{(2\ell -1)}, \lambda _2^{(\ell )} \rightarrow \lambda ^{(2\ell )}\), then we recover the Dykstra’s algorithm.                                                     □
+</p><!-- l. 1702 --><p class='indent'>    with \(\alpha = \nabla \omega (\mathbf {K})\). By Lemma <a href='#x16-18013r8'>4.1.8<!-- tex4ht:ref: lemma:primal_dual_twophi  --></a>, it is converted into the equivalent dual form <a class="eq-target" id="eq-eqn-dual_temp-D"></a>\begin {align} \label {eqn:dual_temp} \max _{\lambda _1,\lambda _2} - \omega ^*(\alpha -\lambda _1-\lambda _2) - \phi _1^*(\lambda _1) - \phi _2^*(\lambda _2). \tag {D}  \end {align}
+</p><!-- l. 1706 --><p class='indent'>    Given \((\lambda _1^{(0)}, \lambda _2^{(0)})\), we apply the block minimization on the dual problem (<a class='eqref-fixed' href='#eq-eqn-dual_temp-D' title='eqn:dual_temp'>D</a>): <a class="eq-target" id="eq-eqn-D1_temp-D1"></a><a class="eq-target" id="eq-eqn-D2_temp-D2"></a>\begin {align}  \lambda _1^{(\ell +1)} &amp;= \operatorname {argmax}_{\lambda _1} - \omega ^*(\alpha -\lambda _1-\lambda _2^{(\ell )}) - \phi _1^*(\lambda _1), \tag {D1} \label {eqn:D1_temp}\\ \lambda _2^{(\ell +1)} &amp;= \operatorname {argmax}_{\lambda _2} - \omega ^*(\alpha -\lambda _1^{(\ell +1)}-\lambda _2) - \phi _2^*(\lambda _2). \tag {D2} \label {eqn:D2_temp}  \end {align}
+</p><!-- l. 1711 --><p class='indent'>    Now use Lemma <a href='#x16-18014r9'>4.1.9<!-- tex4ht:ref: lemma:primal_dual_onephi  --></a> backward, we get the corresponding primal problems for (<a class='eqref-fixed' href='#eq-eqn-D1_temp-D1' title='eqn:D1_temp'>D1</a>) and (<a class='eqref-fixed' href='#eq-eqn-D2_temp-D2' title='eqn:D2_temp'>D2</a>):
+<a class="eq-target" id="eq-eqn-primal1-P1"></a><a class="eq-target" id="eq-eqn-primal2_dual2-P2-D2"></a>\begin {align}  \mathbf {P}^{(\ell +1)} &amp;= \operatorname {argmin}_{\mathbf {P}}\ \omega (\mathbf {P}) - \langle \alpha - \lambda _2^{(\ell )}, \mathbf {P} \rangle + \phi _1(\mathbf {P}) \nonumber \\ &amp;= \operatorname {argmin}_{\mathbf {P}}\ B_{\omega }\Big (\mathbf {P}|\nabla \omega ^*(\alpha -\lambda _2^{(\ell )})\Big ) + \phi _1(\mathbf {P}) \nonumber \\ &amp;= \operatorname {prox}_{\phi _1}^{B_{\omega }}\left \{ \nabla \omega ^*\Big (\alpha -\lambda _2^{(\ell )}\Big ) \right \}, \tag {P1} \label {eqn:primal1}\\ \mathbf {P}^{(\ell +1)} &amp;= \nabla \omega ^*\left (\alpha - \lambda _1^{(\ell +1)} - \lambda _2^{(\ell )}\right ), \tag {P1-D1} \\ \mathbf {Q}^{(\ell +1)} &amp;= \operatorname {argmin}_{\mathbf {Q}}\ \omega (\mathbf {Q}) - \langle \alpha - \lambda _1^{(\ell +1)}, \mathbf {Q} \rangle + \phi _2(\mathbf {Q}) \nonumber \\ &amp;= \operatorname {argmin}_{\mathbf {Q}}\ B_{\omega }\Big (\mathbf {Q}|\nabla \omega ^*(\alpha -\lambda _1^{(\ell +1)})\Big ) + \phi _2(\mathbf {Q}) \nonumber \\ &amp;= \operatorname {prox}_{\phi _2}^{B_{\omega }}\left \{ \nabla \omega ^*\Big (\alpha -\lambda _1^{(\ell +1)}\Big ) \right \}, \tag {P2} \\ \mathbf {Q}^{(\ell +1)} &amp;= \nabla \omega ^*\left (\alpha - \lambda _1^{(\ell +1)} - \lambda _2^{(\ell +1)}\right ). \tag {P2-D2} \label {eqn:primal2_dual2}  \end {align}
+</p><!-- l. 1722 --><p class='indent'>    Primal-dual relation (<a class='eqref-fixed' href='#eq-eqn-primal2_dual2-P2-D2' title='eqn:primal2_dual2'>P2-D2</a>) indicates \[ \mathbf {Q}^{(\ell )} = \nabla \omega ^*\left (\alpha - \lambda _1^{(\ell )} - \lambda _2^{(\ell )}\right ) \Rightarrow \alpha - \lambda _2^{(\ell )} = \nabla \omega (\mathbf {Q}^{(\ell )}) + \lambda _1^{(\ell )}. \] Inserting this equation into (<a class='eqref-fixed' href='#eq-eqn-primal1-P1' title='eqn:primal1'>P1</a>) we get \begin {align}  \mathbf {P}^{(\ell +1)} = \operatorname {prox}_{\phi _1}^{B_{\omega }}\left \{ \nabla \omega ^*\Big [ \nabla \omega (\mathbf {Q}^{(\ell )}) + \lambda _1^{(\ell )} \Big ] \right \}.  \tag {4.11} \end {align}
+</p><!-- l. 1731 --><p class='indent'>    The update of \(\lambda _1^{(\ell )}\) is obtained by substracting the two primal-dual relations \begin {align*}  \begin {cases} \nabla \omega (\mathbf {Q}^{(\ell )}) = \alpha - \lambda _1^{(\ell )} - \lambda _2^{(\ell )}, \\ \nabla \omega (\mathbf {P}^{(\ell +1)}) = \alpha - \lambda _1^{(\ell +1)} - \lambda _2^{(\ell )}, \end {cases} \Rightarrow \lambda _1^{(\ell +1)} = \lambda _1^{(\ell )} + \nabla w(\mathbf {Q}^{(\ell )}) - \nabla w(\mathbf {P}^{(\ell +1)}).  \end {align*}
+</p><!-- l. 1740 --><p class='indent'>    Similarly, we also have \begin {align*}  &amp; \mathbf {Q}^{(\ell +1)} = \operatorname {prox}_{\phi _2}^{B_{\omega }}\left \{ \nabla \omega ^*\Big [ \nabla \omega (\mathbf {P}^{(\ell +1)}) + \lambda _2^{(\ell )} \Big ] \right \} \\ &amp; \lambda _2^{(\ell +1)} = \lambda _2^{(\ell )} + \nabla w(\mathbf {P}^{(\ell +1)}) - \nabla w(\mathbf {Q}^{(\ell +1)}).  \end {align*}
+</p><!-- l. 1745 --><p class='indent'>    Re-indexing \(\mathbf {Q}^{(\ell )} \rightarrow \mathbf {P}^{(2\ell )}, \mathbf {P}^{(\ell +1)} \rightarrow \mathbf {P}^{(2\ell +1)}, \lambda _1^{(\ell )} \rightarrow \lambda ^{(2\ell -1)}, \lambda _2^{(\ell )} \rightarrow \lambda ^{(2\ell )}\), then we recover the Dykstra’s algorithm.                                                     □
 </p>
     </div>
-<!-- l. 1393 --><p class='indent'>    Now we consider a special case when \(B_{\omega } = \operatorname {KL}\).
+    <div class='revision'>
+<!-- l. 1749 --><p class='indent'>    <span class='cmbx-10x-x-109'>Derivation in dual variables. </span>Write \(p=\nabla h(x)\). Up to an additive constant, the dual minimization is \[ \min _{q_1,q_2} h^*(p-q_1-q_2)+G_1^*(q_1)+G_2^*(q_2). \] For fixed \(q_2\),
+let \(\nabla h(w)=p-q_2\). The minimizer of \(D_h(z,w)+G_1(z)\) satisfies \(q_1=\nabla h(w)-\nabla h(z)\in \partial G_1(z)\). Since \(z=\nabla h^*(p-q_1-q_2)\), this is exactly the first dual block optimality condition. We update \(q_2\)
+similarly. This calculation assumes that the indicated gradients exist and that the minimizers are attained in
+the interior. For \(h(z)=|z|^2/2\) the corrections are additive. For \(h(z)=\sum _i z_i(\log z_i-1)\) they are additive in \(\log z\) and hence multiplicative in
+\(z\).
+
+</p>
+    </div>
+<!-- l. 1758 --><p class='indent'>    Now we consider a special case when \(B_{\omega } = \operatorname {KL}\).
 </p>
     <div class='newtheorem'>
-<!-- l. 1394 --><p class='noindent'><span class='head'>
-
+<!-- l. 1759 --><p class='noindent'><span class='head'>
 <a id='x16-18015r10'></a>
 <span class='cmbx-10x-x-109'>Corollary 4.1.10 </span>(Dykstra’s algorithm for KL divergence)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>When taking</span> \(\omega = \epsilon \langle \mathbf {x}, \log \mathbf {x} -1 \rangle \)<span class='cmti-10x-x-109'>, we have</span> \(\nabla \omega (\mathbf {x}) = \epsilon \log (\mathbf {x}), \nabla \omega ^*(\mathbf {x}) = \exp (\frac {\mathbf {x}}{\epsilon })\) <span class='cmti-10x-x-109'>and</span> \(B_{\omega }(\mathbf {x},\mathbf {y}) = \epsilon \operatorname {KL}(\mathbf {x}|\mathbf {y})\)<span class='cmti-10x-x-109'>, then the
 Dykstra’s algorithm reduces into: Given</span> \(\mathbf {P}^{(0)} = \mathbf {K}, \mathbf {z}^{(-1)} = \mathbf {z}^{(0)} = \mathbb {1}\)<span class='cmti-10x-x-109'>, conduct the following iterations: </span>\begin {align}  \mathbf {P}^{(2\ell +1)} &amp;= \operatorname {prox}^{\epsilon \operatorname {KL}}_{\phi _1} \left \{ \mathbf {P}^{(2\ell )} \odot \mathbf {z}^{(2\ell -1)} \right \},\tag {4.12} \\ \mathbf {z}^{(2\ell +1)} &amp;= \mathbf {z}^{(2\ell -1)} \odot \mathbf {P}^{(2\ell )}\oslash \mathbf {P}^{(2\ell +1)},\tag {4.13} \\ \mathbf {P}^{(2\ell +2)} &amp;= \operatorname {prox}^{\epsilon \operatorname {KL}}_{\phi _2} \left \{ \mathbf {P}^{(2\ell +1)} \odot \mathbf {z}^{(2\ell )} \right \},\tag {4.14} \\ \mathbf {z}^{(2\ell +2)} &amp;= \mathbf {z}^{(2\ell )} \odot \mathbf {P}^{(2\ell +1)}\oslash \mathbf {P}^{(2\ell +2)},  \tag {4.15} \end {align}
-</p><!-- l. 1402 --><p class='indent'>    <span class='cmti-10x-x-109'>in which</span> \(\mathbf {z}^{(\ell )} = \exp (\lambda ^{(\ell )}/\epsilon )\)<span class='cmti-10x-x-109'>.</span>
+</p><!-- l. 1767 --><p class='indent'>    <span class='cmti-10x-x-109'>in which</span> \(\mathbf {z}^{(\ell )} = \exp (\lambda ^{(\ell )}/\epsilon )\)<span class='cmti-10x-x-109'>.</span>
 </p>
     </div>
-<!-- l. 1403 --><p class='indent'>
-</p><!-- l. 1405 --><p class='indent'>    We further take sepcial \(\phi _1, \phi _2\) as follows: \begin {align} \tag {4.16} \label {eqn:psi1_psi2} \phi _1(\mathbf {P}) = \psi _1(\mathbf {P}\mathbb {1}), \quad \phi _2(\mathbf {P}) = \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1})  \end {align}
-</p><!-- l. 1410 --><p class='indent'>    To derive the corrsoponding Dykstra’s algorithm, we need two lemmas.
+<!-- l. 1768 --><p class='indent'>
+</p><!-- l. 1770 --><p class='indent'>    We further take sepcial \(\phi _1, \phi _2\) as follows: <a class="eq-target" id="eq-eqn-psi1_psi2-4-16"></a>\begin {align} \tag {4.16} \label {eqn:psi1_psi2} \phi _1(\mathbf {P}) = \psi _1(\mathbf {P}\mathbb {1}), \quad \phi _2(\mathbf {P}) = \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1})  \end {align}
+</p><!-- l. 1775 --><p class='indent'>    To derive the corrsoponding Dykstra’s algorithm, we need two lemmas.
 </p>
     <div class='newtheorem'>
-<!-- l. 1412 --><p class='noindent'><span class='head'>
+<!-- l. 1777 --><p class='noindent'><span class='head'>
 <a id='x16-18016r11'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.1.11.</span>  </span><span class='cmti-10x-x-109'>In Corollary </span><a href='#x16-18015r10'><span class='cmti-10x-x-109'>4.1.10</span><!-- tex4ht:ref: corollary:Dykstra_KL  --></a><span class='cmti-10x-x-109'>, if</span> \(\phi _1(\mathbf {P}) = \psi _1(\mathbf {P}\mathbb {1}), \phi _2(\mathbf {P}) = \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1})\)<span class='cmti-10x-x-109'>, then it implies that</span> \(\mathbf {z}^{(\ell )}\) <span class='cmti-10x-x-109'>has a rank-one decomposition, and</span> \(\mathbf {P}^{(\ell )}\) <span class='cmti-10x-x-109'>has a
 diagonal rescaling decomposition: </span>\begin {align}  \mathbf {z}^{(\ell )} = \mathbf {z}_L^{(\ell )} \mathbf {z}_R^{(\ell ),\mathrm {T}}, \quad \mathbf {P}^{(\ell )} = \operatorname {diag}(\mathbf {u}^{(\ell )})\mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )}).  \tag {4.17} \end {align}
 </p>
     </div>
-<!-- l. 1419 --><p class='indent'>
+<!-- l. 1784 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1421 --><p class='indent'>    <span class='head'>
+<!-- l. 1786 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>This can be verified by induction. When \(\ell = 0\), the initials satisfy the decompositions. Assume \(\mathbf {z}^{(2\ell -1)}, \mathbf {P}^{(2\ell )}\) have the
 decompositions \begin {align*}  \mathbf {z}^{(2\ell -1)} = \mathbf {z}_L^{(2\ell -1)} \mathbf {z}_R^{(2\ell -1),\mathrm {T}}, \quad \mathbf {P}^{(2\ell )} = \operatorname {diag}(\mathbf {u}^{(2\ell )})\mathbf {K} \operatorname {diag}(\mathbf {v}^{(2\ell )}),  \end {align*}
-</p><!-- l. 1426 --><p class='indent'>    then according to the Dykstra’s iterations, we have \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;= \operatorname {prox}^{\epsilon \operatorname {KL}}_{\phi _1} \left \{ \mathbf {P}^{(2\ell )} \odot \mathbf {z}^{(2\ell -1)} \right \} \\ &amp;=\operatorname {argmin}_{\mathbf {P}} \operatorname {KL} \Big [ \mathbf {P} \Big | \operatorname {diag}(\mathbf {u}^{(2\ell )}\odot \mathbf {z}_L^{(2\ell -1)})\mathbf {K} \operatorname {diag}(\mathbf {v}^{(2\ell )}\odot \mathbf {z}_R^{(2\ell -1)}) \Big ] + \frac {1}{\epsilon }\psi _1(\mathbf {P}\mathbb {1}).  \end {align*}
-</p><!-- l. 1431 --><p class='indent'>    By the first-order condition, we have that \begin {align*}  P_{ij}^{(2\ell +1)} = \exp \left (-\frac {\partial _i\psi _1(\mathbf {P}\mathbb {1})}{\epsilon }\right )u_i^{(2\ell )} z_{L,i}^{(2\ell -1)}K_{ij}v_j^{(2\ell )} z_{R,j}^{(2\ell -1)}  \end {align*}
-</p><!-- l. 1435 --><p class='indent'>    which is in the form of diagonally rescaling decomposition. Besides, \begin {align*}  z_{ij}^{(2\ell +1)} = z_{L,i}^{(2\ell -1)}z_{R,j}^{(2\ell -1)}\frac {u_i^{(2\ell )}K_{ij}v_j^{(2\ell )}}{u_i^{(2\ell +1)}K_{ij}v_j^{(2\ell +1)}} = \left [ z_{L,i}^{(2\ell -1)} \frac {u_i^{(2\ell )}}{u_i^{(2\ell +1)}}\right ] \left [ z_{R,j}^{(2\ell -1)} \frac {v_j^{(2\ell )}}{v_j^{(2\ell +1)}}\right ]  \end {align*}
-</p><!-- l. 1441 --><p class='indent'>    which is in the form of rank-one decomposition.                                                              □
+</p><!-- l. 1791 --><p class='indent'>    then according to the Dykstra’s iterations, we have \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;= \operatorname {prox}^{\epsilon \operatorname {KL}}_{\phi _1} \left \{ \mathbf {P}^{(2\ell )} \odot \mathbf {z}^{(2\ell -1)} \right \} \\ &amp;=\operatorname {argmin}_{\mathbf {P}} \operatorname {KL} \Big [ \mathbf {P} \Big | \operatorname {diag}(\mathbf {u}^{(2\ell )}\odot \mathbf {z}_L^{(2\ell -1)})\mathbf {K} \operatorname {diag}(\mathbf {v}^{(2\ell )}\odot \mathbf {z}_R^{(2\ell -1)}) \Big ] + \frac {1}{\epsilon }\psi _1(\mathbf {P}\mathbb {1}).  \end {align*}
+
+</p><!-- l. 1796 --><p class='indent'>    By the first-order condition, we have that \begin {align*}  P_{ij}^{(2\ell +1)} = \exp \left (-\frac {\partial _i\psi _1(\mathbf {P}\mathbb {1})}{\epsilon }\right )u_i^{(2\ell )} z_{L,i}^{(2\ell -1)}K_{ij}v_j^{(2\ell )} z_{R,j}^{(2\ell -1)}  \end {align*}
+</p><!-- l. 1800 --><p class='indent'>    which is in the form of diagonally rescaling decomposition. Besides, \begin {align*}  z_{ij}^{(2\ell +1)} = z_{L,i}^{(2\ell -1)}z_{R,j}^{(2\ell -1)}\frac {u_i^{(2\ell )}K_{ij}v_j^{(2\ell )}}{u_i^{(2\ell +1)}K_{ij}v_j^{(2\ell +1)}} = \left [ z_{L,i}^{(2\ell -1)} \frac {u_i^{(2\ell )}}{u_i^{(2\ell +1)}}\right ] \left [ z_{R,j}^{(2\ell -1)} \frac {v_j^{(2\ell )}}{v_j^{(2\ell +1)}}\right ]  \end {align*}
+</p><!-- l. 1806 --><p class='indent'>    which is in the form of rank-one decomposition.                                                              □
 </p>
     </div>
-
     <div class='newtheorem'>
-<!-- l. 1444 --><p class='noindent'><span class='head'>
+<!-- l. 1809 --><p class='noindent'><span class='head'>
 <a id='x16-18017r12'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.1.12.</span>  </span> <span class='cmti-10x-x-109'>Let</span> \(\phi _1(\mathbf {P}) = \psi _1(\mathbf {P}\mathbb {1}), \phi _2(\mathbf {P}) = \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1})\)<span class='cmti-10x-x-109'>, then </span>\begin {align*}  \operatorname {prox}_{\phi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}) = \operatorname {diag}\left ( \frac {\operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}\mathbb {1})}{\mathbf {P}\mathbb {1}} \right ) \mathbf {P}, \quad \operatorname {prox}_{\phi _2}^{\epsilon \operatorname {KL}}(\mathbf {P}) = \mathbf {P} \operatorname {diag}\left ( \frac {\operatorname {prox}_{\psi _2}^{\epsilon \operatorname {KL}}(\mathbf {P}^{\mathrm {T}}\mathbb {1})}{\mathbf {P}^{\mathrm {T}}\mathbb {1}} \right ).  \end {align*}
 </p>
     </div>
-<!-- l. 1451 --><p class='indent'>
+<!-- l. 1816 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1453 --><p class='indent'>    <span class='head'>
+<!-- l. 1818 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>By definition, \begin {align*}  \operatorname {prox}_{\phi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}) &amp;= \operatorname {argmin}_{\mathbf {Q}} \epsilon \operatorname {KL}(\mathbf {Q}|\mathbf {P}) + \phi _1(\mathbf {Q}) \\ &amp;= \operatorname {argmin}_{\mathbf {Q}} \epsilon \operatorname {KL}(\mathbf {Q}|\mathbf {P}) + \psi _1(\mathbf {Q}\mathbb {1}).  \end {align*}
-</p><!-- l. 1458 --><p class='indent'>    Take the first-order derivative, we have \begin {align*}  Q_{ij} = \exp (-\partial _i\psi _1(\mathbf {Q}\mathbb {1})/\epsilon )P_{ij} \Rightarrow \mathbf {Q} = \operatorname {diag}\left ( e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }} \right ) \mathbf {P}.  \end {align*}
-</p><!-- l. 1462 --><p class='indent'>    On the other hand, <a id='eq-eqn-prox_psi_temp1-4-18'></a>\begin {align} \tag {4.18} \label {eqn:prox_psi_temp1} Q_{ij} = \exp (-\partial _i\psi _1(\mathbf {Q}\mathbb {1})/\epsilon )P_{ij} \Rightarrow \mathbf {Q}\mathbb {1} = e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }}\odot (\mathbf {P}\mathbb {1}).  \end {align}
-</p><!-- l. 1467 --><p class='indent'>    Besides, \begin {align*}  \operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}\mathbb {1}) &amp;= \operatorname {argmin}_{\mathbf {q}} \epsilon \operatorname {KL}(\mathbf {q}|\mathbf {P}\mathbb {1}) + \psi _1(\mathbf {q}),  \end {align*}
-</p><!-- l. 1471 --><p class='indent'>    the first-order condition implies <a id='eq-eqn-prox_psi_temp2-4-19'></a>\begin {align} \tag {4.19} \label {eqn:prox_psi_temp2} \mathbf {q} = e^{-\frac {\nabla \psi _1(\mathbf {q})}{\epsilon }}\odot (\mathbf {P}\mathbb {1}).  \end {align}
-</p><!-- l. 1475 --><p class='indent'>    The two equations (<a class='eqref-fixed' href='#eq-eqn-prox_psi_temp1-4-18' title='eqn:prox_psi_temp1'>4.18</a>) and (<a class='eqref-fixed' href='#eq-eqn-prox_psi_temp2-4-19' title='eqn:prox_psi_temp2'>4.19</a>) indicate that \(\mathbf {Q}\mathbb {1} = \mathbf {q}\). Therefore \begin {align*}  e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }} = e^{-\frac {\nabla \psi _1(\mathbf {q})}{\epsilon }}=\frac {\mathbf {q}}{\mathbf {P}\mathbb {1}} = \frac {\operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}\mathbb {1})}{\mathbf {P}\mathbb {1}}  \end {align*}
-</p><!-- l. 1480 --><p class='indent'>    and \begin {align*}  \mathbf {Q} = \operatorname {diag}\left ( e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }} \right ) \mathbf {P} = \operatorname {diag}\left ( \frac {\operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}\mathbb {1})}{\mathbf {P}\mathbb {1}} \right ) \mathbf {P}.  \end {align*}
-</p><!-- l. 1484 --><p class='indent'>    Similarly for \(\phi _2\) case.                                                                                                    □
+</p><!-- l. 1823 --><p class='indent'>    Take the first-order derivative, we have \begin {align*}  Q_{ij} = \exp (-\partial _i\psi _1(\mathbf {Q}\mathbb {1})/\epsilon )P_{ij} \Rightarrow \mathbf {Q} = \operatorname {diag}\left ( e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }} \right ) \mathbf {P}.  \end {align*}
+</p><!-- l. 1827 --><p class='indent'>    On the other hand, <a class="eq-target" id="eq-eqn-prox_psi_temp1-4-18"></a>\begin {align} \tag {4.18} \label {eqn:prox_psi_temp1} Q_{ij} = \exp (-\partial _i\psi _1(\mathbf {Q}\mathbb {1})/\epsilon )P_{ij} \Rightarrow \mathbf {Q}\mathbb {1} = e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }}\odot (\mathbf {P}\mathbb {1}).  \end {align}
+</p><!-- l. 1832 --><p class='indent'>    Besides, \begin {align*}  \operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}\mathbb {1}) &amp;= \operatorname {argmin}_{\mathbf {q}} \epsilon \operatorname {KL}(\mathbf {q}|\mathbf {P}\mathbb {1}) + \psi _1(\mathbf {q}),  \end {align*}
+</p><!-- l. 1836 --><p class='indent'>    the first-order condition implies <a class="eq-target" id="eq-eqn-prox_psi_temp2-4-19"></a>\begin {align} \tag {4.19} \label {eqn:prox_psi_temp2} \mathbf {q} = e^{-\frac {\nabla \psi _1(\mathbf {q})}{\epsilon }}\odot (\mathbf {P}\mathbb {1}).  \end {align}
+</p><!-- l. 1840 --><p class='indent'>    The two equations (<a class='eqref-fixed' href='#eq-eqn-prox_psi_temp1-4-18' title='eqn:prox_psi_temp1'>4.18</a>) and (<a class='eqref-fixed' href='#eq-eqn-prox_psi_temp2-4-19' title='eqn:prox_psi_temp2'>4.19</a>) indicate that \(\mathbf {Q}\mathbb {1} = \mathbf {q}\). Therefore \begin {align*}  e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }} = e^{-\frac {\nabla \psi _1(\mathbf {q})}{\epsilon }}=\frac {\mathbf {q}}{\mathbf {P}\mathbb {1}} = \frac {\operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}\mathbb {1})}{\mathbf {P}\mathbb {1}}  \end {align*}
+</p><!-- l. 1845 --><p class='indent'>    and \begin {align*}  \mathbf {Q} = \operatorname {diag}\left ( e^{-\frac {\nabla \psi _1(\mathbf {Q}\mathbb {1})}{\epsilon }} \right ) \mathbf {P} = \operatorname {diag}\left ( \frac {\operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {P}\mathbb {1})}{\mathbf {P}\mathbb {1}} \right ) \mathbf {P}.  \end {align*}
+</p><!-- l. 1849 --><p class='indent'>    Similarly for \(\phi _2\) case.                                                                                                    □
 </p>
     </div>
-<!-- l. 1487 --><p class='indent'>    Now using these two lemmas, we have the Dykstra’s algorithm for case (<a class='eqref-fixed' href='Notesse12.html#eq-eqn-psi1_psi2-4-37' title='eqn:psi1_psi2'>4.37</a>) which is now called general
+    <div class='revision'>
+<!-- l. 1853 --><p class='indent'>    <span class='cmbx-10x-x-109'>Reduction to the marginals. </span>Fix a positive matrix \(Q\), and put \(q=Q\mathbf 1\). For fixed row sum \(r\), the KL projection
+is \(P_{ij}=r_iQ_{ij}/q_i\). Inserting this expression in the objective gives \[ \min _{P\geq 0}\{\epsilon \KL (P\mid Q)+\psi (P\mathbf 1)\} =\min _{r\geq 0}\{\epsilon \KL (r\mid q)+\psi (r)\}. \] Thus it suffices to find the proximal operator on a vector.
+In particular for \(\psi (r)=\tau \KL (r\mid a)\), the scalar equation is \(\epsilon \log (r_i/q_i)+\tau \log (r_i/a_i)=0\). Consequently \(r_i/q_i=(a_i/q_i)^{\tau /(\epsilon +\tau )}\).
+</p>
+    </div>
+
+<!-- l. 1862 --><p class='indent'>    Now using these two lemmas, we have the Dykstra’s algorithm for case (<a class='eqref-fixed' href='#eq-eqn-psi1_psi2-4-16' title='eqn:psi1_psi2'>4.16</a>) which is now called general
 Sinkhorn iteration.
 </p>
     <div class='newtheorem'>
-<!-- l. 1488 --><p class='noindent'><span class='head'>
+<!-- l. 1863 --><p class='noindent'><span class='head'>
 <a id='x16-18018r13'></a>
 <span class='cmbx-10x-x-109'>Corollary 4.1.13 </span>(General Sinkhorn)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(\phi _1(\mathbf {P}) = \psi _1(\mathbf {P}\mathbb {1}), \phi _2(\mathbf {P}) = \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1})\)<span class='cmti-10x-x-109'>, then Dykstra’s algorithm in Corollary </span><a href='#x16-18015r10'><span class='cmti-10x-x-109'>4.1.10</span><!-- tex4ht:ref: corollary:Dykstra_KL  --></a> <span class='cmti-10x-x-109'>reduces into the
 general Sinkhorn iteration: </span>\begin {align*}  &amp;\mathbf {u}^{(2\ell +1)} = \frac { \operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {K}\mathbf {v}^{(2\ell )}) }{\mathbf {K}\mathbf {v}^{(2\ell )}}, \quad \mathbf {v}^{(2\ell +1)} = \mathbf {v}^{(2\ell )}; \\ &amp;\mathbf {v}^{(2\ell +2)} = \frac { \operatorname {prox}_{\psi _2}^{\epsilon \operatorname {KL}}(\mathbf {K}^{\mathrm {T}}\mathbf {u}^{(2\ell +1)}) }{\mathbf {K}^{\mathrm {T}}\mathbf {u}^{(2\ell +1)}}, \quad \mathbf {u}^{(2\ell +2)} = \mathbf {u}^{(2\ell +1)}.  \end {align*}
-</p><!-- l. 1495 --><p class='indent'>    <span class='cmti-10x-x-109'>By re-indexing, the general Sinkhorn iteration also reads: </span><a id='eq-eqn-generalSinkhorn-4-20'></a>\begin {align} \tag {4.20} \label {eqn:generalSinkhorn} \mathbf {u}^{(\ell +1)} = \frac { \operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}}, \quad \mathbf {v}^{(\ell +1)} = \frac { \operatorname {prox}_{\psi _2}^{\epsilon \operatorname {KL}}(\mathbf {K}^{\mathrm {T}}\mathbf {u}^{(\ell +1)}) }{\mathbf {K}^{\mathrm {T}}\mathbf {u}^{(\ell +1)}}.  \end {align}
-
+</p><!-- l. 1870 --><p class='indent'>    <span class='cmti-10x-x-109'>By re-indexing, the general Sinkhorn iteration also reads: </span><a class="eq-target" id="eq-eqn-generalSinkhorn-4-20"></a>\begin {align} \tag {4.20} \label {eqn:generalSinkhorn} \mathbf {u}^{(\ell +1)} = \frac { \operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}}, \quad \mathbf {v}^{(\ell +1)} = \frac { \operatorname {prox}_{\psi _2}^{\epsilon \operatorname {KL}}(\mathbf {K}^{\mathrm {T}}\mathbf {u}^{(\ell +1)}) }{\mathbf {K}^{\mathrm {T}}\mathbf {u}^{(\ell +1)}}.  \end {align}
 </p>
     </div>
-<!-- l. 1501 --><p class='indent'>
+<!-- l. 1876 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1504 --><p class='indent'>    <span class='head'>
+<!-- l. 1879 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>Using the two previous lemmas, the \(\operatorname {prox}_{\phi _1}^{\epsilon \operatorname {KL}}\) update is equivalent to updating \(\mathbf {u}^{(2\ell +1)}\): \begin {align*}  &amp;\mathbf {u}^{(2\ell +1)} = \frac { \operatorname {prox}_{\psi _1}^{\epsilon \operatorname {KL}}\Big [ (\mathbf {u}^{(2\ell )}\odot \mathbf {z}_{L}^{(2\ell -1)}) \odot \mathbf {K} (\mathbf {v}^{(2\ell )}\odot \mathbf {z}_{R}^{(2\ell -1)}) \Big ] }{ \mathbf {K} (\mathbf {v}^{(2\ell )}\odot \mathbf {z}_{R}^{(2\ell -1)}) }, \quad \mathbf {v}^{(2\ell +1)} = \mathbf {v}^{(2\ell )}\odot \mathbf {z}_{R}^{(2\ell -1)} ;\\ &amp; \mathbf {z}_L^{(2\ell +1)} = \mathbf {z}_L^{(2\ell -1)} \odot \frac {\mathbf {u}^{(2\ell )}}{ \mathbf {u}^{(2\ell +1)} }, \quad \mathbf {z}_R^{(2\ell +1)} = \mathbf {z}_R^{(2\ell -1)} \odot \frac {\mathbf {v}^{(2\ell )}}{ \mathbf {v}^{(2\ell +1)} } = \mathbb {1}; \\ &amp;\mathbf {u}^{(2\ell +2)} = \mathbf {u}^{(2\ell +1)}\odot \mathbf {z}_{L}^{(2\ell )} , \quad \mathbf {v}^{(2\ell +2)} = \frac { \operatorname {prox}_{\psi _2}^{\epsilon \operatorname {KL}}\Big [ (\mathbf {v}^{(2\ell +1)}\odot \mathbf {z}_{R}^{(2\ell )}) \odot \mathbf {K}^{\mathrm {T}} (\mathbf {u}^{(2\ell +1)}\odot \mathbf {z}_{L}^{(2\ell )}) \Big ] }{ \mathbf {K}^{\mathrm {T}} (\mathbf {u}^{(2\ell +1)}\odot \mathbf {z}_{L}^{(2\ell )}) } ; \\ &amp; \mathbf {z}_L^{(2\ell +2)} = \mathbf {z}_L^{(2\ell )} \odot \frac {\mathbf {u}^{(2\ell +1)}}{ \mathbf {u}^{(2\ell +2)} } = \mathbb {1}, \quad \mathbf {z}_R^{(2\ell +2)} = \mathbf {z}_R^{(2\ell )} \odot \frac {\mathbf {v}^{(2\ell +1)}}{ \mathbf {v}^{(2\ell +2)} } .  \end {align*}
-</p><!-- l. 1513 --><p class='indent'>    Furthermore, we have \begin {align*}  \mathbf {u}^{(2\ell +1)}\odot \mathbf {z}_L^{(2\ell +1)} = \mathbf {u}^{(2\ell )}\odot \mathbf {z}_L^{(2\ell -1)} = \mathbf {u}^{(2\ell -1)}\odot \mathbf {z}_L^{(2\ell -1)} = \cdots = \mathbf {u}^{(1)}\odot \mathbf {z}_L^{(1)} = \mathbf {u}^{(0)}\odot \mathbf {z}_L^{(-1)} = \mathbb {1}  \end {align*}
-</p><!-- l. 1521 --><p class='indent'>    in which the first equality is due to the odd-update of \(\mathbf {z}_L\), and second equality is due to the even-update of \(\mathbf {u}\)
+</p><!-- l. 1888 --><p class='indent'>    Furthermore, we have \begin {align*}  \mathbf {u}^{(2\ell +1)}\odot \mathbf {z}_L^{(2\ell +1)} = \mathbf {u}^{(2\ell )}\odot \mathbf {z}_L^{(2\ell -1)} = \mathbf {u}^{(2\ell -1)}\odot \mathbf {z}_L^{(2\ell -1)} = \cdots = \mathbf {u}^{(1)}\odot \mathbf {z}_L^{(1)} = \mathbf {u}^{(0)}\odot \mathbf {z}_L^{(-1)} = \mathbb {1}  \end {align*}
+</p><!-- l. 1896 --><p class='indent'>    in which the first equality is due to the odd-update of \(\mathbf {z}_L\), and second equality is due to the even-update of \(\mathbf {u}\)
 and \(\mathbf {z}_L^{(2\ell )}=\mathbb {1}\). Similarly we have \begin {align*}  \mathbf {v}^{(2\ell +2)}\odot \mathbf {z}_R^{(2\ell +2)} = \mathbf {v}^{(2\ell +1)}\odot \mathbf {z}_R^{(2\ell )} = \mathbf {v}^{(2\ell )}\odot \mathbf {z}_R^{(2\ell )} = \cdots = \mathbf {u}^{(0)}\odot \mathbf {z}_R^{(0)} = \mathbb {1}.  \end {align*}
-</p><!-- l. 1529 --><p class='indent'>    These reductions, together with \(\mathbf {z}_L^{(2\ell )}= \mathbf {z}_R^{(2\ell +1)} =\mathbb {1}\), the updates become the required general Sinkhorn iteration, as
+</p><!-- l. 1904 --><p class='indent'>    These reductions, together with \(\mathbf {z}_L^{(2\ell )}= \mathbf {z}_R^{(2\ell +1)} =\mathbb {1}\), the updates become the required general Sinkhorn iteration, as
 required.                                                                                                                       □
 </p>
     </div>
-<!-- l. 1535 --><p class='noindent'>
+    <div class='revision'>
+<!-- l. 1908 --><p class='indent'>    <span class='cmbx-10x-x-109'>Generalized Sinkhorn iteration. </span>Applying the above identity alternately with \(q=Kv\) and \(q=K^Tu\) yields \[ u^{k+1}=\left (\frac a{Kv^k}\right )^{\tau _1/(\epsilon +\tau _1)},\qquad v^{k+1}=\left (\frac b{K^Tu^{k+1}}\right )^{\tau _2/(\epsilon +\tau _2)}. \] We
+assume here strictly positive data and kernel. For finite penalties the marginal errors need not approach zero.
+We monitor changes of the potentials or the primal-dual gap instead. For compatible data the exponents tend
+to one when both penalties tend to infinity.
+</p>
+    <figure class="lab" data-plot="general">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+
+<!-- l. 1921 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='alternative-derivations-of-dykstra'><span class='titlemark'>4.1.2   </span> <a id='x16-190004.1.2'></a>Alternative Derivations of Dykstra</h4>
-<!-- l. 1537 --><p class='noindent'>The derivation from the previous section looks complicated because we start from the most general case.
-Alternatively, we can derive the algorithm starting from the case (<a class='eqref-fixed' href='Notesse12.html#eq-eqn-psi1_psi2-4-37' title='eqn:psi1_psi2'>4.37</a>) directly. To this end, we consider the
+<!-- l. 1923 --><p class='noindent'>The derivation from the previous section looks complicated because we start from the most general case.
+Alternatively, we can derive the algorithm starting from the case (<a class='eqref-fixed' href='#eq-eqn-psi1_psi2-4-16' title='eqn:psi1_psi2'>4.16</a>) directly. To this end, we consider the
 following minimization problem: \begin {align*}  \min _{\mathbf {P}} \ L(\mathbf {P}) + \phi _1(\mathbf {P}) + \phi _2(\mathbf {P}) = L(\mathbf {P}) + \psi _1(\mathbf {P}\mathbb {1}) + \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}),  \end {align*}
-</p><!-- l. 1541 --><p class='indent'>    whose dual reads <a id='eq-eqn-Alternative_Sinkhorn_primal-4-21'></a>\begin {align} \tag {4.21} \label {eqn:Alternative_Sinkhorn_primal} \max _{(\mathbf {f},\mathbf {g})} -L^*(\mathbf {f}\oplus \mathbf {g}) - \psi _1^*(-\mathbf {f}) - \psi _2^*(-\mathbf {g}),  \end {align}
-</p><!-- l. 1545 --><p class='indent'>    and the associated primal-dual relation reads \begin {align*}  \mathbf {P} = \nabla L^*(\mathbf {f}\oplus \mathbf {g}).  \end {align*}
-</p><!-- l. 1550 --><p class='indent'>    To derive the general Sinkhorn iteration, we need two lemmas.
+</p><!-- l. 1927 --><p class='indent'>    whose dual reads <a class="eq-target" id="eq-eqn-Alternative_Sinkhorn_primal-4-21"></a>\begin {align} \tag {4.21} \label {eqn:Alternative_Sinkhorn_primal} \max _{(\mathbf {f},\mathbf {g})} -L^*(\mathbf {f}\oplus \mathbf {g}) - \psi _1^*(-\mathbf {f}) - \psi _2^*(-\mathbf {g}),  \end {align}
+</p><!-- l. 1931 --><p class='indent'>    and the associated primal-dual relation reads \begin {align*}  \mathbf {P} = \nabla L^*(\mathbf {f}\oplus \mathbf {g}).  \end {align*}
+</p><!-- l. 1936 --><p class='indent'>    To derive the general Sinkhorn iteration, we need two lemmas.
 </p>
     <div class='newtheorem'>
-<!-- l. 1551 --><p class='noindent'><span class='head'>
+<!-- l. 1937 --><p class='noindent'><span class='head'>
 <a id='x16-19001r14'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.1.14.</span>  </span><span class='cmti-10x-x-109'>the minimization problem </span>\begin {align*}  \min _{\mathbf {x}} \ f(\mathbf {x}) + g(A\mathbf {x}),  \end {align*}
-</p><!-- l. 1556 --><p class='indent'>    <span class='cmti-10x-x-109'>has a dual </span>\begin {align*}  \max _{\lambda } -f^*(A^{*}\lambda ) - g^*(-\lambda ),  \end {align*}
-</p><!-- l. 1560 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation </span>\begin {align*}  \mathbf {x} = \nabla f^*(A^{*}\lambda ).  \end {align*}
-
+</p><!-- l. 1942 --><p class='indent'>    <span class='cmti-10x-x-109'>has a dual </span>\begin {align*}  \max _{\lambda } -f^*(A^{*}\lambda ) - g^*(-\lambda ),  \end {align*}
+</p><!-- l. 1946 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation </span>\begin {align*}  \mathbf {x} = \nabla f^*(A^{*}\lambda ).  \end {align*}
 </p>
     </div>
-<!-- l. 1564 --><p class='indent'>
+<!-- l. 1950 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 1565 --><p class='noindent'><span class='head'>
+<!-- l. 1951 --><p class='noindent'><span class='head'>
 <a id='x16-19002r15'></a>
 <span class='cmbx-10x-x-109'>Lemma 4.1.15.</span>  </span><span class='cmti-10x-x-109'>Using the previous lemma, and the property 4 in Lemma </span><a href='#x16-18003r6'><span class='cmti-10x-x-109'>4.1.6</span><!-- tex4ht:ref: lemma:Legendre_properties  --></a> <span class='cmti-10x-x-109'>of Legendre transform, the
 minimization problem </span>\begin {align*}  \min _{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}^{\mathrm {T}}\mathbb {1}, \mathbf {g}^{(\ell )} \rangle + \psi _1(\mathbf {P}\mathbb {1}),  \end {align*}
-</p><!-- l. 1570 --><p class='indent'>    <span class='cmti-10x-x-109'>has a dual </span>\begin {align*}  \max _{\mathbf {f}} -L^*(\mathbf {f}\oplus \mathbf {g}^{(\ell )}) - \psi _1^*(-\mathbf {f}),  \end {align*}
-</p><!-- l. 1574 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation </span>\begin {align*}  \mathbf {P} = \nabla L^*(\mathbf {f}\oplus \mathbf {g}^{(\ell )}).  \end {align*}
+</p><!-- l. 1956 --><p class='indent'>    <span class='cmti-10x-x-109'>has a dual </span>\begin {align*}  \max _{\mathbf {f}} -L^*(\mathbf {f}\oplus \mathbf {g}^{(\ell )}) - \psi _1^*(-\mathbf {f}),  \end {align*}
+</p><!-- l. 1960 --><p class='indent'>    <span class='cmti-10x-x-109'>with the primal-dual relation </span>\begin {align*}  \mathbf {P} = \nabla L^*(\mathbf {f}\oplus \mathbf {g}^{(\ell )}).  \end {align*}
 </p>
     </div>
-<!-- l. 1578 --><p class='indent'>
+<!-- l. 1964 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 1580 --><p class='indent'>    <span class='head'>
+
+<!-- l. 1966 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>Let \(f(\mathbf {P}) = L(\mathbf {P}) - \langle \mathbf {P}^{\mathrm {T}}\mathbb {1}, \mathbf {g}^{(\ell )} \rangle \), and \(g(A(\mathbf {P})) = \psi _1(\mathbf {P}\mathbb {1})\). Note that if \(A(\mathbf {P}) = \mathbf {P}\mathbb {1}\), then \(A^*\mathbf {f} = \mathbf {f}\mathbb {1}^{\mathrm {T}}\); and if \(A(\mathbf {P}) = \mathbf {P}^{\mathrm {T}}\mathbb {1}\), then \(A^*\mathbf {g} = \mathbb {1}\mathbf {g}^{\mathrm {T}}\). Besides, by the property 4 in Lemma <a href='#x16-18003r6'>4.1.6<!-- tex4ht:ref: lemma:Legendre_properties  --></a>, we have \((f(\mathbf {x})-\mathbf {c}\cdot \mathbf {x})^*(\mathbf {y}) = f^*(\mathbf {y}+\mathbf {c})\). It
 follows that \begin {align*}  \big (L(\mathbf {P}) - \langle \mathbf {P}^{\mathrm {T}}\mathbb {1}, \mathbf {g}^{(\ell )} \rangle \big )^*(A^*\lambda ) &amp;= \big (L(\mathbf {P}) - \langle \mathbf {P}, \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} \rangle \big )^*(A^*\lambda ) \\ &amp;= L^*(A^*\lambda + \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}}) = L^*(\lambda \mathbb {1}^{\mathrm {T}} + \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}}) = L^*( \lambda \oplus \mathbf {g}^{\ell } ).  \end {align*}
-</p><!-- l. 1588 --><p class='indent'>    The equality \(g^*(-\lambda ) = \psi _1^*(-\mathbf {f})\) is obvious.                                                                                             □
+</p><!-- l. 1974 --><p class='indent'>    The equality \(g^*(-\lambda ) = \psi _1^*(-\mathbf {f})\) is obvious.                                                                                             □
 </p>
     </div>
-<!-- l. 1591 --><p class='indent'>    Now we derive the general Sinkhorn iteration. To begin with, we apply the block alternating
-minimization to (<a class='eqref-fixed' href='#eq-eqn-Alternative_Sinkhorn_primal-4-21' title='eqn:Alternative_Sinkhorn_primal'>4.21</a>), <a id='eq-eqn-Alternative_Dykstra_primal1_primal2-4-22'></a>\begin {align} \tag {4.22} \label {eqn:Alternative_Dykstra_primal1_primal2} \begin {cases} \mathbf {f}^{(\ell +1)} = \operatorname {argmax}_{\mathbf {f}} -L^*(\mathbf {f}\oplus \mathbf {g}^{(\ell )}) - \psi _1^*(-\mathbf {f}), \\ \mathbf {g}^{(\ell +1)} = \operatorname {argmax}_{\mathbf {g}} -L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}) - \psi _2^*(-\mathbf {g}), \end {cases}  \end {align}
-</p><!-- l. 1598 --><p class='indent'>    which has dual forms <a id='eq-eqn-Alternative_Dykstra_dual1_dual2-4-23'></a>\begin {align} \tag {4.23} \label {eqn:Alternative_Dykstra_dual1_dual2} \begin {cases} \mathbf {P}^{(2\ell +1)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}^{\mathrm {T}}\mathbb {1}, \mathbf {g}^{(\ell )} \rangle + \psi _1(\mathbf {P}\mathbb {1}), \\ \mathbf {P}^{(2\ell +2)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}\mathbb {1}, \mathbf {f}^{(\ell +1)} \rangle + \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}), \end {cases}  \end {align}
-</p><!-- l. 1605 --><p class='indent'>    with primal-dual relation \begin {align}  \begin {cases} \mathbf {P}^{(2\ell +1)} = \nabla L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell )}),\\ \mathbf {P}^{(2\ell +2)} = \nabla L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell +1)}). \end {cases}  \tag {4.24} \end {align}
-</p><!-- l. 1612 --><p class='indent'>    Therefore Dykstra’s algorithm reads: <a id='eq-eqn-Alternative_Dykstra-4-25'></a>\begin {align} \tag {4.25} \label {eqn:Alternative_Dykstra} \begin {cases} &amp;\mathbf {P}^{(2\ell +1)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}^{\mathrm {T}}\mathbb {1}, \mathbf {g}^{(\ell )} \rangle + \psi _1(\mathbf {P}\mathbb {1}),\\ &amp; \mathbf {f}^{(\ell +1)}\mathbb {1}^{\mathrm {T}} = \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +1)}) - \nabla L(\mathbf {P}^{(2\ell )}),\\ &amp;\mathbf {P}^{(2\ell +2)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}\mathbb {1}, \mathbf {f}^{(\ell +1)} \rangle + \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}),\\ &amp; \mathbb {1}\mathbf {g}^{(\ell +1),\mathrm {T}} = \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +2)}) - \nabla L(\mathbf {P}^{(2\ell +1)}). \end {cases}  \end {align}
-</p><!-- l. 1622 --><p class='indent'>    Now we have three methods to derive the general Sinkhorn interation based on the above Dykstra’s
+<!-- l. 1977 --><p class='indent'>    Now we derive the general Sinkhorn iteration. To begin with, we apply the block alternating
+minimization to (<a class='eqref-fixed' href='#eq-eqn-Alternative_Sinkhorn_primal-4-21' title='eqn:Alternative_Sinkhorn_primal'>4.21</a>), <a class="eq-target" id="eq-eqn-Alternative_Dykstra_primal1_primal2-4-22"></a>\begin {align} \tag {4.22} \label {eqn:Alternative_Dykstra_primal1_primal2} \begin {cases} \mathbf {f}^{(\ell +1)} = \operatorname {argmax}_{\mathbf {f}} -L^*(\mathbf {f}\oplus \mathbf {g}^{(\ell )}) - \psi _1^*(-\mathbf {f}), \\ \mathbf {g}^{(\ell +1)} = \operatorname {argmax}_{\mathbf {g}} -L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}) - \psi _2^*(-\mathbf {g}), \end {cases}  \end {align}
+</p><!-- l. 1984 --><p class='indent'>    which has dual forms <a class="eq-target" id="eq-eqn-Alternative_Dykstra_dual1_dual2-4-23"></a>\begin {align} \tag {4.23} \label {eqn:Alternative_Dykstra_dual1_dual2} \begin {cases} \mathbf {P}^{(2\ell +1)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}^{\mathrm {T}}\mathbb {1}, \mathbf {g}^{(\ell )} \rangle + \psi _1(\mathbf {P}\mathbb {1}), \\ \mathbf {P}^{(2\ell +2)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}\mathbb {1}, \mathbf {f}^{(\ell +1)} \rangle + \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}), \end {cases}  \end {align}
+</p><!-- l. 1991 --><p class='indent'>    with primal-dual relation \begin {align}  \begin {cases} \mathbf {P}^{(2\ell +1)} = \nabla L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell )}),\\ \mathbf {P}^{(2\ell +2)} = \nabla L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell +1)}). \end {cases}  \tag {4.24} \end {align}
+</p><!-- l. 1998 --><p class='indent'>    Therefore Dykstra’s algorithm reads: <a class="eq-target" id="eq-eqn-Alternative_Dykstra-4-25"></a>\begin {align} \tag {4.25} \label {eqn:Alternative_Dykstra} \begin {cases} &amp;\mathbf {P}^{(2\ell +1)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}^{\mathrm {T}}\mathbb {1}, \mathbf {g}^{(\ell )} \rangle + \psi _1(\mathbf {P}\mathbb {1}),\\ &amp; \mathbf {f}^{(\ell +1)}\mathbb {1}^{\mathrm {T}} = \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +1)}) - \nabla L(\mathbf {P}^{(2\ell )}),\\ &amp;\mathbf {P}^{(2\ell +2)} = \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}\mathbb {1}, \mathbf {f}^{(\ell +1)} \rangle + \psi _2(\mathbf {P}^{\mathrm {T}}\mathbb {1}),\\ &amp; \mathbb {1}\mathbf {g}^{(\ell +1),\mathrm {T}} = \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +2)}) - \nabla L(\mathbf {P}^{(2\ell +1)}). \end {cases}  \end {align}
+</p><!-- l. 2008 --><p class='indent'>    Now we have three methods to derive the general Sinkhorn interation based on the above Dykstra’s
 algorithm.
-</p><!-- l. 1624 --><p class='indent'>    <span class='cmbx-10x-x-109'>Method I</span>: Starting from (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra-4-25' title='eqn:Alternative_Dykstra'>4.25</a>), \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;= \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}, \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} \rangle + \psi _1(\mathbf {P}\mathbb {1}) \\ &amp;= \operatorname {argmin}_{\mathbf {P}} \ B_L \left (\mathbf {P}|\nabla L^*( \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} ) \right ) + \psi _1(\mathbf {P}\mathbb {1}) \\ &amp;= \operatorname {argmin}_{\mathbf {P}} \ B_L \left (\mathbf {P}|\nabla L^*( \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} ) \right ) + \phi _1(\mathbf {P}) \\ &amp;= \prox _{\phi _1}^{B_L} \left [ \nabla L^*( \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} ) \right ].  \end {align*}
-</p><!-- l. 1631 --><p class='indent'>    Since \begin {align*}  \nabla L (\mathbf {P}^{(2\ell )}) = \mathbf {f}^{(\ell )}\oplus \mathbf {g}^{(\ell )} \Longrightarrow \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} = \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}},  \end {align*}
-
-</p><!-- l. 1636 --><p class='indent'>    we have that <a id='eq-eqn-Alternative_Dykstra02-4-26'></a>\begin {align} \tag {4.26} \label {eqn:Alternative_Dykstra02} \begin {cases} &amp;\mathbf {P}^{(2\ell +1)} = \prox _{\phi _1}^{B_L} \Big \{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \Big \},\\ &amp; \mathbf {f}^{(\ell +1)}\mathbb {1}^{\mathrm {T}} = \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +1)}) - \nabla L(\mathbf {P}^{(2\ell )}),\\ &amp;\mathbf {P}^{(2\ell +1)} = \prox _{\phi _2}^{B_L} \Big \{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell +1)}) - \mathbb {1}\mathbf {f}^{(\ell ),\mathrm {T}} \right ] \Big \},\\ &amp; \mathbb {1}\mathbf {g}^{(\ell +1),\mathrm {T}} = \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +2)}) - \nabla L(\mathbf {P}^{(2\ell +1)}). \end {cases}  \end {align}
-</p><!-- l. 1645 --><p class='indent'>    Using Lemma <a href='#x16-18017r12'>4.1.12<!-- tex4ht:ref: lemma:proximal_computation  --></a> for the proximal computation, for the odd update, we have \begin {align*}  \begin {cases} &amp;\mathbf {P}^{(2\ell +1)} = \diag \left ( \frac { \prox _{\psi _1}^{B_L} \Big \{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \mathbb {1} \Big \} }{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \mathbb {1} } \right ) \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ]\\ &amp; \mathbf {f}^{(\ell +1)}\mathbb {1}^{\mathrm {T}} = \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +1)}) - \nabla L(\mathbf {P}^{(2\ell )}). \end {cases}  \end {align*}
-</p><!-- l. 1655 --><p class='indent'>    Taking \begin {align*}  L(\mathbf {P}) = \epsilon \KL (\mathbf {P}|\mathbf {K}) \Longrightarrow L^*(\lambda ) = \epsilon \left \langle e^{\frac {\lambda }{\epsilon }}, \mathbf {K} \right \rangle , \quad \nabla L(\mathbf {P}) = \epsilon \log \frac {\mathbf {P}}{\mathbf {K}}, \quad \nabla L^*(\lambda ) = e^{\frac {\lambda }{\epsilon }} \odot \mathbf {K},  \end {align*}
-</p><!-- l. 1662 --><p class='indent'>    it follows that \begin {align*}  \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] &amp; = \exp \left ( \frac { \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} }{\epsilon } \right ) \odot \mathbf {K} \\ &amp; = \exp \left ( \log \frac {\mathbf {P}^{(2\ell )}}{\mathbf {K}} \right ) \odot \exp \left (-\frac {\mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}}}{\epsilon }\right ) \odot \mathbf {K} \\ &amp; = \mathbf {P}^{(2\ell )} \odot \exp \left (-\frac {\mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}}}{\epsilon }\right ) = \diag \left ( e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \right ) \mathbf {P}^{(2\ell )}, \\ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \mathbb {1} &amp; = e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1},  \end {align*}
-</p><!-- l. 1672 --><p class='indent'>    then <a id='eq-eqn-Alternative_Dykstra_temp01-4-27'></a>\begin {align}  \mathbf {P}^{(2\ell +1)} &amp;= \diag \left ( \frac { \prox _{\psi _1}^{B_L} \Big \{ e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1} \Big \} }{ e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1} } \right ) \diag \left ( e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \right ) \mathbf {P}^{(2\ell )} \nonumber \\ &amp;= \diag \left ( \frac { \prox _{\psi _1}^{B_L} \Big \{ e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1} \Big \} }{ \mathbf {P}^{(2\ell )}\mathbb {1} } \right ) \mathbf {P}^{(2\ell )}. \tag {4.27} \label {eqn:Alternative_Dykstra_temp01}  \end {align}
-</p><!-- l. 1683 --><p class='indent'>    Let \((\mathbf {u}^{(\ell )}, \mathbf {v}^{(\ell )}) := ( \exp (\mathbf {f}^{(\ell )}/\epsilon ) , \exp (\mathbf {g}^{(\ell )}/\epsilon ) )\), and note that \begin {align*}  \mathbf {P}^{(2\ell +1)} = \nabla L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell )}) &amp; \Longrightarrow \mathbf {P}^{(2\ell +1)} = \exp \left ( \frac {\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell )}}{\epsilon } \right ) \odot \mathbf {K} \\ &amp; \Longrightarrow \mathbf {P}^{(2\ell +1)} = \diag \left ( e^{\frac {\mathbf {f}^{(\ell +1)}}{\epsilon }} \right ) \mathbf {K} \diag \left ( e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right ) := \mathbf {u}^{(\ell +1)} \mathbf {K} \mathbf {v}^{(\ell )} \\ \mathbf {P}^{(2\ell )} = \nabla L^*(\mathbf {f}^{(\ell )}\oplus \mathbf {g}^{(\ell )}) &amp; \Longrightarrow \mathbf {P}^{(2\ell )} := \mathbf {u}^{(\ell )} \mathbf {K} \mathbf {v}^{(\ell )},  \end {align*}
-</p><!-- l. 1696 --><p class='indent'>    Treat the update (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra_temp01-4-27' title='eqn:Alternative_Dykstra_temp01'>4.27</a>) as an \(\mathbf {u}\)-update, we have \begin {align*}  \mathbf {u}^{(\ell +1)} = \frac { \prox _{\psi _1}^{B_L} \left ( \mathbf {u}^{(\ell ),-1} \odot \mathbf {u}^{(\ell )} \odot \mathbf {K}\mathbf {v}^{(\ell )} \right ) } {\mathbf {u}^{(\ell )} \odot \mathbf {K}\mathbf {v}^{(\ell )}} \mathbf {u}^{(\ell )} = \frac { \prox _{\psi _1}^{B_L}(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}}.  \end {align*}
-</p><!-- l. 1701 --><p class='indent'>    Similarly the \(\mathbf {v}\)-update can be obtained. Finally the general Sinkhorn iteration is recovered.
-</p><!-- l. 1703 --><p class='indent'>    <span class='cmbx-10x-x-109'>Method II</span>: Starting from (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra_dual1_dual2-4-23' title='eqn:Alternative_Dykstra_dual1_dual2'>4.23</a>), by inserting \(L(\mathbf {P}) = \epsilon \KL (\mathbf {P}|\mathbf {K})\), \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;= \argmin _{\mathbf {P}} \ \epsilon \KL (\mathbf {P}|\mathbf {K}) - \langle \mathbf {P}, \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} \rangle + \psi _1(\mathbf {P}\mathbb {1}) \\ &amp; = \argmin _{\mathbf {P}} \ \epsilon \KL \left (\mathbf {P}\Big |\mathbf {K}\diag (e^{\mathbf {g}^{(\ell )}/\epsilon }) \right ) + \phi _1(\mathbf {P}) \\ &amp; = \prox _{\phi _1}^{\epsilon \KL } \left ( \mathbf {K}\diag (e^{\mathbf {g}^{(\ell )}/\epsilon }) \right ) \\ &amp; = \diag \left ( \frac { \prox _{\psi _1}^{\epsilon \KL } \left \{ \mathbf {K}e^{\mathbf {g}^{(\ell )}/\epsilon } \right \} }{ \mathbf {K}e^{\mathbf {g}^{(\ell )}/\epsilon } } \right ) \mathbf {K} \diag \left ( e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right )  \end {align*}
-</p><!-- l. 1715 --><p class='indent'>    Let \((\mathbf {u}^{(\ell )}, \mathbf {v}^{(\ell )}) := ( \exp (\mathbf {f}^{(\ell )}/\epsilon ) , \exp (\mathbf {g}^{(\ell )}/\epsilon ) )\), and use the primal-dual relation, the \(\mathbf {P}\)-update can be replaced by the \(\mathbf {u}\)-update: \begin {align*}  \mathbf {u}^{(\ell +1)} = \frac { \prox _{\psi _1}^{\epsilon \KL }(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}}.  \end {align*}
-</p><!-- l. 1719 --><p class='indent'>    Similarly the \(\mathbf {v}\)-update can be obtained, and hence the general Sinkhorn.
-</p><!-- l. 1721 --><p class='indent'>    <span class='cmbx-10x-x-109'>Method III</span>: Starting from (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra_primal1_primal2-4-22' title='eqn:Alternative_Dykstra_primal1_primal2'>4.22</a>), we have \begin {align*}  \mathbf {f}^{(\ell +1)} &amp;= \argmax _{\mathbf {f}} -\epsilon \left \langle e^{\frac {\mathbf {f}\oplus \mathbf {g}^{(\ell )}}{\epsilon }}, \mathbf {K} \right \rangle - \psi _1^*(-\mathbf {f}), \\ &amp;= \argmax _{\mathbf {f}} -\epsilon \left \langle e^{\frac {\mathbf {f}}{\epsilon }}, \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right \rangle - \psi _1^*(-\mathbf {f}).  \end {align*}
-</p><!-- l. 1726 --><p class='indent'>    For this new maximization problem, it has a primal form (using \(\mathbf {a}\) as corresponding primal variable),
+</p><!-- l. 2010 --><p class='indent'>    <span class='cmbx-10x-x-109'>Method I</span>: Starting from (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra-4-25' title='eqn:Alternative_Dykstra'>4.25</a>), \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;= \operatorname {argmin}_{\mathbf {P}} \ L(\mathbf {P}) - \langle \mathbf {P}, \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} \rangle + \psi _1(\mathbf {P}\mathbb {1}) \\ &amp;= \operatorname {argmin}_{\mathbf {P}} \ B_L \left (\mathbf {P}|\nabla L^*( \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} ) \right ) + \psi _1(\mathbf {P}\mathbb {1}) \\ &amp;= \operatorname {argmin}_{\mathbf {P}} \ B_L \left (\mathbf {P}|\nabla L^*( \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} ) \right ) + \phi _1(\mathbf {P}) \\ &amp;= \prox _{\phi _1}^{B_L} \left [ \nabla L^*( \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} ) \right ].  \end {align*}
+</p><!-- l. 2017 --><p class='indent'>    Since \begin {align*}  \nabla L (\mathbf {P}^{(2\ell )}) = \mathbf {f}^{(\ell )}\oplus \mathbf {g}^{(\ell )} \Longrightarrow \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} = \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}},  \end {align*}
+</p><!-- l. 2022 --><p class='indent'>    we have that <a class="eq-target" id="eq-eqn-Alternative_Dykstra02-4-26"></a>\begin {align} \tag {4.26} \label {eqn:Alternative_Dykstra02} \begin {cases} &amp;\mathbf {P}^{(2\ell +1)} = \prox _{\phi _1}^{B_L} \Big \{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \Big \},\\ &amp; \mathbf {f}^{(\ell +1)}\mathbb {1}^{\mathrm {T}} = \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +1)}) - \nabla L(\mathbf {P}^{(2\ell )}),\\ &amp;\mathbf {P}^{(2\ell +1)} = \prox _{\phi _2}^{B_L} \Big \{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell +1)}) - \mathbb {1}\mathbf {f}^{(\ell ),\mathrm {T}} \right ] \Big \},\\ &amp; \mathbb {1}\mathbf {g}^{(\ell +1),\mathrm {T}} = \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +2)}) - \nabla L(\mathbf {P}^{(2\ell +1)}). \end {cases}  \end {align}
+</p><!-- l. 2031 --><p class='indent'>    Using Lemma <a href='#x16-18017r12'>4.1.12<!-- tex4ht:ref: lemma:proximal_computation  --></a> for the proximal computation, for the odd update, we have \begin {align*}  \begin {cases} &amp;\mathbf {P}^{(2\ell +1)} = \diag \left ( \frac { \prox _{\psi _1}^{B_L} \Big \{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \mathbb {1} \Big \} }{ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \mathbb {1} } \right ) \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ]\\ &amp; \mathbf {f}^{(\ell +1)}\mathbb {1}^{\mathrm {T}} = \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} + \nabla L(\mathbf {P}^{(2\ell +1)}) - \nabla L(\mathbf {P}^{(2\ell )}). \end {cases}  \end {align*}
+</p><!-- l. 2041 --><p class='indent'>    Taking \begin {align*}  L(\mathbf {P}) = \epsilon \KL (\mathbf {P}|\mathbf {K}) \Longrightarrow L^*(\lambda ) = \epsilon \left \langle e^{\frac {\lambda }{\epsilon }}, \mathbf {K} \right \rangle , \quad \nabla L(\mathbf {P}) = \epsilon \log \frac {\mathbf {P}}{\mathbf {K}}, \quad \nabla L^*(\lambda ) = e^{\frac {\lambda }{\epsilon }} \odot \mathbf {K},  \end {align*}
+</p><!-- l. 2048 --><p class='indent'>    it follows that \begin {align*}  \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] &amp; = \exp \left ( \frac { \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} }{\epsilon } \right ) \odot \mathbf {K} \\ &amp; = \exp \left ( \log \frac {\mathbf {P}^{(2\ell )}}{\mathbf {K}} \right ) \odot \exp \left (-\frac {\mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}}}{\epsilon }\right ) \odot \mathbf {K} \\ &amp; = \mathbf {P}^{(2\ell )} \odot \exp \left (-\frac {\mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}}}{\epsilon }\right ) = \diag \left ( e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \right ) \mathbf {P}^{(2\ell )}, \\ \nabla L^* \left [ \nabla L (\mathbf {P}^{(2\ell )}) - \mathbf {f}^{(\ell )}\mathbb {1}^{\mathrm {T}} \right ] \mathbb {1} &amp; = e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1},  \end {align*}
+</p><!-- l. 2058 --><p class='indent'>    then <a class="eq-target" id="eq-eqn-Alternative_Dykstra_temp01-4-27"></a>\begin {align}  \mathbf {P}^{(2\ell +1)} &amp;= \diag \left ( \frac { \prox _{\psi _1}^{B_L} \Big \{ e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1} \Big \} }{ e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1} } \right ) \diag \left ( e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \right ) \mathbf {P}^{(2\ell )} \nonumber \\ &amp;= \diag \left ( \frac { \prox _{\psi _1}^{B_L} \Big \{ e^{-\frac {\mathbf {f}^{(\ell )}}{\epsilon }} \odot \mathbf {P}^{(2\ell )}\mathbb {1} \Big \} }{ \mathbf {P}^{(2\ell )}\mathbb {1} } \right ) \mathbf {P}^{(2\ell )}. \tag {4.27} \label {eqn:Alternative_Dykstra_temp01}  \end {align}
+</p><!-- l. 2069 --><p class='indent'>    Let \((\mathbf {u}^{(\ell )}, \mathbf {v}^{(\ell )}) := ( \exp (\mathbf {f}^{(\ell )}/\epsilon ) , \exp (\mathbf {g}^{(\ell )}/\epsilon ) )\), and note that \begin {align*}  \mathbf {P}^{(2\ell +1)} = \nabla L^*(\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell )}) &amp; \Longrightarrow \mathbf {P}^{(2\ell +1)} = \exp \left ( \frac {\mathbf {f}^{(\ell +1)}\oplus \mathbf {g}^{(\ell )}}{\epsilon } \right ) \odot \mathbf {K} \\ &amp; \Longrightarrow \mathbf {P}^{(2\ell +1)} = \diag \left ( e^{\frac {\mathbf {f}^{(\ell +1)}}{\epsilon }} \right ) \mathbf {K} \diag \left ( e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right ) := \mathbf {u}^{(\ell +1)} \mathbf {K} \mathbf {v}^{(\ell )} \\ \mathbf {P}^{(2\ell )} = \nabla L^*(\mathbf {f}^{(\ell )}\oplus \mathbf {g}^{(\ell )}) &amp; \Longrightarrow \mathbf {P}^{(2\ell )} := \mathbf {u}^{(\ell )} \mathbf {K} \mathbf {v}^{(\ell )},  \end {align*}
+</p><!-- l. 2082 --><p class='indent'>    Treat the update (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra_temp01-4-27' title='eqn:Alternative_Dykstra_temp01'>4.27</a>) as an \(\mathbf {u}\)-update, we have \begin {align*}  \mathbf {u}^{(\ell +1)} = \frac { \prox _{\psi _1}^{B_L} \left ( \mathbf {u}^{(\ell ),-1} \odot \mathbf {u}^{(\ell )} \odot \mathbf {K}\mathbf {v}^{(\ell )} \right ) } {\mathbf {u}^{(\ell )} \odot \mathbf {K}\mathbf {v}^{(\ell )}} \mathbf {u}^{(\ell )} = \frac { \prox _{\psi _1}^{B_L}(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}}.  \end {align*}
+</p><!-- l. 2087 --><p class='indent'>    Similarly the \(\mathbf {v}\)-update can be obtained. Finally the general Sinkhorn iteration is recovered.
+</p><!-- l. 2089 --><p class='indent'>    <span class='cmbx-10x-x-109'>Method II</span>: Starting from (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra_dual1_dual2-4-23' title='eqn:Alternative_Dykstra_dual1_dual2'>4.23</a>), by inserting \(L(\mathbf {P}) = \epsilon \KL (\mathbf {P}|\mathbf {K})\), \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;= \argmin _{\mathbf {P}} \ \epsilon \KL (\mathbf {P}|\mathbf {K}) - \langle \mathbf {P}, \mathbb {1}\mathbf {g}^{(\ell ),\mathrm {T}} \rangle + \psi _1(\mathbf {P}\mathbb {1}) \\ &amp; = \argmin _{\mathbf {P}} \ \epsilon \KL \left (\mathbf {P}\Big |\mathbf {K}\diag (e^{\mathbf {g}^{(\ell )}/\epsilon }) \right ) + \phi _1(\mathbf {P}) \\ &amp; = \prox _{\phi _1}^{\epsilon \KL } \left ( \mathbf {K}\diag (e^{\mathbf {g}^{(\ell )}/\epsilon }) \right ) \\ &amp; = \diag \left ( \frac { \prox _{\psi _1}^{\epsilon \KL } \left \{ \mathbf {K}e^{\mathbf {g}^{(\ell )}/\epsilon } \right \} }{ \mathbf {K}e^{\mathbf {g}^{(\ell )}/\epsilon } } \right ) \mathbf {K} \diag \left ( e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right )  \end {align*}
+</p><!-- l. 2101 --><p class='indent'>    Let \((\mathbf {u}^{(\ell )}, \mathbf {v}^{(\ell )}) := ( \exp (\mathbf {f}^{(\ell )}/\epsilon ) , \exp (\mathbf {g}^{(\ell )}/\epsilon ) )\), and use the primal-dual relation, the \(\mathbf {P}\)-update can be replaced by the \(\mathbf {u}\)-update: \begin {align*}  \mathbf {u}^{(\ell +1)} = \frac { \prox _{\psi _1}^{\epsilon \KL }(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}}.  \end {align*}
+</p><!-- l. 2105 --><p class='indent'>    Similarly the \(\mathbf {v}\)-update can be obtained, and hence the general Sinkhorn.
+</p><!-- l. 2107 --><p class='indent'>    <span class='cmbx-10x-x-109'>Method III</span>: Starting from (<a class='eqref-fixed' href='#eq-eqn-Alternative_Dykstra_primal1_primal2-4-22' title='eqn:Alternative_Dykstra_primal1_primal2'>4.22</a>), we have \begin {align*}  \mathbf {f}^{(\ell +1)} &amp;= \argmax _{\mathbf {f}} -\epsilon \left \langle e^{\frac {\mathbf {f}\oplus \mathbf {g}^{(\ell )}}{\epsilon }}, \mathbf {K} \right \rangle - \psi _1^*(-\mathbf {f}), \\ &amp;= \argmax _{\mathbf {f}} -\epsilon \left \langle e^{\frac {\mathbf {f}}{\epsilon }}, \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right \rangle - \psi _1^*(-\mathbf {f}).  \end {align*}
+</p><!-- l. 2112 --><p class='indent'>    For this new maximization problem, it has a primal form (using \(\mathbf {a}\) as corresponding primal variable),
 \begin {align*}  \mathbf {a}^{(2\ell +1)} &amp;= \argmin _{\mathbf {a}} \epsilon \KL \Big (\mathbf {a} | \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \Big ) + \psi _1(\mathbf {a}) = \prox _{\psi }^{\epsilon \KL } \left ( \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right )  \end {align*}
-</p><!-- l. 1730 --><p class='indent'>    with primal-dual relation \begin {align*}  \mathbf {a}^{(2\ell +1)} = e^{\frac {\mathbf {f}^{(\ell +1)}}{\epsilon }} \odot \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }},  \end {align*}
-</p><!-- l. 1734 --><p class='indent'>    then inserting the primal-dual relation into the dual-update, it yields \begin {align*}  e^{\frac {\mathbf {f}^{(\ell +1)}}{\epsilon }} \odot \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} = \prox _{\psi _1}^{\epsilon \KL } \left ( \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right ) \Longrightarrow \mathbf {u}^{(\ell +1)} = \frac { \prox _{\psi _1}^{\epsilon \KL }(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}},  \end {align*}
-</p><!-- l. 1741 --><p class='indent'>    in which we use again \((\mathbf {u}^{(\ell )}, \mathbf {v}^{(\ell )}) := ( \exp (\mathbf {f}^{(\ell )}/\epsilon ) , \exp (\mathbf {g}^{(\ell )}/\epsilon ) )\). Simiarly for the \(\mathbf {v}\)-update.
+</p><!-- l. 2116 --><p class='indent'>    with primal-dual relation \begin {align*}  \mathbf {a}^{(2\ell +1)} = e^{\frac {\mathbf {f}^{(\ell +1)}}{\epsilon }} \odot \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }},  \end {align*}
+</p><!-- l. 2120 --><p class='indent'>    then inserting the primal-dual relation into the dual-update, it yields \begin {align*}  e^{\frac {\mathbf {f}^{(\ell +1)}}{\epsilon }} \odot \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} = \prox _{\psi _1}^{\epsilon \KL } \left ( \mathbf {K} e^{\frac {\mathbf {g}^{(\ell )}}{\epsilon }} \right ) \Longrightarrow \mathbf {u}^{(\ell +1)} = \frac { \prox _{\psi _1}^{\epsilon \KL }(\mathbf {K}\mathbf {v}^{(\ell )}) }{\mathbf {K}\mathbf {v}^{(\ell )}},  \end {align*}
+</p><!-- l. 2127 --><p class='indent'>    in which we use again \((\mathbf {u}^{(\ell )}, \mathbf {v}^{(\ell )}) := ( \exp (\mathbf {f}^{(\ell )}/\epsilon ) , \exp (\mathbf {g}^{(\ell )}/\epsilon ) )\). Simiarly for the \(\mathbf {v}\)-update.
 
 </p>
-    <!-- l. 1745 -->
-<!-- l. 1745 -->
+    <div class='revision'>
+<!-- l. 2130 --><p class='indent'>    <span class='cmbx-10x-x-109'>An alternative calculation. </span>Introduce \(r,s\) as independent variables with multipliers \(f,g\) for \(r-P\mathbf 1\) and \(s-P^T\mathbf 1\).
+Minimization with respect to \(r,s\) gives \(-\psi _1^*(-f)-\psi _2^*(-g)\). Minimization with respect to \(P\) gives \(P_{ij}=K_{ij}e^{(f_i+g_j)/\epsilon }\). For fixed \(g\) we therefore need \[ -f\in \partial \psi _1(r),\qquad r=e^{f/\epsilon }\odot (Ke^{g/\epsilon }). \]
+Eliminating \(f\) gives \(0\in \partial \psi _1(r)+\epsilon \log (r/q)\) with \(q=Ke^{g/\epsilon }\). This is precisely the vector proximal problem just derived. Thus the correction in
+the matrix formulation can be kept in the two marginal potentials.
+</p>
+    </div>
+
+    <!-- l. 2140 -->
+<!-- l. 2140 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesch4.html">Previous</a>
         <a class="next-link" href="Notesse11.html">Next</a>

@@ -90,15 +90,19 @@
       }
     };
   </script>
-  <script defer src="assets/site-20260530.js"></script>
-  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
-</head>
+  <script defer src="assets/review.js"></script>
+  <script async id="MathJax-script" src="assets/es5/tex-chtml-full.js"></script>
+<link rel="stylesheet" href="assets/review.css">
+ <meta name="robots" content="noindex,nofollow">
+ 
+ <script defer src="assets/plots.js"></script>
+ </head>
 <body class="content-page" data-page="Notesse18.html">
   
 <header class="site-header">
   <a class="mobile-brand" href="index.html">Dynamical OT</a>
-  <button class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Contents</button>
-  <nav aria-label="Site links">
+  <button aria-label="Contents" title="Contents" class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+  <nav aria-label="Site links"><span class="edition">Review edition</span>
     <a href="index.html">home</a>
     <a href="Notesli1.html">structure</a>
     <a href="Notesap2.html">exercises</a>
@@ -115,174 +119,162 @@
     </span>
   </a>
   <div class="sidebar-section">Forage</div>
-  <div class="toc-list">
-    <a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a>
-    <a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a>
-    <a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a>
-    <a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a>
-    <a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a>
-    <a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge v.s. Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-monge" data-page="Notesse5.html"><span>2.2.1</span>Discrete Monge</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-kantorovich" data-page="Notesse5.html"><span>2.2.2</span>Discrete Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a>
-    <a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a>
-    <a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Sinkhorn in Log-Domain</a>
-    <a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a>
-    <a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#dykstras-algorithm" data-page="Notesse10.html"><span>4.1.1</span>Dykstra’s Algorithm</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#alternative-derivations-of-dykstra" data-page="Notesse10.html"><span>4.1.2</span>Alternative Derivations of Dykstra</a>
-    <a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a>
-    <a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#sot-formulation" data-page="Notesse12.html"><span>4.3.1</span>sOT: Formulation</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#entropic-sot" data-page="Notesse12.html"><span>4.3.2</span>Entropic sOT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#general-sinkhorn-for-sot" data-page="Notesse12.html"><span>4.3.3</span>General Sinkhorn for sOT</a>
-    <a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wassertein Barycenter</a>
-    <a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a>
-    <a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a>
-    <a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a>
-    <a class="toc-link toc-subsection" href="Notesse16.html#continuous-normalizing-flows" data-page="Notesse16.html"><span>5.3.1</span>Continuous Normalizing Flows</a>
-    <a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product" data-page="Notesse17.html"><span>5.4.1</span>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#review-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.2</span>Review: Gradient Flow Dynamics</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.3</span>Wasserstein Gradient Flow Dynamics</a>
-    <a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-flow-implict-euler-scheme-in-wasserstein-metric" data-page="Notesse18.html"><span>5.5.1</span>JKO Flow: Implict Euler Scheme in Wasserstein Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-dynamical-form" data-page="Notesse18.html"><span>5.5.2</span>JKO Scheme in Dynamical Form</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-finite-dimensional-case" data-page="Notesse18.html"><span>5.5.3</span>JKO Scheme in Finite Dimensional Case</a>
-    <a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fish-Rao Problem</a>
-    <a class="toc-link toc-chapter" href="Notesch7.html#deep-learning-approaches" data-page="Notesch7.html"><span>7</span>Deep Learning Approaches</a>
-    <a class="toc-link toc-chapter" href="Notesch8.html#ext-dynamical-ot" data-page="Notesch8.html"><span>8</span>Ext. Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse20.html#wasserstein-gradient-flow" data-page="Notesse20.html"><span>8.1</span>Wasserstein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse21.html#transport-hessian-metric" data-page="Notesse21.html"><span>8.2</span>Transport Hessian Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-distance" data-page="Notesse21.html"><span>8.2.1</span>Transport Hessian Distance</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow" data-page="Notesse21.html"><span>8.2.2</span>Transport Hessian Gradient Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-newton-flow" data-page="Notesse21.html"><span>8.2.3</span>Transport Newton Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow-vs-stein-gradient-flow" data-page="Notesse21.html"><span>8.2.4</span>Transport Hessian Gradient Flow v.s. Stein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse22.html#nonlocal-ot-and-bb" data-page="Notesse22.html"><span>8.3</span>Nonlocal OT and BB</a>
-    <a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse23.html#proximal-operator1" data-page="Notesse23.html"><span>A.1</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse24.html#proximal-gradient-descent" data-page="Notesse24.html"><span>A.2</span>Proximal Gradient Descent</a>
-    <a class="toc-link toc-section" href="Notesse25.html#primaldual-algorithm" data-page="Notesse25.html"><span>A.3</span>Primal-dual Algorithm</a>
-    <a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a>
-  </div>
-</nav>
+  <div class="toc-list"><div class="chap-row"><a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-1" title="Sections of Preliminaries" aria-label="Sections of Preliminaries"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-1" hidden><a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a><a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a><a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-2" title="Sections of Static OT" aria-label="Sections of Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-2" hidden><a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge and Kantorovich</a><a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a><a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-3" title="Sections of Entropic Regularization" aria-label="Sections of Entropic Regularization"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-3" hidden><a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a><a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a><a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Log-domain Sinkhorn</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-4" title="Sections of Unbalanced Static OT" aria-label="Sections of Unbalanced Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-4" hidden><a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a><a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a><a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a><a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wasserstein barycenter</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-5" title="Sections of Dynamical OT" aria-label="Sections of Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-5" hidden><a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a><a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a><a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a><a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a><a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-6" title="Sections of Unbalanced Dynamical OT" aria-label="Sections of Unbalanced Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-6" hidden><a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fisher–Rao problem</a><a class="toc-link toc-section" href="Notesse20.html#transport-and-reaction" data-page="Notesse20.html"><span>6.2</span>Transport and reaction</a><a class="toc-link toc-section" href="Notesse21.html#optimality-equations" data-page="Notesse21.html"><span>6.3</span>Optimality equations</a><a class="toc-link toc-section" href="Notesse22.html#two-point-masses" data-page="Notesse22.html"><span>6.4</span>Two point masses</a><a class="toc-link toc-section" href="Notesse23.html#a-discrete-solver" data-page="Notesse23.html"><span>6.5</span>A discrete solver</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch7.html#ot-on-graphs" data-page="Notesch7.html"><span>7</span>OT on Graphs</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-7" title="Sections of OT on Graphs" aria-label="Sections of OT on Graphs"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-7" hidden><a class="toc-link toc-section" href="Notesse24.html#reversibility" data-page="Notesse24.html"><span>7.1</span>Reversibility</a><a class="toc-link toc-section" href="Notesse25.html#flux-and-action" data-page="Notesse25.html"><span>7.2</span>Flux and action</a><a class="toc-link toc-section" href="Notesse26.html#logarithmic-mean" data-page="Notesse26.html"><span>7.3</span>Logarithmic mean</a><a class="toc-link toc-section" href="Notesse27.html#two-vertices" data-page="Notesse27.html"><span>7.4</span>Two vertices</a><a class="toc-link toc-section" href="Notesse28.html#computation" data-page="Notesse28.html"><span>7.5</span>Computation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch8.html#syncot-and-unsyncot" data-page="Notesch8.html"><span>8</span>SyncOT and UnSyncOT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-8" title="Sections of SyncOT and UnSyncOT" aria-label="Sections of SyncOT and UnSyncOT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-8" hidden><a class="toc-link toc-section" href="Notesse29.html#two-spaces" data-page="Notesse29.html"><span>8.1</span>Two spaces</a><a class="toc-link toc-section" href="Notesse30.html#monge-synchronization" data-page="Notesse30.html"><span>8.2</span>Monge synchronization</a><a class="toc-link toc-section" href="Notesse31.html#density-synchronization" data-page="Notesse31.html"><span>8.3</span>Density synchronization</a><a class="toc-link toc-section" href="Notesse32.html#kernel-synchronization" data-page="Notesse32.html"><span>8.4</span>Kernel synchronization</a><a class="toc-link toc-section" href="Notesse33.html#discretization" data-page="Notesse33.html"><span>8.5</span>Discretization</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch9.html#deep-learning-approaches" data-page="Notesch9.html"><span>9</span>Deep learning</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-9" title="Sections of Deep learning" aria-label="Sections of Deep learning"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-9" hidden><a class="toc-link toc-section" href="Notesse34.html#neural-ode" data-page="Notesse34.html"><span>9.1</span>Neural ODE</a><a class="toc-link toc-section" href="Notesse35.html#continuous-normalizing-flows1" data-page="Notesse35.html"><span>9.2</span>Continuous normalizing flows</a><a class="toc-link toc-section" href="Notesse36.html#action-and-endpoint-loss" data-page="Notesse36.html"><span>9.3</span>Action and endpoint loss</a><a class="toc-link toc-section" href="Notesse37.html#flow-matching" data-page="Notesse37.html"><span>9.4</span>Flow matching</a><a class="toc-link toc-section" href="Notesse38.html#choosing-pairs" data-page="Notesse38.html"><span>9.5</span>Choosing pairs</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch10.html#wasserstein-gradient-flow" data-page="Notesch10.html"><span>10</span>Wasserstein Gradient Flow</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-10" title="Sections of Wasserstein Gradient Flow" aria-label="Sections of Wasserstein Gradient Flow"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-10" hidden><a class="toc-link toc-section" href="Notesse39.html#wasserstein-gradient-flow1" data-page="Notesse39.html"><span>10.1</span>The Wasserstein gradient</a><a class="toc-link toc-section" href="Notesse40.html#three-energies" data-page="Notesse40.html"><span>10.2</span>Three energies</a><a class="toc-link toc-section" href="Notesse41.html#displacement-convexity" data-page="Notesse41.html"><span>10.3</span>Displacement convexity</a><a class="toc-link toc-section" href="Notesse42.html#metric-formulation" data-page="Notesse42.html"><span>10.4</span>Metric formulation</a><a class="toc-link toc-section" href="Notesse43.html#evi-and-contraction" data-page="Notesse43.html"><span>10.5</span>EVI and contraction</a><a class="toc-link toc-section" href="Notesse44.html#minimizing-movements" data-page="Notesse44.html"><span>10.6</span>Minimizing movements</a><a class="toc-link toc-section" href="Notesse45.html#transport-hessian-metric" data-page="Notesse45.html"><span>10.7</span>Transport Hessian Metric</a><a class="toc-link toc-section" href="Notesse46.html#nonlocal-ot-and-bb" data-page="Notesse46.html"><span>10.8</span>Nonlocal OT and BB</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch11.html#singlecell-biology" data-page="Notesch11.html"><span>11</span>Single-cell biology</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-11" title="Sections of Single-cell biology" aria-label="Sections of Single-cell biology"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-11" hidden><a class="toc-link toc-section" href="Notesse47.html#data-and-sampling" data-page="Notesse47.html"><span>11.1</span>Data and sampling</a><a class="toc-link toc-section" href="Notesse48.html#preprocessing" data-page="Notesse48.html"><span>11.2</span>Preprocessing</a><a class="toc-link toc-section" href="Notesse49.html#ot-between-snapshots" data-page="Notesse49.html"><span>11.3</span>OT between snapshots</a><a class="toc-link toc-section" href="Notesse50.html#growth-and-fate" data-page="Notesse50.html"><span>11.4</span>Growth and fate</a><a class="toc-link toc-section" href="Notesse51.html#continuous-time" data-page="Notesse51.html"><span>11.5</span>Continuous time</a><a class="toc-link toc-section" href="Notesse52.html#other-designs" data-page="Notesse52.html"><span>11.6</span>Other designs</a><a class="toc-link toc-section" href="Notesse53.html#validation" data-page="Notesse53.html"><span>11.7</span>Validation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-A" title="Sections of Proximal Operator" aria-label="Sections of Proximal Operator"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-A" hidden><a class="toc-link toc-section" href="Notesse54.html#proximal-operator1" data-page="Notesse54.html"><span>A.1</span>Proximal Operator</a><a class="toc-link toc-section" href="Notesse55.html#proximal-gradient-descent" data-page="Notesse55.html"><span>A.2</span>Proximal Gradient Descent</a><a class="toc-link toc-section" href="Notesse56.html#primaldual-algorithm" data-page="Notesse56.html"><span>A.3</span>Primal-dual Algorithm</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a></div><div id="group-B" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 3050 -->
-    <h3 class='sectionHead' id='jko-scheme'><span class='titlemark'>5.5   </span> <a id='x25-350005.5'></a>Implicit Scheme of Wasserstein Gradient Flow: JKO Scheme</h3>
-<!-- l. 3054 --><p class='noindent'>
+      <!-- l. 3650 -->
+    <h3 class='sectionHead' id='jko-scheme'><span class='titlemark'>5.5   </span> <a id='x25-370005.5'></a>Implicit Scheme of Wasserstein Gradient Flow: JKO Scheme</h3>
+<!-- l. 3654 --><p class='noindent'>
 </p>
-    <h4 class='subsectionHead' id='jko-flow-implict-euler-scheme-in-wasserstein-metric'><span class='titlemark'>5.5.1   </span> <a id='x25-360005.5.1'></a>JKO Flow: Implict Euler Scheme in Wasserstein Metric</h4>
-<!-- l. 3056 --><p class='noindent'>The JKO scheme is the implicit Euler method in the Wasserstein metric. The key idea is that the optimality
+    <h4 class='subsectionHead' id='jko-flow-implict-euler-scheme-in-wasserstein-metric'><span class='titlemark'>5.5.1   </span> <a id='x25-380005.5.1'></a>JKO Flow: Implict Euler Scheme in Wasserstein Metric</h4>
+<!-- l. 3656 --><p class='noindent'>The JKO scheme is the implicit Euler method in the Wasserstein metric. The key idea is that the optimality
 condition of one JKO step gives a discrete velocity field, and when the time step \(\tau \to 0\), this discrete velocity
 converges to the continuous Wasserstein steepest descent velocity. The corresponding density evolution is
 then obtained from the continuity equation.
-</p><!-- l. 3065 --><p class='indent'>    Let \(F[\rho ]\) be an energy on \(\Ptwo \). One JKO step with time step \(\tau &gt;0\) is <a id='eq-eq-JKO-5-52'></a>\begin {align} \tag {5.52} \label {eq:JKO} \rho ^{n+1}\in \operatorname *{argmin}_{\rho \in \Ptwo } \left \{F[\rho ] + \frac {1}{2\tau }\W ^2(\rho ,\rho ^n)\right \}.  \end {align}
-</p><!-- l. 3071 --><p class='indent'>    This is the Wasserstein analogue of the Euclidean implicit Euler minimization \[ x^{n+1}\in \operatorname *{argmin}_{x\in \R ^d} \left \{E(x)+\frac {1}{2\tau }\|x-x^n\|^2\right \}. \]
-</p><!-- l. 3077 --><p class='indent'>    In Euclidean space, the Euler–Lagrange condition is \[ 0 = \nabla E(x^{n+1}) + \frac {1}{\tau }(x^{n+1}-x^n). \] The Wasserstein version has exactly the same
+</p><!-- l. 3665 --><p class='indent'>    Let \(F[\rho ]\) be an energy on \(\Ptwo \). One JKO step with time step \(\tau &gt;0\) is <a class="eq-target" id="eq-eq-JKO-5-56"></a>\begin {align} \tag {5.56} \label {eq:JKO} \rho ^{n+1}\in \operatorname *{argmin}_{\rho \in \Ptwo } \left \{F[\rho ] + \frac {1}{2\tau }\W ^2(\rho ,\rho ^n)\right \}.  \end {align}
+</p><!-- l. 3671 --><p class='indent'>    This is the Wasserstein analogue of the Euclidean implicit Euler minimization \[ x^{n+1}\in \operatorname *{argmin}_{x\in \R ^d} \left \{E(x)+\frac {1}{2\tau }\|x-x^n\|^2\right \}. \]
+</p><!-- l. 3677 --><p class='indent'>    In Euclidean space, the Euler–Lagrange condition is \[ 0 = \nabla E(x^{n+1}) + \frac {1}{\tau }(x^{n+1}-x^n). \] The Wasserstein version has exactly the same
 structure, but now the “distance term” must be interpreted through optimal transport.
-</p><!-- l. 3086 --><p class='indent'>    Assume we are in the smooth regime where \(\rho ^{n+1}\) is absolutely continuous, the optimal transport map \(T_{\rho ^{n+1}\to \rho ^n}\)
+</p><!-- l. 3686 --><p class='indent'>    Assume we are in the smooth regime where \(\rho ^{n+1}\) is absolutely continuous, the optimal transport map \(T_{\rho ^{n+1}\to \rho ^n}\)
 exists, and the energy \(F\) has a smooth first variation \(\deldrho {F}\). Now we derive the Wasserstein gradient
 dynamics.
-</p><!-- l. 3088 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step I. </span><span class='underline'><span class='cmti-10x-x-109'>Wasserstein Euler-Lagrange Equation</span></span>: The Wasserstein gradient of \(F\) is \[ \gradw F(\rho ^{n+1}) = \nabla \!\left (\deldrho {F}(\rho ^{n+1})\right ), \] and the gradient of \(\frac 12 \W ^2(\cdot ,\rho ^n)\) at \(\rho ^{n+1}\)
-is \[ \id - T_{\rho ^{n+1}\to \rho ^n}. \] Therefore the first-order optimality condition for (<a class='eqref-fixed' href='#eq-eq-JKO-5-52' title='eq:JKO'>5.52</a>) becomes <a id='eq-eq-EL-W-5-53'></a>\begin {equation}  0 = \gradw F(\rho ^{n+1}) + \frac {1}{\tau }\bigl (\id - T_{\rho ^{n+1}\to \rho ^n}\bigr ). \tag {5.53} \label {eq:EL-W}  \end {equation}<a id='x25-36001r7'></a> Equivalently, <a id='eq-eq-discrete-velocity1-5-54'></a>\begin {equation}  \frac {1}{\tau }\bigl (T_{\rho ^{n+1}\to \rho ^n}-\id \bigr )=\gradw F(\rho ^{n+1}). \tag {5.54} \label {eq:discrete-velocity1}  \end {equation}<a id='x25-36002r8'></a> Using the scalar first
-variation, this can also be written as <a id='eq-eq-discrete-velocity2-5-55'></a>\begin {equation}  \frac {1}{\tau }\bigl (\id -T_{\rho ^{n+1}\to \rho ^n}\bigr ) = -\nabla \!\left (\deldrho {F}(\rho ^{n+1})\right ). \tag {5.55} \label {eq:discrete-velocity2}  \end {equation}<a id='x25-36003r9'></a>
-</p><!-- l. 3113 --><p class='indent'>    The quantity <a id='eq-eqn-forward_velocity-5-56'></a>\begin {align} \tag {5.56} \label {eqn:forward_velocity} \bv ^{n+1} := \frac {1}{\tau }\bigl (\id -T_{\rho ^{n+1}\to \rho ^n}\bigr )  \end {align}
-</p><!-- l. 3117 --><p class='indent'>    is the discrete forward velocity. Formula (<a class='eqref-fixed' href='#eq-eq-discrete-velocity2-5-55' title='eq:discrete-velocity2'>5.55</a>) says that it is exactly the negative Wasserstein gradient of
-the energy at the new time level.
-</p><!-- l. 3120 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step II. </span><span class='underline'><span class='cmti-10x-x-109'>Weak Discrete Density Evolution Equation</span></span>: Because \((T_{\rho ^{n+1}\to \rho ^n})_{\#}\rho ^{n+1}=\rho ^n\), for every smooth test function \(\psi \) we have <a id='eq-eq-pushforward-test-5-57'></a>\begin {equation}  \int _{\R ^d} \psi (y)\,\rho ^n(\dd \by ) = \int _{\R ^d} \psi \bigl (T_{\rho ^{n+1}\to \rho ^n}(x)\bigr )\,\rho ^{n+1}(\dd \bx ). \tag {5.57} \label {eq:pushforward-test}  \end {equation}<a id='x25-36004r10'></a>
-Subtracting \(\int \psi \,\dd \rho ^{n+1}\) from both sides and dividing by \(\tau \) gives <a id='eq-eq-weak-discrete-5-58'></a>\begin {equation}  \frac {1}{\tau }\left (\int \psi \,\dd \rho ^{n+1}-\int \psi \,\dd \rho ^n\right ) = \frac {1}{\tau }\int \Bigl (\psi (\bx )-\psi (T_{\rho ^{n+1}\to \rho ^n}(\bx ))\Bigr )\,\rho ^{n+1}(\dd \bx ). \tag {5.58} \label {eq:weak-discrete}  \end {equation}<a id='x25-36005r11'></a>
-</p><!-- l. 3135 --><p class='indent'>    Now use a first-order Taylor expansion: \[ \psi (T(\bx )) \approx \psi (\bx )+\nabla \psi (\bx )\cdot (T(\bx )-\bx ), \] where \(T=T_{\rho ^{n+1}\to \rho ^n}\). Then the right-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-5-58' title='eq:weak-discrete'>5.58</a>) becomes <a id='eq-eq-taylor-step-5-59'></a>\begin {equation}  -\int _{\R ^d} \nabla \psi (\bx )\cdot \frac {T(\bx )-\bx }{\tau }\,\rho ^{n+1}(\dd \bx ). \tag {5.59} \label {eq:taylor-step}  \end {equation}<a id='x25-36006r12'></a> Using (<a class='eqref-fixed' href='#eq-eq-discrete-velocity1-5-54' title='eq:discrete-velocity1'>5.54</a>),
-we obtain the discrete weak form <a id='eq-eq-weak-discrete-3-5-60'></a>\begin {align}  \frac {1}{\tau }\left (\int \psi \,\dd \rho ^{n+1}-\int \psi \,\dd \rho ^n\right ) &amp;\approx -\int _{\R ^d} \nabla \psi (\bx )\cdot \gradw F(\rho ^{n+1})(\bx )\,\rho ^{n+1}(\dd \bx ). \notag \\ &amp;= -\int _{\R ^d} \nabla \psi (x)\cdot \nabla \!\left (\deldrho {F}(\rho ^{n+1})(x)\right )\,\rho ^{n+1}(\dd \bx ). \tag {5.60} \label {eq:weak-discrete-3}  \end {align}
-</p><!-- l. 3154 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step III. </span><span class='underline'><span class='cmti-10x-x-109'>Pass the Limit</span></span>: If \(\rho ^{n+1}\approx \rho (t+\tau )\) and \(\rho ^n\approx \rho (t)\), then as \(\tau \to 0\) the left-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-3-5-60' title='eq:weak-discrete-3'>5.60</a>) converges formally to \[ \frac {\dd }{\dd t}\int _{\R ^d} \psi (x)\,\rho _t(\dd \bx ). \] Hence the
-limiting weak equation is <a id='eq-eq-weak-limit-5-61'></a>\begin {equation}  \frac {\dd }{\dd t}\int _{\R ^d} \psi (\bx )\,\rho _t(\dd \bx ) = -\int _{\R ^d} \nabla \psi (\bx )\cdot \nabla \!\left (\deldrho {F}(\rho _t)\right )\,\rho _t(\dd \bx ) = \int _{\R ^d} \psi (\bx ) \nabla \cdot \left (\rho _t \nabla \!\left (\deldrho {F}(\rho _t)\right )\right )\, \dd \bx \tag {5.61} \label {eq:weak-limit}  \end {equation}<a id='x25-36007r13'></a> This is exactly the weak form of the continuity equation <a id='eq-eq-CE-GF-5-62'></a>\begin {equation}  \partial _t\rho _t + \nabla \cdot (\rho _t \bv _t)=0, \qquad \bv _t = -\gradw F(\rho _t). \tag {5.62} \label {eq:CE-GF}  \end {equation}<a id='x25-36008r14'></a> Since \(\gradw F(\rho _t)=\nabla \bigl (\deldrho {F}(\rho _t)\bigr )\), the PDE becomes
-<a id='eq-eq-GF-PDE-5-63'></a>\begin {align}  \boxed { \partial _t\rho _t = \nabla \cdot \left (\rho _t\,\nabla \!\left (\deldrho {F}(\rho _t)\right )\right ). } \tag {5.63} \label {eq:GF-PDE}  \end {align}
+</p><!-- l. 3688 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step I. </span><span class='underline'><span class='cmti-10x-x-109'>Wasserstein Euler-Lagrange Equation</span></span>: The Wasserstein gradient of \(F\) is \[ \gradw F(\rho ^{n+1}) = \nabla \!\left (\deldrho {F}(\rho ^{n+1})\right ), \] and the gradient of \(\frac 12 \W ^2(\cdot ,\rho ^n)\) at \(\rho ^{n+1}\)
+is \[ \id - T_{\rho ^{n+1}\to \rho ^n}. \] Therefore the first-order optimality condition for (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>) becomes <a class="eq-target" id="eq-eq-EL-W-5-57"></a>\begin {equation}  0 = \gradw F(\rho ^{n+1}) + \frac {1}{\tau }\bigl (\id - T_{\rho ^{n+1}\to \rho ^n}\bigr ). \tag {5.57} \label {eq:EL-W}  \end {equation}<a id='x25-38001r11'></a> Equivalently, <a class="eq-target" id="eq-eq-discrete-velocity1-5-58"></a>\begin {equation}  \frac {1}{\tau }\bigl (T_{\rho ^{n+1}\to \rho ^n}-\id \bigr )=\gradw F(\rho ^{n+1}). \tag {5.58} \label {eq:discrete-velocity1}  \end {equation}<a id='x25-38002r12'></a> Using the scalar first
+variation, this can also be written as <a class="eq-target" id="eq-eq-discrete-velocity2-5-59"></a>\begin {equation}  \frac {1}{\tau }\bigl (\id -T_{\rho ^{n+1}\to \rho ^n}\bigr ) = -\nabla \!\left (\deldrho {F}(\rho ^{n+1})\right ). \tag {5.59} \label {eq:discrete-velocity2}  \end {equation}<a id='x25-38003r13'></a>
+</p><!-- l. 3713 --><p class='indent'>    The quantity <a class="eq-target" id="eq-eqn-forward_velocity-5-60"></a>\begin {align} \tag {5.60} \label {eqn:forward_velocity} \bv ^{n+1} := \frac {1}{\tau }\bigl (\id -T_{\rho ^{n+1}\to \rho ^n}\bigr )  \end {align}
+</p><!-- l. 3717 --><p class='indent'>    is the discrete forward velocity. Formula (<a class='eqref-fixed' href='#eq-eq-discrete-velocity2-5-59' title='eq:discrete-velocity2'>5.59</a>) says that it is exactly the negative Wasserstein gradient
+of the energy at the new time level.
+</p><!-- l. 3720 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step II. </span><span class='underline'><span class='cmti-10x-x-109'>Weak Discrete Density Evolution Equation</span></span>: Because \((T_{\rho ^{n+1}\to \rho ^n})_{\#}\rho ^{n+1}=\rho ^n\), for every smooth test function \(\psi \) we have <a class="eq-target" id="eq-eq-pushforward-test-5-61"></a>\begin {equation}  \int _{\R ^d} \psi (y)\,\rho ^n(\dd \by ) = \int _{\R ^d} \psi \bigl (T_{\rho ^{n+1}\to \rho ^n}(x)\bigr )\,\rho ^{n+1}(\dd \bx ). \tag {5.61} \label {eq:pushforward-test}  \end {equation}<a id='x25-38004r14'></a>
+Subtracting \(\int \psi \,\dd \rho ^{n+1}\) from both sides and dividing by \(\tau \) gives <a class="eq-target" id="eq-eq-weak-discrete-5-62"></a>\begin {equation}  \frac {1}{\tau }\left (\int \psi \,\dd \rho ^{n+1}-\int \psi \,\dd \rho ^n\right ) = \frac {1}{\tau }\int \Bigl (\psi (\bx )-\psi (T_{\rho ^{n+1}\to \rho ^n}(\bx ))\Bigr )\,\rho ^{n+1}(\dd \bx ). \tag {5.62} \label {eq:weak-discrete}  \end {equation}<a id='x25-38005r15'></a>
+</p><!-- l. 3735 --><p class='indent'>    Now use a first-order Taylor expansion: \[ \psi (T(\bx )) \approx \psi (\bx )+\nabla \psi (\bx )\cdot (T(\bx )-\bx ), \] where \(T=T_{\rho ^{n+1}\to \rho ^n}\). Then the right-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-5-62' title='eq:weak-discrete'>5.62</a>) becomes <a class="eq-target" id="eq-eq-taylor-step-5-63"></a>\begin {equation}  -\int _{\R ^d} \nabla \psi (\bx )\cdot \frac {T(\bx )-\bx }{\tau }\,\rho ^{n+1}(\dd \bx ). \tag {5.63} \label {eq:taylor-step}  \end {equation}<a id='x25-38006r16'></a> Using
+(<a class='eqref-fixed' href='#eq-eq-discrete-velocity1-5-58' title='eq:discrete-velocity1'>5.58</a>), we obtain the discrete weak form <a class="eq-target" id="eq-eq-weak-discrete-3-5-64"></a>\begin {align}  \frac {1}{\tau }\left (\int \psi \,\dd \rho ^{n+1}-\int \psi \,\dd \rho ^n\right ) &amp;\approx -\int _{\R ^d} \nabla \psi (\bx )\cdot \gradw F(\rho ^{n+1})(\bx )\,\rho ^{n+1}(\dd \bx ). \notag \\ &amp;= -\int _{\R ^d} \nabla \psi (x)\cdot \nabla \!\left (\deldrho {F}(\rho ^{n+1})(x)\right )\,\rho ^{n+1}(\dd \bx ). \tag {5.64} \label {eq:weak-discrete-3}  \end {align}
+</p><!-- l. 3754 --><p class='indent'>    <span class='cmbx-10x-x-109'>Step III. </span><span class='underline'><span class='cmti-10x-x-109'>Pass the Limit</span></span>: If \(\rho ^{n+1}\approx \rho (t+\tau )\) and \(\rho ^n\approx \rho (t)\), then as \(\tau \to 0\) the left-hand side of (<a class='eqref-fixed' href='#eq-eq-weak-discrete-3-5-64' title='eq:weak-discrete-3'>5.64</a>) converges formally to \[ \frac {\dd }{\dd t}\int _{\R ^d} \psi (x)\,\rho _t(\dd \bx ). \] Hence the
+limiting weak equation is <a class="eq-target" id="eq-eq-weak-limit-5-65"></a>\begin {equation}  \frac {\dd }{\dd t}\int _{\R ^d} \psi (\bx )\,\rho _t(\dd \bx ) = -\int _{\R ^d} \nabla \psi (\bx )\cdot \nabla \!\left (\deldrho {F}(\rho _t)\right )\,\rho _t(\dd \bx ) = \int _{\R ^d} \psi (\bx ) \nabla \cdot \left (\rho _t \nabla \!\left (\deldrho {F}(\rho _t)\right )\right )\, \dd \bx \tag {5.65} \label {eq:weak-limit}  \end {equation}<a id='x25-38007r17'></a> This is exactly the weak form of the continuity equation <a class="eq-target" id="eq-eq-CE-GF-5-66"></a>\begin {equation}  \partial _t\rho _t + \nabla \cdot (\rho _t \bv _t)=0, \qquad \bv _t = -\gradw F(\rho _t). \tag {5.66} \label {eq:CE-GF}  \end {equation}<a id='x25-38008r18'></a> Since \(\gradw F(\rho _t)=\nabla \bigl (\deldrho {F}(\rho _t)\bigr )\), the PDE becomes
+<a class="eq-target" id="eq-eq-GF-PDE-5-67"></a>\begin {align}  \boxed { \partial _t\rho _t = \nabla \cdot \left (\rho _t\,\nabla \!\left (\deldrho {F}(\rho _t)\right )\right ). } \tag {5.67} \label {eq:GF-PDE}  \end {align}
+</p><!-- l. 3785 --><p class='indent'>    In summary, the JKO step is an implicit Euler minimization in the Wasserstein metric such
 
-</p><!-- l. 3185 --><p class='indent'>    In summary, the JKO step is an implicit Euler minimization in the Wasserstein metric such
 that
      </p><ol class='enumerate1'>
-<li class='enumerate' id='x25-36010x1'>Its Euler–Lagrange condition gives a discrete velocity field through the optimal transport map.
+<li class='enumerate' id='x25-38010x1'>Its Euler–Lagrange condition gives a discrete velocity field through the optimal transport map.
      </li>
-<li class='enumerate' id='x25-36012x2'>The continuity equation converts that velocity information into a weak evolution equation for
+<li class='enumerate' id='x25-38012x2'>The continuity equation converts that velocity information into a weak evolution equation for
      the density.
      </li>
-<li class='enumerate' id='x25-36014x3'>Letting \(\tau \to 0\) yields the continuous Wasserstein gradient flow PDE (<a class='eqref-fixed' href='#eq-eq-GF-PDE-5-63' title='eq:GF-PDE'>5.63</a>).</li></ol>
-<!-- l. 3192 --><p class='indent'>    So the JKO scheme is not merely an optimization algorithm. It is the time-discretized variational form of
+<li class='enumerate' id='x25-38014x3'>Letting \(\tau \to 0\) yields the continuous Wasserstein gradient flow PDE (<a class='eqref-fixed' href='#eq-eq-GF-PDE-5-67' title='eq:GF-PDE'>5.67</a>).</li></ol>
+<!-- l. 3792 --><p class='indent'>    So the JKO scheme is not merely an optimization algorithm. It is the time-discretized variational form of
 the PDE \[ \partial _t\rho _t = \nabla \cdot \left (\rho _t\,\nabla \!\left (\deldrho {F}(\rho _t)\right )\right ), \] which is the Wasserstein steepest descent flow of the energy \(F\).
 </p>
     <div class='newtheorem'>
-<!-- l. 3198 --><p class='noindent'><span class='head'>
-<a id='x25-36015r1'></a>
+<!-- l. 3798 --><p class='noindent'><span class='head'>
+<a id='x25-38015r1'></a>
 <span class='cmbx-10x-x-109'>Summary 5.5.1 </span>(JKO scheme: a dictionary between discrete and continuous gradient flow)<span class='cmbx-10x-x-109'>.</span>  </span>\[ \begin {aligned} \text {JKO minimization} &amp;\Longrightarrow \text {discrete Euler--Lagrange condition}\\ &amp;\Longrightarrow \text {discrete velocity field}\\ &amp;\Longrightarrow \text {continuity equation}\\ &amp;\Longrightarrow \text {gradient flow PDE.} \end {aligned} \]
 <span class='cmti-10x-x-109'>In short, the optimal transport map in one JKO step encodes the discrete motion of mass, and in the
 small time-step limit this becomes the continuous Wasserstein gradient flow.</span>
 </p>
     </div>
-<!-- l. 3209 --><p class='indent'>
+<!-- l. 3809 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 3212 --><p class='noindent'><span class='head'>
-<a id='x25-36016r2'></a>
-<span class='cmbx-10x-x-109'>Remark 5.5.2.</span>  </span><span class='cmti-10x-x-109'>One point that may confuse the reader is the fact that </span>(<a class='eqref-fixed' href='#eq-eqn-forward_velocity-5-56' title='eqn:forward_velocity'>5.56</a>) <span class='cmti-10x-x-109'>is the forward velocity,
+<!-- l. 3812 --><p class='noindent'><span class='head'>
+<a id='x25-38016r2'></a>
+<span class='cmbx-10x-x-109'>Remark 5.5.2.</span>  </span><span class='cmti-10x-x-109'>One point that may confuse the reader is the fact that </span>(<a class='eqref-fixed' href='#eq-eqn-forward_velocity-5-60' title='eqn:forward_velocity'>5.60</a>) <span class='cmti-10x-x-109'>is the forward velocity,
 rather than backward velocity. Let</span> \(T=T_{\rho ^{n+1}\to \rho ^n}\) <span class='cmti-10x-x-109'>such that</span> \(T_{\sharp }\rho ^{n+1} = \rho ^n\)<span class='cmti-10x-x-109'>. So</span> \(T(\bx )\) <span class='cmti-10x-x-109'>is the </span><span class='cmbx-10x-x-109'>old location </span><span class='cmti-10x-x-109'>of the particle that is currently
 at</span> \(\bx \)<span class='cmti-10x-x-109'>. Thus,</span> \(\bx \) <span class='cmti-10x-x-109'>is the current location at time</span> \(t_{n+1}\) <span class='cmti-10x-x-109'>and</span> \(T(\bx )\) <span class='cmti-10x-x-109'>is the previous position at time</span> \(t_n\)<span class='cmti-10x-x-109'>. Therefore</span> \(\bx - T(\bx )\) <span class='cmti-10x-x-109'>points from
-
-the old position to the new position. So the JOK Euler-Lagrange condition </span>(<a class='eqref-fixed' href='#eq-eq-discrete-velocity2-5-55' title='eq:discrete-velocity2'>5.55</a>) <span class='cmti-10x-x-109'>always says exactly
+the old position to the new position. So the JOK Euler-Lagrange condition </span>(<a class='eqref-fixed' href='#eq-eq-discrete-velocity2-5-59' title='eq:discrete-velocity2'>5.59</a>) <span class='cmti-10x-x-109'>always says exactly
 that “the forward velocity equals minus the Wasserstein gradient”, this is precisely what a gardient
 descent flow should do.</span>
+
 </p>
     </div>
-<!-- l. 3214 --><p class='indent'>
-</p><!-- l. 3221 --><p class='noindent'>
+<!-- l. 3814 --><p class='indent'>
 </p>
-    <h4 class='subsectionHead' id='jko-scheme-in-dynamical-form'><span class='titlemark'>5.5.2   </span> <a id='x25-370005.5.2'></a>JKO Scheme in Dynamical Form</h4>
-<!-- l. 3224 --><p class='noindent'>Using the Benamou-Brenier theorem, we can convert the JKO flow (<a class='eqref-fixed' href='#eq-eq-JKO-5-52' title='eq:JKO'>5.52</a>) as a dynamical form, which is called
-dynamical JKO flow <span class='cite'>[<a href='Notesli2.html#Xcarrillo2022primal'>7</a>]</span>: <a id='eq-eqn-JKO02-5-64'></a>\begin {equation} \tag {5.64} \label {eqn:JKO02} \begin {aligned} &amp; \min _{(\rho ,\mathbf {v})}\ \int _0^1\int _{\Omega } \rho \|\mathbf {v}\|^2 \ \dx \dt + 2\tau F[\rho (1,\cdot )], \\ \text {s.t.} \quad &amp; \partial _t\rho = -\nabla \cdot (\rho \mathbf {v}),\ \rho (0,\mathbf {x})=\rho _{\tau }^{(n)},\ \ \mathbf {v}\cdot \mathbf {n}|_{\partial \Omega } = 0. \end {aligned}  \end {equation}<a id='x25-37001r15'></a> Solving this dynamical JKO flow (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-64' title='eqn:JKO02'>5.64</a>) and set \(\rho _{\tau }^{(n+1)}:=\rho ^{\mathrm {opt}}(1,\cdot )\) yields the update of the JKO
-scheme (<a class='eqref-fixed' href='#eq-eq-JKO-5-52' title='eq:JKO'>5.52</a>).
-</p><!-- l. 3233 --><p class='indent'>    Later in the lecture notes, we will develop primal-dual based numerical methods for the dynamical OT
-(<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT-5-5' title='eqn:dynamicalOT'>5.5</a>) and the dynamical JKO flow problem (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-64' title='eqn:JKO02'>5.64</a>).
-</p><!-- l. 3239 --><p class='noindent'>
+    <div class='revision'>
+<!-- l. 3817 --><p class='indent'>    <span class='cmbx-10x-x-109'>A scalar check on the implicit step. </span>For a centered Gaussian on the line with standard deviation \(s\), \(W_2^2=(s-s_n)^2\)
+relative to the previous Gaussian and the entropy is \(-\log s\) up to a constant. The next standard deviation satisfies \(s-s_n=\tau /s\),
+not \(\tau /s_n\). The distinction is most apparent for a narrow initial distribution.
 </p>
-    <h4 class='subsectionHead' id='jko-scheme-in-finite-dimensional-case'><span class='titlemark'>5.5.3   </span> <a id='x25-380005.5.3'></a>JKO Scheme in Finite Dimensional Case</h4>
-<!-- l. 3241 --><p class='noindent'>Indeed, we also have a discrete version of the JKO flow that corresponds to dynamical JKO flow. Let \(f[\mathbf {p}]\) be a
+    <figure class="lab" data-plot="jko">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+<!-- l. 3827 --><p class='noindent'>
+</p>
+    <h4 class='subsectionHead' id='jko-scheme-in-dynamical-form'><span class='titlemark'>5.5.2   </span> <a id='x25-390005.5.2'></a>JKO Scheme in Dynamical Form</h4>
+<!-- l. 3830 --><p class='noindent'>Using the Benamou-Brenier theorem, we can convert the JKO flow (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>) as a dynamical form, which is called
+dynamical JKO flow <span class='cite'>[<a href='Notesli2.html#Xcarrillo2022primal'>11</a>]</span>: <a class="eq-target" id="eq-eqn-JKO02-5-68"></a>\begin {equation} \tag {5.68} \label {eqn:JKO02} \begin {aligned} &amp; \min _{(\rho ,\mathbf {v})}\ \int _0^1\int _{\Omega } \rho \|\mathbf {v}\|^2 \ \dx \dt + 2\tau F[\rho (1,\cdot )], \\ \text {s.t.} \quad &amp; \partial _t\rho = -\nabla \cdot (\rho \mathbf {v}),\ \rho (0,\mathbf {x})=\rho _{\tau }^{(n)},\ \ \mathbf {v}\cdot \mathbf {n}|_{\partial \Omega } = 0. \end {aligned}  \end {equation}<a id='x25-39001r19'></a> Solving this dynamical JKO flow (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>) and set \(\rho _{\tau }^{(n+1)}:=\rho ^{\mathrm {opt}}(1,\cdot )\) yields the update of the JKO
+scheme (<a class='eqref-fixed' href='#eq-eq-JKO-5-56' title='eq:JKO'>5.56</a>).
+</p><!-- l. 3839 --><p class='indent'>    Later in the lecture notes, we will develop primal-dual based numerical methods for the dynamical OT
+(<a class='eqref-fixed' href='Notesse14.html#eq-eqn-dynamicalOT-5-5' title='eqn:dynamicalOT'>5.5</a>) and the dynamical JKO flow problem (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>).
+</p><!-- l. 3845 --><p class='noindent'>
+</p>
+    <h4 class='subsectionHead' id='jko-scheme-in-finite-dimensional-case'><span class='titlemark'>5.5.3   </span> <a id='x25-400005.5.3'></a>JKO Scheme in Finite Dimensional Case</h4>
+<!-- l. 3847 --><p class='noindent'>Indeed, we also have a discrete version of the JKO flow that corresponds to dynamical JKO flow. Let \(f[\mathbf {p}]\) be a
 discretization of \(F[\rho ]\), and use entropy regularized OT (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) to replace the original Wasserstein metric, then we
-have a entropy regularized discrete JKO flow: <a id='eq-eqn-JKO_entropy-5-65'></a>\begin {align} \tag {5.65} \label {eqn:JKO_entropy} \mathbf {p}_{\tau }^{(n+1)} = \text {prox}_{\tau f}^{W_{\epsilon }}\left (\mathbf {p}_{\tau }^{(n)}\right ): = \underset {\mathbf {p}\in \Sigma _N}{\mathrm {argmin}} \ W_{\epsilon }(\mathbf {p},\mathbf {p}_{\tau }^{(n)}) + \tau f[\mathbf {p}].  \end {align}
-</p><!-- l. 3245 --><p class='indent'>    Here \(\mathbf {C} = (d(\mathbf {x}_i,\mathbf {y}_j)^2)_{ij}\) so that \(L_{\mathbf {C}}^{\epsilon }\) is an approximation of \(W_2^2\). However, in broader applications, cost matrix \(\mathbf {C}\) can be of other
-forms. The update \(\mathbf {p}_{\tau }^{(n)} \to \mathbf {p}_{\tau }^{(n+1)}\) in (<a class='eqref-fixed' href='#eq-eqn-JKO_entropy-5-65' title='eqn:JKO_entropy'>5.65</a>) can be achieved by the following calculation:
+have a entropy regularized discrete JKO flow: <a class="eq-target" id="eq-eqn-JKO_entropy-5-69"></a>\begin {align} \tag {5.69} \label {eqn:JKO_entropy} \mathbf {p}_{\tau }^{(n+1)} = \text {prox}_{\tau f}^{W_{\epsilon }}\left (\mathbf {p}_{\tau }^{(n)}\right ): = \underset {\mathbf {p}\in \Sigma _N}{\mathrm {argmin}} \ W_{\epsilon }(\mathbf {p},\mathbf {p}_{\tau }^{(n)}) + \tau f[\mathbf {p}].  \end {align}
+</p><!-- l. 3851 --><p class='indent'>    Here \(\mathbf {C} = (d(\mathbf {x}_i,\mathbf {y}_j)^2)_{ij}\) so that \(L_{\mathbf {C}}^{\epsilon }\) is an approximation of \(W_2^2\). However, in broader applications, cost matrix \(\mathbf {C}\) can be of other
+forms. The update \(\mathbf {p}_{\tau }^{(n)} \to \mathbf {p}_{\tau }^{(n+1)}\) in (<a class='eqref-fixed' href='#eq-eqn-JKO_entropy-5-69' title='eqn:JKO_entropy'>5.69</a>) can be achieved by the following calculation:
 </p>
     <div class='newtheorem'>
-<!-- l. 3246 --><p class='noindent'><span class='head'>
-<a id='x25-38001r3'></a>
-<span class='cmbx-10x-x-109'>Lemma 5.5.3.</span>  </span><span class='cmti-10x-x-109'>The update of the discrete JKO scheme (</span><a class='eqref-fixed' href='#eq-eqn-JKO_entropy-5-65' title='eqn:JKO_entropy'>5.65</a><span class='cmti-10x-x-109'>) can be achieved by solving the following strictly
-convex optimization problem: </span><a id='eq-eqn-discreteJKO_step1-5-66'></a>\begin {align} \tag {5.66} \label {eqn:discreteJKO_step1} \min _{\mathbf {P}} \ \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1}) + \iota _{\{\mathbf {P}:\mathbf {P}^{\mathrm {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}\}}(\mathbf {P}),  \end {align}
-</p><!-- l. 3251 --><p class='indent'>    <span class='cmti-10x-x-109'>and then with the optimal solution</span> \(\mathbf {P}^*\) <span class='cmti-10x-x-109'>calculated, we obtain</span> \(\mathbf {p}_{\tau }^{(n+1)}\) <span class='cmti-10x-x-109'>as </span>\begin {align}  \mathbf {p}_{\tau }^{(n+1)} = \mathbf {P}^*\mathbb {1}.  \tag {5.67} \end {align}
+<!-- l. 3852 --><p class='noindent'><span class='head'>
+<a id='x25-40001r3'></a>
+<span class='cmbx-10x-x-109'>Lemma 5.5.3.</span>  </span><span class='cmti-10x-x-109'>The update of the discrete JKO scheme (</span><a class='eqref-fixed' href='#eq-eqn-JKO_entropy-5-69' title='eqn:JKO_entropy'>5.69</a><span class='cmti-10x-x-109'>) can be achieved by solving the following strictly
+
+convex optimization problem: </span><a class="eq-target" id="eq-eqn-discreteJKO_step1-5-70"></a>\begin {align} \tag {5.70} \label {eqn:discreteJKO_step1} \min _{\mathbf {P}} \ \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1}) + \iota _{\{\mathbf {P}:\mathbf {P}^{\mathrm {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}\}}(\mathbf {P}),  \end {align}
+</p><!-- l. 3857 --><p class='indent'>    <span class='cmti-10x-x-109'>and then with the optimal solution</span> \(\mathbf {P}^*\) <span class='cmti-10x-x-109'>calculated, we obtain</span> \(\mathbf {p}_{\tau }^{(n+1)}\) <span class='cmti-10x-x-109'>as </span>\begin {align}  \mathbf {p}_{\tau }^{(n+1)} = \mathbf {P}^*\mathbb {1}.  \tag {5.71} \end {align}
 </p>
     </div>
-
-<!-- l. 3255 --><p class='indent'>
+<!-- l. 3861 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 3258 --><p class='indent'>    <span class='head'>
+<!-- l. 3864 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>The entropic JKO flow is indeed a bilevel minimization problem: \begin {align*}  &amp;\min _{\mathbf {p}\in \Sigma _N} W_{\epsilon }(\mathbf {p},\mathbf {p}_{\tau }^{(n)}) + \tau f[\mathbf {p}] \\ =&amp; \min _{\mathbf {p}\in \Sigma _N} \min _{\mathbf {P}\in \mathbf {U}(\mathbf {p},\mathbf {p}_{\tau }^{(n)})} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {p}) \\ = &amp; \min _{\mathbf {P}\mathbb {1}=\mathbf {p},\ \mathbf {P}^{\text {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}} \min _{\mathbf {p}\in \Sigma _N} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {p}) \\ = &amp; \min _{\mathbf {P}\mathbb {1}=\mathbf {p},\ \mathbf {P}^{\text {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}} \min _{\mathbf {p}\in \Sigma _N} \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1}).  \end {align*}
-</p><!-- l. 3265 --><p class='indent'>    In the last equation, the outer minimization is over feasible \(\mathbf {P}\) whose column sum is fixed as \(\mathbf {p}_{\tau }^{(n)}\), but the row
+</p><!-- l. 3871 --><p class='indent'>    In the last equation, the outer minimization is over feasible \(\mathbf {P}\) whose column sum is fixed as \(\mathbf {p}_{\tau }^{(n)}\), but the row
 sum is a probability vector \(\mathbf {p}\) which is the feasible point for the inner optimization. Therefore, it can be
 converted into \begin {align*}  \min _{\mathbf {P}} \ \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1}) + \iota _{\{\mathbf {P}:\mathbf {P}^{\text {T}}\mathbb {1}=\mathbf {p}_{\tau }^{(n)}\}}(\mathbf {P}),  \end {align*}
-</p><!-- l. 3269 --><p class='indent'>    namely, for fixed column sum \(\mathbf {P}^{\text {T}}\mathbb {1} = \mathbf {p}_{\tau }^{(n)}\), we minimize the quantity \(\langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1})\). Whoever \(\mathbf {P}\) minimizes this quantity, its row
+</p><!-- l. 3875 --><p class='indent'>    namely, for fixed column sum \(\mathbf {P}^{\text {T}}\mathbb {1} = \mathbf {p}_{\tau }^{(n)}\), we minimize the quantity \(\langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) + \tau f(\mathbf {P}\mathbb {1})\). Whoever \(\mathbf {P}\) minimizes this quantity, its row
 sum gives the optimal \(\mathbf {p}\).                                                                                                    □
 </p>
     </div>
-<!-- l. 3272 --><p class='indent'>    Comparing (<a class='eqref-fixed' href='#eq-eqn-discreteJKO_step1-5-66' title='eqn:discreteJKO_step1'>5.66</a>) to the dynamical JKO update (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-64' title='eqn:JKO02'>5.64</a>), one notes that they are very similar with each
+<!-- l. 3878 --><p class='indent'>    Comparing (<a class='eqref-fixed' href='#eq-eqn-discreteJKO_step1-5-70' title='eqn:discreteJKO_step1'>5.70</a>) to the dynamical JKO update (<a class='eqref-fixed' href='#eq-eqn-JKO02-5-68' title='eqn:JKO02'>5.68</a>), one notes that they are very similar with each
 other.
-
 </p>
-    <!-- l. 3292 -->
-<!-- l. 3292 -->
+    <div class='revision'>
+<!-- l. 3881 --><p class='indent'>    <span class='cmbx-10x-x-109'>A two-site computation. </span>Let \(f(p)=\langle V,p\rangle \), \(V=(0,1)^T\), let the off-diagonal costs be one and the diagonal costs zero. For the
+objective in (<a class='eqref-fixed' href='#eq-eqn-discreteJKO_step1-5-70' title='eqn:discreteJKO_step1'>5.70</a>), the columns now decouple. With \(q=p_\tau ^{(n)}\), \[ P_{ij}=q_j\frac {\exp (-(C_{ij}+\tau V_i)/\epsilon )} {\sum _k\exp (-(C_{kj}+\tau V_k)/\epsilon )}. \] Consequently \(p^{(n+1)}=P\mathbf 1\). For a small but positive \(\epsilon \) and \(\tau &lt;1\), the
+transfer between the two sites is small. Setting \(\epsilon =0\) before iterating would make a particle at the
+second site stay there, since the per-step reduction of potential energy is smaller than the cost of
+moving.
+</p>
+    <figure class="lab" data-plot="discrete">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+
+    <!-- l. 3909 -->
+<!-- l. 3909 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse17.html">Previous</a>
         <a class="next-link" href="Notesch6.html">Next</a>

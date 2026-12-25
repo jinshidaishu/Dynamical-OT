@@ -90,15 +90,19 @@
       }
     };
   </script>
-  <script defer src="assets/site-20260530.js"></script>
-  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
-</head>
+  <script defer src="assets/review.js"></script>
+  <script async id="MathJax-script" src="assets/es5/tex-chtml-full.js"></script>
+<link rel="stylesheet" href="assets/review.css">
+ <meta name="robots" content="noindex,nofollow">
+ 
+ <script defer src="assets/plots.js"></script>
+ </head>
 <body class="content-page" data-page="Notesse17.html">
   
 <header class="site-header">
   <a class="mobile-brand" href="index.html">Dynamical OT</a>
-  <button class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Contents</button>
-  <nav aria-label="Site links">
+  <button aria-label="Contents" title="Contents" class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+  <nav aria-label="Site links"><span class="edition">Review edition</span>
     <a href="index.html">home</a>
     <a href="Notesli1.html">structure</a>
     <a href="Notesap2.html">exercises</a>
@@ -115,205 +119,172 @@
     </span>
   </a>
   <div class="sidebar-section">Forage</div>
-  <div class="toc-list">
-    <a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a>
-    <a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a>
-    <a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a>
-    <a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a>
-    <a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a>
-    <a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge v.s. Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-monge" data-page="Notesse5.html"><span>2.2.1</span>Discrete Monge</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-kantorovich" data-page="Notesse5.html"><span>2.2.2</span>Discrete Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a>
-    <a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a>
-    <a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Sinkhorn in Log-Domain</a>
-    <a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a>
-    <a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#dykstras-algorithm" data-page="Notesse10.html"><span>4.1.1</span>Dykstra’s Algorithm</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#alternative-derivations-of-dykstra" data-page="Notesse10.html"><span>4.1.2</span>Alternative Derivations of Dykstra</a>
-    <a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a>
-    <a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#sot-formulation" data-page="Notesse12.html"><span>4.3.1</span>sOT: Formulation</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#entropic-sot" data-page="Notesse12.html"><span>4.3.2</span>Entropic sOT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#general-sinkhorn-for-sot" data-page="Notesse12.html"><span>4.3.3</span>General Sinkhorn for sOT</a>
-    <a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wassertein Barycenter</a>
-    <a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a>
-    <a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a>
-    <a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a>
-    <a class="toc-link toc-subsection" href="Notesse16.html#continuous-normalizing-flows" data-page="Notesse16.html"><span>5.3.1</span>Continuous Normalizing Flows</a>
-    <a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product" data-page="Notesse17.html"><span>5.4.1</span>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#review-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.2</span>Review: Gradient Flow Dynamics</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.3</span>Wasserstein Gradient Flow Dynamics</a>
-    <a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-flow-implict-euler-scheme-in-wasserstein-metric" data-page="Notesse18.html"><span>5.5.1</span>JKO Flow: Implict Euler Scheme in Wasserstein Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-dynamical-form" data-page="Notesse18.html"><span>5.5.2</span>JKO Scheme in Dynamical Form</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-finite-dimensional-case" data-page="Notesse18.html"><span>5.5.3</span>JKO Scheme in Finite Dimensional Case</a>
-    <a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fish-Rao Problem</a>
-    <a class="toc-link toc-chapter" href="Notesch7.html#deep-learning-approaches" data-page="Notesch7.html"><span>7</span>Deep Learning Approaches</a>
-    <a class="toc-link toc-chapter" href="Notesch8.html#ext-dynamical-ot" data-page="Notesch8.html"><span>8</span>Ext. Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse20.html#wasserstein-gradient-flow" data-page="Notesse20.html"><span>8.1</span>Wasserstein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse21.html#transport-hessian-metric" data-page="Notesse21.html"><span>8.2</span>Transport Hessian Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-distance" data-page="Notesse21.html"><span>8.2.1</span>Transport Hessian Distance</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow" data-page="Notesse21.html"><span>8.2.2</span>Transport Hessian Gradient Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-newton-flow" data-page="Notesse21.html"><span>8.2.3</span>Transport Newton Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow-vs-stein-gradient-flow" data-page="Notesse21.html"><span>8.2.4</span>Transport Hessian Gradient Flow v.s. Stein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse22.html#nonlocal-ot-and-bb" data-page="Notesse22.html"><span>8.3</span>Nonlocal OT and BB</a>
-    <a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse23.html#proximal-operator1" data-page="Notesse23.html"><span>A.1</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse24.html#proximal-gradient-descent" data-page="Notesse24.html"><span>A.2</span>Proximal Gradient Descent</a>
-    <a class="toc-link toc-section" href="Notesse25.html#primaldual-algorithm" data-page="Notesse25.html"><span>A.3</span>Primal-dual Algorithm</a>
-    <a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a>
-  </div>
-</nav>
+  <div class="toc-list"><div class="chap-row"><a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-1" title="Sections of Preliminaries" aria-label="Sections of Preliminaries"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-1" hidden><a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a><a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a><a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-2" title="Sections of Static OT" aria-label="Sections of Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-2" hidden><a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge and Kantorovich</a><a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a><a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-3" title="Sections of Entropic Regularization" aria-label="Sections of Entropic Regularization"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-3" hidden><a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a><a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a><a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Log-domain Sinkhorn</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-4" title="Sections of Unbalanced Static OT" aria-label="Sections of Unbalanced Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-4" hidden><a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a><a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a><a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a><a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wasserstein barycenter</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-5" title="Sections of Dynamical OT" aria-label="Sections of Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-5" hidden><a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a><a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a><a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a><a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a><a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-6" title="Sections of Unbalanced Dynamical OT" aria-label="Sections of Unbalanced Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-6" hidden><a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fisher–Rao problem</a><a class="toc-link toc-section" href="Notesse20.html#transport-and-reaction" data-page="Notesse20.html"><span>6.2</span>Transport and reaction</a><a class="toc-link toc-section" href="Notesse21.html#optimality-equations" data-page="Notesse21.html"><span>6.3</span>Optimality equations</a><a class="toc-link toc-section" href="Notesse22.html#two-point-masses" data-page="Notesse22.html"><span>6.4</span>Two point masses</a><a class="toc-link toc-section" href="Notesse23.html#a-discrete-solver" data-page="Notesse23.html"><span>6.5</span>A discrete solver</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch7.html#ot-on-graphs" data-page="Notesch7.html"><span>7</span>OT on Graphs</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-7" title="Sections of OT on Graphs" aria-label="Sections of OT on Graphs"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-7" hidden><a class="toc-link toc-section" href="Notesse24.html#reversibility" data-page="Notesse24.html"><span>7.1</span>Reversibility</a><a class="toc-link toc-section" href="Notesse25.html#flux-and-action" data-page="Notesse25.html"><span>7.2</span>Flux and action</a><a class="toc-link toc-section" href="Notesse26.html#logarithmic-mean" data-page="Notesse26.html"><span>7.3</span>Logarithmic mean</a><a class="toc-link toc-section" href="Notesse27.html#two-vertices" data-page="Notesse27.html"><span>7.4</span>Two vertices</a><a class="toc-link toc-section" href="Notesse28.html#computation" data-page="Notesse28.html"><span>7.5</span>Computation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch8.html#syncot-and-unsyncot" data-page="Notesch8.html"><span>8</span>SyncOT and UnSyncOT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-8" title="Sections of SyncOT and UnSyncOT" aria-label="Sections of SyncOT and UnSyncOT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-8" hidden><a class="toc-link toc-section" href="Notesse29.html#two-spaces" data-page="Notesse29.html"><span>8.1</span>Two spaces</a><a class="toc-link toc-section" href="Notesse30.html#monge-synchronization" data-page="Notesse30.html"><span>8.2</span>Monge synchronization</a><a class="toc-link toc-section" href="Notesse31.html#density-synchronization" data-page="Notesse31.html"><span>8.3</span>Density synchronization</a><a class="toc-link toc-section" href="Notesse32.html#kernel-synchronization" data-page="Notesse32.html"><span>8.4</span>Kernel synchronization</a><a class="toc-link toc-section" href="Notesse33.html#discretization" data-page="Notesse33.html"><span>8.5</span>Discretization</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch9.html#deep-learning-approaches" data-page="Notesch9.html"><span>9</span>Deep learning</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-9" title="Sections of Deep learning" aria-label="Sections of Deep learning"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-9" hidden><a class="toc-link toc-section" href="Notesse34.html#neural-ode" data-page="Notesse34.html"><span>9.1</span>Neural ODE</a><a class="toc-link toc-section" href="Notesse35.html#continuous-normalizing-flows1" data-page="Notesse35.html"><span>9.2</span>Continuous normalizing flows</a><a class="toc-link toc-section" href="Notesse36.html#action-and-endpoint-loss" data-page="Notesse36.html"><span>9.3</span>Action and endpoint loss</a><a class="toc-link toc-section" href="Notesse37.html#flow-matching" data-page="Notesse37.html"><span>9.4</span>Flow matching</a><a class="toc-link toc-section" href="Notesse38.html#choosing-pairs" data-page="Notesse38.html"><span>9.5</span>Choosing pairs</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch10.html#wasserstein-gradient-flow" data-page="Notesch10.html"><span>10</span>Wasserstein Gradient Flow</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-10" title="Sections of Wasserstein Gradient Flow" aria-label="Sections of Wasserstein Gradient Flow"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-10" hidden><a class="toc-link toc-section" href="Notesse39.html#wasserstein-gradient-flow1" data-page="Notesse39.html"><span>10.1</span>The Wasserstein gradient</a><a class="toc-link toc-section" href="Notesse40.html#three-energies" data-page="Notesse40.html"><span>10.2</span>Three energies</a><a class="toc-link toc-section" href="Notesse41.html#displacement-convexity" data-page="Notesse41.html"><span>10.3</span>Displacement convexity</a><a class="toc-link toc-section" href="Notesse42.html#metric-formulation" data-page="Notesse42.html"><span>10.4</span>Metric formulation</a><a class="toc-link toc-section" href="Notesse43.html#evi-and-contraction" data-page="Notesse43.html"><span>10.5</span>EVI and contraction</a><a class="toc-link toc-section" href="Notesse44.html#minimizing-movements" data-page="Notesse44.html"><span>10.6</span>Minimizing movements</a><a class="toc-link toc-section" href="Notesse45.html#transport-hessian-metric" data-page="Notesse45.html"><span>10.7</span>Transport Hessian Metric</a><a class="toc-link toc-section" href="Notesse46.html#nonlocal-ot-and-bb" data-page="Notesse46.html"><span>10.8</span>Nonlocal OT and BB</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch11.html#singlecell-biology" data-page="Notesch11.html"><span>11</span>Single-cell biology</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-11" title="Sections of Single-cell biology" aria-label="Sections of Single-cell biology"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-11" hidden><a class="toc-link toc-section" href="Notesse47.html#data-and-sampling" data-page="Notesse47.html"><span>11.1</span>Data and sampling</a><a class="toc-link toc-section" href="Notesse48.html#preprocessing" data-page="Notesse48.html"><span>11.2</span>Preprocessing</a><a class="toc-link toc-section" href="Notesse49.html#ot-between-snapshots" data-page="Notesse49.html"><span>11.3</span>OT between snapshots</a><a class="toc-link toc-section" href="Notesse50.html#growth-and-fate" data-page="Notesse50.html"><span>11.4</span>Growth and fate</a><a class="toc-link toc-section" href="Notesse51.html#continuous-time" data-page="Notesse51.html"><span>11.5</span>Continuous time</a><a class="toc-link toc-section" href="Notesse52.html#other-designs" data-page="Notesse52.html"><span>11.6</span>Other designs</a><a class="toc-link toc-section" href="Notesse53.html#validation" data-page="Notesse53.html"><span>11.7</span>Validation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-A" title="Sections of Proximal Operator" aria-label="Sections of Proximal Operator"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-A" hidden><a class="toc-link toc-section" href="Notesse54.html#proximal-operator1" data-page="Notesse54.html"><span>A.1</span>Proximal Operator</a><a class="toc-link toc-section" href="Notesse55.html#proximal-gradient-descent" data-page="Notesse55.html"><span>A.2</span>Proximal Gradient Descent</a><a class="toc-link toc-section" href="Notesse56.html#primaldual-algorithm" data-page="Notesse56.html"><span>A.3</span>Primal-dual Algorithm</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a></div><div id="group-B" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 2436 -->
+      <!-- l. 2905 -->
     <h3 class='sectionHead' id='otto-calculus'><span class='titlemark'>5.4   </span> <a id='x24-310005.4'></a>Otto Calculus: Wasserstein Gradient Flow</h3>
-<!-- l. 2441 --><p class='noindent'>
+<!-- l. 2910 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product'><span class='titlemark'>5.4.1   </span> <a id='x24-320005.4.1'></a>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</h4>
-<!-- l. 2443 --><p class='noindent'>In <span class='cite'>[<a href='Notesli2.html#Xotto2001geometry'>17</a>]</span>, Otto generalized classical notions from Riemannian geometry to the Wasserstein space:
+<!-- l. 2912 --><p class='noindent'>In <span class='cite'>[<a href='Notesli2.html#Xotto2001geometry'>31</a>]</span>, Otto generalized classical notions from Riemannian geometry to the Wasserstein space:
 the norm, the scalar product, and the gradient. We will not follow the line of thought of that
 paper precisely. Instead, we will use the Benamou–Brenier formula as a starting point for our
 reasoning.
-</p><!-- l. 2445 --><p class='indent'>    Thanks to the Benamou–Brenier formula in Theorem <a href='Notesse14.html#x21-27003r3'>5.1.3<!-- tex4ht:ref: theorem:BB  --></a>, we can rewrite the single-level optimization
+</p><!-- l. 2914 --><p class='indent'>    Thanks to the Benamou–Brenier formula in Theorem <a href='Notesse14.html#x21-27003r3'>5.1.3<!-- tex4ht:ref: theorem:BB  --></a>, we can rewrite the single-level optimization
 into a bi-level optimization problem as follows: \begin {align*}  W_2^2(\mu , \nu ) &amp;= \inf _{(\rho , \mathbf {v})} \left \{ \int _0^1 \left ( \int _\Omega \|\mathbf {v}\|_2^2 \rho \, \dx \right ) \dt \,\middle |\, \begin {array}{ll} \partial _t \rho + \nabla \cdot (\rho \mathbf {v}) = 0, \\ \mathbf {v}\cdot \mathbf {n} |_{\partial \Omega } = 0, \\ \rho (0,\mathbf {x}) = \mu , \, \rho (1,\mathbf {x}) = \nu . \end {array} \right \} \\ &amp;= \inf _{\rho } \left \{ \inf _{\mathbf {v}} \int _0^1 \left ( \int _\Omega \|\mathbf {v}\|_2^2 \rho \, \dx \right ) \dt \,\middle |\, \begin {array}{l} \partial _t \rho + \nabla \cdot (\rho \mathbf {v}) = 0, \\ \mathbf {v} \cdot \mathbf {n} |_{\partial \Omega } = 0, \\ \rho (0,\mathbf {x}) = \mu , \, \rho (1,\mathbf {x}) = \nu . \end {array} \right \} \\ &amp;= \inf _{\rho } \bigg \{ \int _0^1 \underbrace {\inf _{\mathbf {v}} \left \{ \int _\Omega \|\mathbf {v}\|_2^2 \rho \, \dx \,\middle |\, \begin {array}{l} \partial _t \rho + \nabla \cdot (\rho \mathbf {v}) = 0, \\ \mathbf {v} \cdot \mathbf {n} |_{\partial \Omega } = 0 \end {array} \right \} }_{:=\|\partial _t\rho \|_{\rho _t}^2} \dt \ \bigg | \ \rho _0 = \mu , \, \rho _1 = \nu \bigg \}  \end {align*}
-</p><!-- l. 2468 --><p class='indent'>    where in the last equality we used that, for each time \( t \), given \( \rho _t \) and \( \partial _t \rho _t \), one can minimize with respect
+</p><!-- l. 2937 --><p class='indent'>    where in the last equality we used that, for each time \( t \), given \( \rho _t \) and \( \partial _t \rho _t \), one can minimize with respect
 to all vector fields \( \mathbf {v}_t \) satisfying the constraint \(\nabla \cdot (\mathbf {v}_t \rho _t) = -\partial _t \rho _t\). In analogy with the formula for the Riemannian
 distance on a manifold, it is natural to define the Wasserstein norm of the derivative \( \partial _t \rho _t \) at \( \rho _t \) as
-<a id='eq-eqn-Wasserstein_norm-5-25'></a>\begin {align} \tag {5.25} \label {eqn:Wasserstein_norm} \| \partial _t \rho _t \|^2_{\rho _t} := \inf _{\mathbf {v}_t} \left \{ \int _\Omega \|\mathbf {v}_t\|^2 \rho _t \, \dx \,\middle |\, \nabla \cdot (\rho _t\mathbf {v}_t) = -\partial _t \rho _t, \, \mathbf {v}_t \cdot \mathbf {n} |_{\partial \Omega } = 0 \right \}.  \end {align}
-</p><!-- l. 2476 --><p class='indent'>    In other words the continuity equation gives, at each time \( t \), a constraint on the divergence of \( \rho _t\mathbf {v}_t \), and we
+<a class="eq-target" id="eq-eqn-Wasserstein_norm-5-25"></a>\begin {align} \tag {5.25} \label {eqn:Wasserstein_norm} \| \partial _t \rho _t \|^2_{\rho _t} := \inf _{\mathbf {v}_t} \left \{ \int _\Omega \|\mathbf {v}_t\|^2 \rho _t \, \dx \,\middle |\, \nabla \cdot (\rho _t\mathbf {v}_t) = -\partial _t \rho _t, \, \mathbf {v}_t \cdot \mathbf {n} |_{\partial \Omega } = 0 \right \}.  \end {align}
+</p><!-- l. 2945 --><p class='indent'>    In other words the continuity equation gives, at each time \( t \), a constraint on the divergence of \( \rho _t\mathbf {v}_t \), and we
 get the formula \begin {align}  W_2^2(\mu , \nu ) = \inf _{\rho _t} \left \{ \int _0^1 \| \partial _t \rho _t \|^2_{\rho _t} \, \dt \,\middle |\, \rho _0 = \mu , \, \rho _1 = \nu \right \}.  \tag {5.26} \end {align}
-</p><!-- l. 2480 --><p class='indent'>    To find a better formula for the Wasserstein norm of \( \partial _t \rho _t \), we want to understand the properties of the
+</p><!-- l. 2949 --><p class='indent'>    To find a better formula for the Wasserstein norm of \( \partial _t \rho _t \), we want to understand the properties of the
 vector field \( v_t \) that realizes the infimum in (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_norm-5-25' title='eqn:Wasserstein_norm'>5.25</a>). Hence, given \( \rho _t \) and \( \partial _t \rho _t \), let \( \mathbf {v}_t \) be a minimizer, and let \( \mathbf {w} \) be a vector
 field such that \(\nabla \cdot \mathbf {w} \equiv 0\). Then, for every \( \epsilon &gt; 0 \), we have \begin {align*}  \nabla \cdot \left ( \left (\mathbf {v}_t + \frac {\epsilon \mathbf {w}}{\rho _t} \right ) \rho _t \right ) = -\partial _t \rho _t.  \end {align*}
-</p><!-- l. 2486 --><p class='indent'>    Thus \( \mathbf {v}_t + \frac {\epsilon \mathbf {w}}{\rho _t} \) is an admissible vector field in the minimization problem (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_norm-5-25' title='eqn:Wasserstein_norm'>5.25</a>), and so by minimality of \( \mathbf {v}_t \) we get
+</p><!-- l. 2955 --><p class='indent'>    Thus \( \mathbf {v}_t + \frac {\epsilon \mathbf {w}}{\rho _t} \) is an admissible vector field in the minimization problem (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_norm-5-25' title='eqn:Wasserstein_norm'>5.25</a>), and so by minimality of \( \mathbf {v}_t \) we get
 \begin {align*}  \int _\Omega \|\mathbf {v}_t\|^2 \rho _t \, \dx \leq \int _\Omega \left | \mathbf {v}_t + \frac {\epsilon \mathbf {w}}{\rho _t} \right |^2 \rho _t \, \dx = \int _\Omega \|\mathbf {v}_t\|^2 \rho _t \, \dx + 2 \epsilon \int _\Omega \langle \mathbf {v}_t, \mathbf {w} \rangle \, \dx + \epsilon ^2 \int _\Omega \|\mathbf {w}\|^2 \frac {1}{\rho _t} \, \dx .  \end {align*}
-</p><!-- l. 2491 --><p class='indent'>    Dividing by \( \epsilon \) and letting it go to zero yields \begin {align*}  \int _\Omega \langle \mathbf {v}_t, \mathbf {w} \rangle \, \dx = 0,  \end {align*}
-</p><!-- l. 2495 --><p class='indent'>    for every \( \mathbf {w} \) such that \( \text {div}(\mathbf {w}) = 0 \). By the Helmholtz decomposition, this implies that \begin {align*}  \mathbf {v}_t \in \left \{ \mathbf {w} \, \middle | \, \text {div}(\mathbf {w}) = 0 \right \}^\perp = \left \{ \nabla q \, \middle | \, q: \Omega \to \mathbb {R} \right \}.  \end {align*}
-</p><!-- l. 2499 --><p class='indent'>    Therefore, there exists a function \( \psi _t \) such that \( \mathbf {v}_t = \nabla \psi _t \). Also, since \( \nabla \cdot (\rho _t\mathbf {v}_t) = -\partial _t \rho _t \) and \( \mathbf {v}_t \cdot \mathbf {n} |_{\partial \Omega } = 0 \), then \( \psi _t \), the so-called <span class='cmti-10x-x-109'>Wasserstein potential</span>
-of \(\partial _t\rho _t\), is a solution of <a id='eq-eqn-Wasserstein_potential-5-27'></a>\begin {align} \tag {5.27} \label {eqn:Wasserstein_potential} \begin {cases} -\nabla \cdot (\rho _t \nabla \psi _t) = \partial _t \rho _t &amp; \text {in } \Omega , \\ \frac {\partial \psi _t}{\partial \nu } = 0 &amp; \text {on } \partial \Omega . \end {cases}  \end {align}
-</p><!-- l. 2507 --><p class='indent'>    Note that if \( \rho _t \) is “nice” (say, positive and smooth), then (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_potential-5-27' title='eqn:Wasserstein_potential'>5.27</a>) is a uniformly elliptic equation with
+</p><!-- l. 2960 --><p class='indent'>    Dividing by \( \epsilon \) and letting it go to zero yields \begin {align*}  \int _\Omega \langle \mathbf {v}_t, \mathbf {w} \rangle \, \dx = 0,  \end {align*}
+</p><!-- l. 2964 --><p class='indent'>    for every \( \mathbf {w} \) such that \( \text {div}(\mathbf {w}) = 0 \). By the Helmholtz decomposition, this implies that \begin {align*}  \mathbf {v}_t \in \left \{ \mathbf {w} \, \middle | \, \text {div}(\mathbf {w}) = 0 \right \}^\perp = \left \{ \nabla q \, \middle | \, q: \Omega \to \mathbb {R} \right \}.  \end {align*}
+</p><!-- l. 2968 --><p class='indent'>    Therefore, there exists a function \( \psi _t \) such that \( \mathbf {v}_t = \nabla \psi _t \). Also, since \( \nabla \cdot (\rho _t\mathbf {v}_t) = -\partial _t \rho _t \) and \( \mathbf {v}_t \cdot \mathbf {n} |_{\partial \Omega } = 0 \), then \( \psi _t \), the so-called <span class='cmti-10x-x-109'>Wasserstein potential</span>
+of \(\partial _t\rho _t\), is a solution of <a class="eq-target" id="eq-eqn-Wasserstein_potential-5-27"></a>\begin {align} \tag {5.27} \label {eqn:Wasserstein_potential} \begin {cases} -\nabla \cdot (\rho _t \nabla \psi _t) = \partial _t \rho _t &amp; \text {in } \Omega , \\ \frac {\partial \psi _t}{\partial \nu } = 0 &amp; \text {on } \partial \Omega . \end {cases}  \end {align}
+</p><!-- l. 2976 --><p class='indent'>    Note that if \( \rho _t \) is “nice” (say, positive and smooth), then (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_potential-5-27' title='eqn:Wasserstein_potential'>5.27</a>) is a uniformly elliptic equation with
 Neumann boundary conditions for \( \psi _t \), and the Wasserstein potential \( \psi _t \) is unique up to a constant. So one can
 define \begin {align*}  \| \partial _t \rho _t \|^2_{\rho _t} = \int _\Omega |\nabla \psi _t|^2 \rho _t \, \dx ,  \end {align*}
 
-</p><!-- l. 2511 --><p class='indent'>    where \( \psi _t \) solves (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_potential-5-27' title='eqn:Wasserstein_potential'>5.27</a>). More generally, we have the following definition of the Wasserstein norm:
+</p><!-- l. 2980 --><p class='indent'>    where \( \psi _t \) solves (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_potential-5-27' title='eqn:Wasserstein_potential'>5.27</a>). More generally, we have the following definition of the Wasserstein norm:
 </p>
     <div class='newtheorem'>
-<!-- l. 2512 --><p class='noindent'><span class='head'>
+<!-- l. 2981 --><p class='noindent'><span class='head'>
 <a id='x24-32001r1'></a>
 <span class='cmbx-10x-x-109'>Definition 5.4.1 </span>(Wasserstein norm and Wasserstein scalar product)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given </span>\( \rho \in \mathcal {P}_2(\Omega ) \) <span class='cmti-10x-x-109'>and </span>\( h, h_1, h_2: \Omega \to \mathbb {R} \) <span class='cmti-10x-x-109'>such that </span>\(\int _\Omega h = \int _\Omega h_1 = \int _\Omega h_2 = 0\)<span class='cmti-10x-x-109'>, we can define
 the Wasserstein norm </span>\begin {align}  \| h \|^2_\rho := \int _\Omega |\nabla \psi |^2 \rho \, \dx , \quad \text {where} \quad \begin {cases} -\nabla \cdot (\rho \nabla \psi ) = h &amp; \text {in } \Omega , \\ \frac {\partial \psi }{\partial \nu } = 0 &amp; \text {on } \partial \Omega , \end {cases}  \tag {5.28} \end {align}
-</p><!-- l. 2522 --><p class='indent'>    <span class='cmti-10x-x-109'>and the Wasserstein scalar product between</span> \(h_1\) <span class='cmti-10x-x-109'>and</span> \(h_2\) <span class='cmti-10x-x-109'>at</span> \(\rho \) <span class='cmti-10x-x-109'>as </span><a id='eq-eqn-Wasserstein_scalarproduct-5-29'></a>\begin {align} \tag {5.29} \label {eqn:Wasserstein_scalarproduct} \langle h_1, h_2 \rangle _\rho := \int _\Omega \nabla \psi _1 \cdot \nabla \psi _2 \, \rho \, \dx , \quad \text {where} \quad \begin {cases} -\nabla \cdot (\rho \nabla \psi _i) = h_i &amp; \text {in } \Omega , \\ \frac {\partial \psi _i}{\partial \nu } = 0 &amp; \text {on } \partial \Omega , \end {cases} \ i = 1,2.  \end {align}
-</p><!-- l. 2532 --><p class='indent'>    <span class='cmti-10x-x-109'>Denote</span> \(-\Delta _{\rho }\psi : = -\nabla \cdot (\rho \nabla \psi )\)<span class='cmti-10x-x-109'>, and</span> \((-\Delta _{\rho })^{-1}h\) <span class='cmti-10x-x-109'>as the Wasserstein potential</span> \(\psi _h\) <span class='cmti-10x-x-109'>associated with</span> \(h\)<span class='cmti-10x-x-109'>, then the Wasserstein scalar product can
-also be rewritten as </span><a id='eq-eqn-Wasserstein_scalarproduct02-5-30'></a>\begin {align}  \langle h_1,h_2 \rangle _{\rho } &amp;= \left \langle (-\Delta _{\rho })^{-1}h_1, h_2 \right \rangle _{L^2} = \left \langle h_1, (-\Delta _{\rho })^{-1}h_2 \right \rangle _{L^2} = \left \langle (-\Delta _{\rho })^{-1/2}h_1, (-\Delta _{\rho })^{-1/2}h_2 \right \rangle _{L^2} \tag {5.30} \label {eqn:Wasserstein_scalarproduct02} \\ &amp;= \left \langle \psi _1, -\Delta _{\rho }\psi _2 \right \rangle _{L^2} \hspace {0.29in} = \left \langle -\Delta _{\rho } \psi _1, \psi _2 \right \rangle _{L^2} \hspace {0.29in} = \left \langle \nabla _{\rho }\psi _1,\nabla _{\rho }\psi _2 \right \rangle _{L^2} .  \tag {5.31} \end {align}
+</p><!-- l. 2991 --><p class='indent'>    <span class='cmti-10x-x-109'>and the Wasserstein scalar product between</span> \(h_1\) <span class='cmti-10x-x-109'>and</span> \(h_2\) <span class='cmti-10x-x-109'>at</span> \(\rho \) <span class='cmti-10x-x-109'>as </span><a class="eq-target" id="eq-eqn-Wasserstein_scalarproduct-5-29"></a>\begin {align} \tag {5.29} \label {eqn:Wasserstein_scalarproduct} \langle h_1, h_2 \rangle _\rho := \int _\Omega \nabla \psi _1 \cdot \nabla \psi _2 \, \rho \, \dx , \quad \text {where} \quad \begin {cases} -\nabla \cdot (\rho \nabla \psi _i) = h_i &amp; \text {in } \Omega , \\ \frac {\partial \psi _i}{\partial \nu } = 0 &amp; \text {on } \partial \Omega , \end {cases} \ i = 1,2.  \end {align}
+</p><!-- l. 3001 --><p class='indent'>    <span class='cmti-10x-x-109'>Denote</span> \(-\Delta _{\rho }\psi : = -\nabla \cdot (\rho \nabla \psi )\)<span class='cmti-10x-x-109'>, and</span> \((-\Delta _{\rho })^{-1}h\) <span class='cmti-10x-x-109'>as the Wasserstein potential</span> \(\psi _h\) <span class='cmti-10x-x-109'>associated with</span> \(h\)<span class='cmti-10x-x-109'>, then the Wasserstein scalar product can
+also be rewritten as </span><a class="eq-target" id="eq-eqn-Wasserstein_scalarproduct02-5-30"></a>\begin {align}  \langle h_1,h_2 \rangle _{\rho } &amp;= \left \langle (-\Delta _{\rho })^{-1}h_1, h_2 \right \rangle _{L^2} = \left \langle h_1, (-\Delta _{\rho })^{-1}h_2 \right \rangle _{L^2} = \left \langle (-\Delta _{\rho })^{-1/2}h_1, (-\Delta _{\rho })^{-1/2}h_2 \right \rangle _{L^2} \tag {5.30} \label {eqn:Wasserstein_scalarproduct02} \\ &amp;= \left \langle \psi _1, -\Delta _{\rho }\psi _2 \right \rangle _{L^2} \hspace {0.29in} = \left \langle -\Delta _{\rho } \psi _1, \psi _2 \right \rangle _{L^2} \hspace {0.29in} = \left \langle \nabla _{\rho }\psi _1,\nabla _{\rho }\psi _2 \right \rangle _{L^2} .  \tag {5.31} \end {align}
 </p>
     </div>
-<!-- l. 2544 --><p class='indent'>     Hence, we have obtained a nice expression for the Wasserstein norm of the derivative \(\partial _t\rho (\cdot ,t)\) of a curve \(\rho (\cdot ,t)\). Using
+<!-- l. 3013 --><p class='indent'>
+</p>
+    <div class='revision'>
+<!-- l. 3016 --><p class='indent'>    <span class='cmbx-10x-x-109'>A qualification on the definition. </span>If \(\rho \) is bounded above and bounded away from zero on a bounded
+connected Lipschitz domain, a mean-zero \(L^2\) function \(h\) is an admissible right hand side. In the above variation
+one also needs \(\mathbf w\cdot \bn =0\) and both signs of the variation parameter. If \(\rho \) vanishes, the quotient \(\mathbf w/\rho \) may not even be defined.
+In this case the condition \(\int _\Omega h\,\dx =0\) alone is insufficient. We give the precise interpretation in the discussion on
+admissible tangents below.
+</p>
+    </div>
+<!-- l. 3019 --><p class='indent'>    Hence, we have obtained a nice expression for the Wasserstein norm of the derivative \(\partial _t\rho (\cdot ,t)\) of a curve \(\rho (\cdot ,t)\). Using
 Riemannian notations, The Wasserstein norm and the Wasserstein scalar product are defined over the
 tangent space \(T_{\rho (\cdot ,t)}\) of \(\rho (\cdot ,t)\), for any \(h, h_1, h_2 \in T_{\rho (\cdot ,t)}\), we denote them by \[ \|h\|_{T_{\rho (\cdot ,t)}}^2, \quad \langle h_1, h_2 \rangle _{T_{\rho (\cdot ,t)}}. \] Hereafter, the two set of notations will be used
 interchangeably.
-</p><!-- l. 2551 --><p class='indent'>    Now that we have a scalar product, we can define the gradient of a functional in the Wasserstein
+</p><!-- l. 3025 --><p class='indent'>    Now that we have a scalar product, we can define the gradient of a functional in the Wasserstein
 space.
-</p><!-- l. 2557 --><p class='noindent'>
+</p><!-- l. 3031 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='review-gradient-flow-dynamics'><span class='titlemark'>5.4.2   </span> <a id='x24-330005.4.2'></a>Review: Gradient Flow Dynamics</h4>
-<!-- l. 2559 --><p class='noindent'>To define the Wasserstein gradient flow system. We need to recall some elementary concepts in the calculus of
+<!-- l. 3033 --><p class='noindent'>To define the Wasserstein gradient flow system. We need to recall some elementary concepts in the calculus of
 variations.
-</p><!-- l. 2561 --><p class='indent'>    Let us first of all recall the definition of the standard gradient vector for a multivariable function \(F[\bx ]\). \(F:\mathbb {R}^n\rightarrow \mathbb {R}\) has
+</p><!-- l. 3035 --><p class='indent'>    Let us first of all recall the definition of the standard gradient vector for a multivariable function \(F[\bx ]\). \(F:\mathbb {R}^n\rightarrow \mathbb {R}\) has
 gradient \(\nabla F(\bx )\in \mathbb {R}^n\) since the ambient inner product is \(\langle \mathbf {a}, \mathbf {b} \rangle = \mathbf {a} \cdot \mathbf {b} \), and \begin {align}  \frac {\mathrm {d}}{\mathrm {d}t} \Big |_{t=0} F(\bx + t \bv ) = \langle \nabla F(\bx ), \bv \rangle .  \tag {5.32} \end {align}
-</p><!-- l. 2565 --><p class='indent'>    This is directly related to the directional derivative \(\nabla _{\bv } F(\bx ) = \nabla F(\bx )\cdot \frac {\bv }{\|\bv \|_2}\).
-</p><!-- l. 2568 --><p class='indent'>    Let \(F: M\rightarrow \mathbb {R}\) be a smooth function defined on a compact \(d\)-dimensional smooth manifold embedded in \(\mathbb {R}^n\). Then we
+
+</p><!-- l. 3039 --><p class='indent'>    This is directly related to the directional derivative \(\nabla _{\bv } F(\bx ) = \nabla F(\bx )\cdot \frac {\bv }{\|\bv \|_2}\).
+</p><!-- l. 3042 --><p class='indent'>    Let \(F: M\rightarrow \mathbb {R}\) be a smooth function defined on a compact \(d\)-dimensional smooth manifold embedded in \(\mathbb {R}^n\). Then we
 can define a tangent space at \(p\in M\) as: \begin {align}  T_pM: = \Big \{ \dot {\gamma }(0) \ \big |\ \gamma : (-1,1) \rightarrow M, \gamma (0) = p \Big \}.  \tag {5.33} \end {align}
-</p><!-- l. 2572 --><p class='indent'>    Intuitively, the tangent space contains all the directions tangent to \(M\) at \(p\). Now we give the definition of the
+</p><!-- l. 3046 --><p class='indent'>    Intuitively, the tangent space contains all the directions tangent to \(M\) at \(p\). Now we give the definition of the
 gradient of a function over a manifold.
 </p>
     <div class='newtheorem'>
-<!-- l. 2574 --><p class='noindent'><span class='head'>
+<!-- l. 3048 --><p class='noindent'><span class='head'>
 <a id='x24-33001r2'></a>
-
 <span class='cmbx-10x-x-109'>Definition 5.4.2 </span>(Gradient on Manifold)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Let</span> \(F: M\rightarrow \mathbb {R}\) <span class='cmti-10x-x-109'>be a smooth function. Its gradient</span> \(\nabla F: M \rightarrow \mathbb {R}^n\) <span class='cmti-10x-x-109'>is defined as the
 unique tangent vector field on</span> \(M\)<span class='cmti-10x-x-109'>, that is,</span> \(\nabla F(\bx ) \in T_{\bx }M\) <span class='cmti-10x-x-109'>for all</span> \(\bx \in M\)<span class='cmti-10x-x-109'>, such that the following holds: for any curve</span> \(\gamma : (-1,1) \rightarrow M\)<span class='cmti-10x-x-109'>,</span>
 \begin {align}  \frac {\mathrm {d}}{\mathrm {d}t} \Big |_{t=0} F(\gamma (t)) = \langle \nabla F(\gamma (0)), \dot {\gamma }(0) \rangle .  \tag {5.34} \end {align}
 </p>
     </div>
-<!-- l. 2579 --><p class='indent'>
-</p><!-- l. 2581 --><p class='indent'>    Now we consider a smooth energy functional \(F[\rho ]\) for \(\rho \in \mathcal {P}_2(\mathbb {R}^n)\), and define the first variation as follows.
+<!-- l. 3053 --><p class='indent'>
+</p><!-- l. 3055 --><p class='indent'>    Now we consider a smooth energy functional \(F[\rho ]\) for \(\rho \in \mathcal {P}_2(\mathbb {R}^n)\), and define the first variation as follows.
 </p>
     <div class='newtheorem'>
-<!-- l. 2583 --><p class='noindent'><span class='head'>
+<!-- l. 3057 --><p class='noindent'><span class='head'>
 <a id='x24-33002r3'></a>
-<span class='cmbx-10x-x-109'>Definition 5.4.3.</span>  </span><span class='cmti-10x-x-109'>The first variation of the energy functional</span> \(F[\phi ]\) <span class='cmti-10x-x-109'>is defined as </span><a id='eq-eq-first-variation-5-35'></a>\begin {align} \tag {5.35} \label {eq:first-variation} \left .\frac {\dd }{\dd \varepsilon }\right |_{\varepsilon =0} F[\phi +\varepsilon \eta ] = \int _{\R ^n} \frac {\delta F}{\delta \phi }[\phi ]\,\eta (x)\,\dd \bx .  \end {align}
-</p><!-- l. 2589 --><p class='indent'>    <span class='cmti-10x-x-109'>where</span> \(\eta \) <span class='cmti-10x-x-109'>is a scalar perturbation (a tangent direction of</span> \(\phi \)<span class='cmti-10x-x-109'>). Here</span> \(\frac {\delta F}{\delta \phi }\) <span class='cmti-10x-x-109'>is a scalar function, defined only up to an
+<span class='cmbx-10x-x-109'>Definition 5.4.3.</span>  </span><span class='cmti-10x-x-109'>The first variation of the energy functional</span> \(F[\phi ]\) <span class='cmti-10x-x-109'>is defined as </span><a class="eq-target" id="eq-eq-first-variation-5-35"></a>\begin {align} \tag {5.35} \label {eq:first-variation} \left .\frac {\dd }{\dd \varepsilon }\right |_{\varepsilon =0} F[\phi +\varepsilon \eta ] = \int _{\R ^n} \frac {\delta F}{\delta \phi }[\phi ]\,\eta (x)\,\dd \bx .  \end {align}
+</p><!-- l. 3063 --><p class='indent'>    <span class='cmti-10x-x-109'>where</span> \(\eta \) <span class='cmti-10x-x-109'>is a scalar perturbation (a tangent direction of</span> \(\phi \)<span class='cmti-10x-x-109'>). Here</span> \(\frac {\delta F}{\delta \phi }\) <span class='cmti-10x-x-109'>is a scalar function, defined only up to an
 additive constant.</span>
 </p>
     </div>
-<!-- l. 2590 --><p class='indent'>
-</p><!-- l. 2592 --><p class='indent'>    Note that the perturation \(\phi \rightarrow \phi +\epsilon \eta \) is only a linear perturbation, but it suffices to define the first variation.
+<!-- l. 3064 --><p class='indent'>
+</p><!-- l. 3066 --><p class='indent'>    Note that the perturation \(\phi \rightarrow \phi +\epsilon \eta \) is only a linear perturbation, but it suffices to define the first variation.
 Alternatively, we can also consider a general perturbation \(\phi \rightarrow \phi _{\epsilon }:(-\epsilon _0,\epsilon _0)\rightarrow L^2(\mathbb {R}^n)\) with \(\phi _0 = \phi \), and then define the first variation as
-<a id='eq-eq-first-variation-2-5-36'></a>\begin {align} \tag {5.36} \label {eq:first-variation-2} \left .\frac {\dd }{\dd \varepsilon }\right |_{\varepsilon =0} F[\phi _{\epsilon }] = \int _{\R ^n} \frac {\delta F}{\delta \phi }[\rho ]\, \frac {\partial \phi _\epsilon }{\partial \epsilon } \bigg |_{\epsilon =0}\,\dd \bx = \left \langle \frac {\delta F}{\delta \phi }[\rho ], \dot {\phi }_0\right \rangle .  \end {align}
-</p><!-- l. 2598 --><p class='indent'>    Equations (<a class='eqref-fixed' href='#eq-eq-first-variation-5-35' title='eq:first-variation'>5.35</a>) and (<a class='eqref-fixed' href='#eq-eq-first-variation-2-5-36' title='eq:first-variation-2'>5.36</a>) gives identical first variation.
+<a class="eq-target" id="eq-eq-first-variation-2-5-36"></a>\begin {align} \tag {5.36} \label {eq:first-variation-2} \left .\frac {\dd }{\dd \varepsilon }\right |_{\varepsilon =0} F[\phi _{\epsilon }] = \int _{\R ^n} \frac {\delta F}{\delta \phi }[\rho ]\, \frac {\partial \phi _\epsilon }{\partial \epsilon } \bigg |_{\epsilon =0}\,\dd \bx = \left \langle \frac {\delta F}{\delta \phi }[\rho ], \dot {\phi }_0\right \rangle .  \end {align}
+</p><!-- l. 3072 --><p class='indent'>    Equations (<a class='eqref-fixed' href='#eq-eq-first-variation-5-35' title='eq:first-variation'>5.35</a>) and (<a class='eqref-fixed' href='#eq-eq-first-variation-2-5-36' title='eq:first-variation-2'>5.36</a>) gives identical first variation.
 </p>
     <div class='newtheorem'>
-<!-- l. 2601 --><p class='noindent'><span class='head'>
+<!-- l. 3075 --><p class='noindent'><span class='head'>
 <a id='x24-33003r4'></a>
+
 <span class='cmbx-10x-x-109'>Example 5.4.4 </span>(Ginzburg-Landau energy)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Consider the Ginzburg-Landau energy </span>\begin {align}  E[\phi ] = \int _{\mathbb {R}^n} \frac {\epsilon }{2}|\nabla \phi |^2 + \frac {1}{\epsilon }W(\phi ) \dd \bx .  \tag {5.37} \end {align}
-</p><!-- l. 2606 --><p class='indent'>    <span class='cmti-10x-x-109'>Introducing a perturbation</span> \(\phi \rightarrow \phi +\epsilon \eta \) <span class='cmti-10x-x-109'>with</span> \(\eta \in C_c^{\infty }(\mathbb {R}^n)\)<span class='cmti-10x-x-109'>, then by integration-by-parts, we have </span>\begin {align*}  \frac {\dd }{\dd \epsilon } \Big |_{\epsilon = 0} E[\phi +\epsilon \eta ] = \Big \langle -\epsilon \Delta \phi + \epsilon ^{-1}W'(\phi ), \ \eta \Big \rangle _{L^2},  \end {align*}
-</p><!-- l. 2610 --><p class='indent'>    <span class='cmti-10x-x-109'>leading to </span>\begin {align*}  \frac {\delta F}{\delta \phi }[\phi ] = -\epsilon \Delta \phi + \epsilon ^{-1}W'(\phi ).  \end {align*}
+</p><!-- l. 3080 --><p class='indent'>    <span class='cmti-10x-x-109'>Introducing a perturbation</span> \(\phi \rightarrow \phi +\epsilon \eta \) <span class='cmti-10x-x-109'>with</span> \(\eta \in C_c^{\infty }(\mathbb {R}^n)\)<span class='cmti-10x-x-109'>, then by integration-by-parts, we have </span>\begin {align*}  \frac {\dd }{\dd \epsilon } \Big |_{\epsilon = 0} E[\phi +\epsilon \eta ] = \Big \langle -\epsilon \Delta \phi + \epsilon ^{-1}W'(\phi ), \ \eta \Big \rangle _{L^2},  \end {align*}
+</p><!-- l. 3084 --><p class='indent'>    <span class='cmti-10x-x-109'>leading to </span>\begin {align*}  \frac {\delta F}{\delta \phi }[\phi ] = -\epsilon \Delta \phi + \epsilon ^{-1}W'(\phi ).  \end {align*}
 </p>
     </div>
-<!-- l. 2614 --><p class='indent'>
-
-</p><!-- l. 2619 --><p class='noindent'>
+<!-- l. 3088 --><p class='indent'>
+</p><!-- l. 3093 --><p class='noindent'>
 </p>
     <h4 class='subsectionHead' id='wasserstein-gradient-flow-dynamics'><span class='titlemark'>5.4.3   </span> <a id='x24-340005.4.3'></a>Wasserstein Gradient Flow Dynamics</h4>
-<!-- l. 2622 --><p class='noindent'>In the Wasserstein geometry, the perturbation of a given density \(\rho \) is not through \(\rho \rightarrow \rho _{\epsilon } = \rho + \epsilon \eta \). This is because \(\rho _{\epsilon }\) can not be
+<!-- l. 3096 --><p class='noindent'>In the Wasserstein geometry, the perturbation of a given density \(\rho \) is not through \(\rho \rightarrow \rho _{\epsilon } = \rho + \epsilon \eta \). This is because \(\rho _{\epsilon }\) can not be
 guaranteed to have the mass conserved, and to be nonnegative. Indeed, Let \(\rho _t\) be a sufficiently regular curve in \(\Ptwo \)
 with \(\rho _0=\rho \). In Wasserstein geometry, the natural infinitesimal motion of mass is transport. Let \(\bX _t\) be the flow of a
 given vector field \(\bv _t(\bx )\), namely, \begin {align}  \begin {cases} \dot {\mathbf {X}}_t = \bv _t(\mathbf {X}_t), \\ \mathbf {X}_0 = \mathbf {x}. \end {cases}  \tag {5.38} \end {align}
-</p><!-- l. 2629 --><p class='indent'>    Define a perturbation of \(\rho _0\) by \(\rho _0 \rightarrow \rho _t = (\bX _t)_{\sharp }\rho _0\), then \(\rho _t\) satisfies the continuity equation \begin {align*}  \partial _t \rho _t + \nabla \cdot (\rho _t \bv _t) = 0.  \end {align*}
-</p><!-- l. 2633 --><p class='indent'>    At \(t=0\), it gives <a id='eq-eqn-twofaces_identity-5-39'></a>\begin {align} \tag {5.39} \label {eqn:twofaces_identity} \partial _t|_{t=0}\rho _t = \dot {\rho }_0 = - \nabla \cdot (\rho _0\bv _0).  \end {align}
-</p><!-- l. 2637 --><p class='indent'>    This shows that a single tangent direction may be written in two different ways: </p>
+</p><!-- l. 3103 --><p class='indent'>    Define a perturbation of \(\rho _0\) by \(\rho _0 \rightarrow \rho _t = (\bX _t)_{\sharp }\rho _0\), then \(\rho _t\) satisfies the continuity equation \begin {align*}  \partial _t \rho _t + \nabla \cdot (\rho _t \bv _t) = 0.  \end {align*}
+</p><!-- l. 3107 --><p class='indent'>    At \(t=0\), it gives <a class="eq-target" id="eq-eqn-twofaces_identity-5-39"></a>\begin {align} \tag {5.39} \label {eqn:twofaces_identity} \partial _t|_{t=0}\rho _t = \dot {\rho }_0 = - \nabla \cdot (\rho _0\bv _0).  \end {align}
+</p><!-- l. 3111 --><p class='indent'>    This shows that a single tangent direction may be written in two different ways: </p>
      <ul class='itemize1'>
      <li class='itemize'><span class='cmbx-10x-x-109'>Eulerian scalar face: </span>the density derivative \(\sigma = \partial _t\rho _t|_{t=0}\), which is a scalar distribution;
      </li>
      <li class='itemize'><span class='cmbx-10x-x-109'>Lagrangian velocity face: </span>the velocity field \(\bv _0\), which is a vector field in \(L^2(\rho ;\R ^n)\).</li></ul>
-<!-- l. 2642 --><p class='noindent'>They are not two different tangent vectors, but two coordinate descriptions of the same tangent direction, linked
+<!-- l. 3116 --><p class='noindent'>They are not two different tangent vectors, but two coordinate descriptions of the same tangent direction, linked
 by \(\sigma = -\nabla \cdot (\rho _0\bv _0)\).
 </p>
     <div class='newtheorem'>
-<!-- l. 2644 --><p class='noindent'><span class='head'>
+<!-- l. 3118 --><p class='noindent'><span class='head'>
 <a id='x24-34001r5'></a>
 <span class='cmbx-10x-x-109'>Remark 5.4.5 </span>(Why the velocity representation is preferred in \(W_2\))<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The</span> \(W_2\) <span class='cmti-10x-x-109'>metric is built from kinetic
 energy. The squared norm of a tangent vector</span> \(\sigma \) <span class='cmti-10x-x-109'>is measured by </span>\[ \|\sigma \|_{T_{\rho _0}}^2 = \inf _{\sigma = -\nabla \cdot (\rho _0\bv _0)}\int _{\R ^n} \|\bv _0(\bx )\|_2^2\,\rho _0(\bx )\,\dd \bx , \] <span class='cmti-10x-x-109'>Thus the geometry naturally pairs with
 velocity fields, not directly with arbitrary scalar perturbations.</span>
+
 </p>
     </div>
-<!-- l. 2650 --><p class='indent'>
-</p><!-- l. 2652 --><p class='indent'>    On the other hand, the scalar face is still useful. If one insists on describing tangent directions by \(\sigma \), then \(\sigma \)
+<!-- l. 3124 --><p class='indent'>
+</p><!-- l. 3126 --><p class='indent'>    On the other hand, the scalar face is still useful. If one insists on describing tangent directions by \(\sigma \), then \(\sigma \)
 is not arbitrary, but must be realizable as in (<a class='eqref-fixed' href='#eq-eqn-twofaces_identity-5-39' title='eqn:twofaces_identity'>5.39</a>). Among all such \(v\), the Wasserstein geometry selects the
 minimal \(L^2(\rho )\) representative, which in the smooth setting is a gradient field.
-</p><!-- l. 2655 --><p class='indent'>    Now we consider the Wasserstein gradient for \(F[\rho ]\). The Wasserstein gradient is defined using the \(W_2\) metric, so
+</p><!-- l. 3129 --><p class='indent'>    Now we consider the Wasserstein gradient for \(F[\rho ]\). The Wasserstein gradient is defined using the \(W_2\) metric, so
 it must live in the tangent space, hence it is represented by a vector field. More precisely, a vector field \(g\in L^2(\rho ;\R ^n)\) is the
 Wasserstein gradient of \(F\) at \(\rho \) if for every admissible flow perturbation \(\bx \rightarrow \bX _t\) (driven by \(\bv _t\) through \(\dot {\bX }_t = \bv _t(\bX _t)\)) one has
-<a id='eq-eq-Wgrad-def-5-40'></a>\begin {align} \tag {5.40} \label {eq:Wgrad-def} \left .\frac {\dd }{\dd t}\right |_{t=0} F[\rho _t] = \int _{\R ^n} g(\bx )\cdot \bv _0(\bx )\,\rho _0(\bx )\,\dd \bx , \qquad \forall \ \partial _t\rho _t|_{t=0}=-\nabla \cdot (\rho _0 \bv _0).  \end {align}
-
-</p><!-- l. 2661 --><p class='indent'>    We then write \(g = \nabla _W F(\rho _0)\).
-</p><!-- l. 2663 --><p class='indent'>    We can also consider a linear flow perturbation to derive the Wasserstein gradient. Let the perturbation
+<a class="eq-target" id="eq-eq-Wgrad-def-5-40"></a>\begin {align} \tag {5.40} \label {eq:Wgrad-def} \left .\frac {\dd }{\dd t}\right |_{t=0} F[\rho _t] = \int _{\R ^n} g(\bx )\cdot \bv _0(\bx )\,\rho _0(\bx )\,\dd \bx , \qquad \forall \ \partial _t\rho _t|_{t=0}=-\nabla \cdot (\rho _0 \bv _0).  \end {align}
+</p><!-- l. 3135 --><p class='indent'>    We then write \(g = \nabla _W F(\rho _0)\).
+</p><!-- l. 3137 --><p class='indent'>    We can also consider a linear flow perturbation to derive the Wasserstein gradient. Let the perturbation
 be \(\rho \rightarrow \rho _{\epsilon } = (\mathrm {Id} + \epsilon \xi )_{\sharp }\rho \), then one has that \begin {align*}  \frac {\dd }{\dd \epsilon }(\mathrm {Id} + \epsilon \xi )(\bx ) = \bv _{\epsilon }(\bx + \epsilon \xi (\bx )), \quad \partial _{\epsilon } \rho _{\epsilon } = -\nabla \cdot (\rho _{\epsilon }\bv _{\epsilon }).  \end {align*}
-</p><!-- l. 2667 --><p class='indent'>    At \(\epsilon = 0\), we have \(\partial _{\epsilon }|_{\epsilon = 0} \rho _{\epsilon } = -\nabla \cdot (\rho \bv _0) = -\nabla \cdot (\rho \xi )\). In this case, the Wasserstein gradient is defined as: <a id='eq-eq-Wgrad-def2-5-41'></a>\begin {align} \tag {5.41} \label {eq:Wgrad-def2} \left .\frac {\dd }{\dd \epsilon }\right |_{\epsilon =0} F[\rho _{\epsilon }] = \int _{\R ^n} \nabla _W F[\rho ]\cdot \xi (\bx )\,\rho (\dd \bx ), \qquad \forall \ \partial _{\epsilon }\rho _\epsilon |_{\epsilon =0}=-\nabla \cdot (\rho \xi ).  \end {align}
-</p><!-- l. 2673 --><p class='indent'>    Similar to the ordinary first variation, nonlinearly perturbed flow (<a class='eqref-fixed' href='#eq-eq-Wgrad-def-5-40' title='eq:Wgrad-def'>5.40</a>) and linearly perturbed flow (<a class='eqref-fixed' href='#eq-eq-Wgrad-def2-5-41' title='eq:Wgrad-def2'>5.41</a>)
+</p><!-- l. 3141 --><p class='indent'>    At \(\epsilon = 0\), we have \(\partial _{\epsilon }|_{\epsilon = 0} \rho _{\epsilon } = -\nabla \cdot (\rho \bv _0) = -\nabla \cdot (\rho \xi )\). In this case, the Wasserstein gradient is defined as: <a class="eq-target" id="eq-eq-Wgrad-def2-5-41"></a>\begin {align} \tag {5.41} \label {eq:Wgrad-def2} \left .\frac {\dd }{\dd \epsilon }\right |_{\epsilon =0} F[\rho _{\epsilon }] = \int _{\R ^n} \nabla _W F[\rho ]\cdot \xi (\bx )\,\rho (\dd \bx ), \qquad \forall \ \partial _{\epsilon }\rho _\epsilon |_{\epsilon =0}=-\nabla \cdot (\rho \xi ).  \end {align}
+</p><!-- l. 3147 --><p class='indent'>    Similar to the ordinary first variation, nonlinearly perturbed flow (<a class='eqref-fixed' href='#eq-eq-Wgrad-def-5-40' title='eq:Wgrad-def'>5.40</a>) and linearly perturbed flow (<a class='eqref-fixed' href='#eq-eq-Wgrad-def2-5-41' title='eq:Wgrad-def2'>5.41</a>)
 generates the identical Wasserstein gradient.
 </p>
     <div class='newtheorem'>
-<!-- l. 2677 --><p class='noindent'><span class='head'>
+<!-- l. 3151 --><p class='noindent'><span class='head'>
 <a id='x24-34002r6'></a>
 <span class='cmbx-10x-x-109'>Remark 5.4.6 </span>(Density perturbation induced by a velocity field)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Take a smooth vector field</span> \(\xi : \Rn \rightarrow \Rn \) <span class='cmti-10x-x-109'>and
 define perturbation </span>\[ \rho \rightarrow \rho _{\epsilon } = (\mathrm {Id} + \epsilon \xi )_{\sharp }\rho , \] <span class='cmti-10x-x-109'>this perturbation automatically preserves total mass and nonnegativity. It is the
@@ -322,119 +293,126 @@ first order and get </span>\[ \frac {\dd }{\dd \epsilon } \Big |_{\epsilon = 0} 
 linearization of the continuity equation.</span>
 </p>
     </div>
-<!-- l. 2691 --><p class='indent'>
-</p><!-- l. 2695 --><p class='indent'>    The ordinary first variation \(\frac {\delta F}{\delta \rho }\) and the Wasserstein gradient are closely related. Insert the continuity
+<!-- l. 3165 --><p class='indent'>
+</p>
+    <div class='revision'>
+<!-- l. 3168 --><p class='indent'>    Here \(\rho -\epsilon \nabla \cdot (\rho \xi )\) denotes the first order approximation and not, in general, the perturbed probability
+measure itself. The latter is \((\id +\epsilon \xi )_\sharp \rho \). It is nonnegative even when the first order expression is only a
+distribution.
+</p>
+    </div>
+<!-- l. 3174 --><p class='indent'>    The ordinary first variation \(\frac {\delta F}{\delta \rho }\) and the Wasserstein gradient are closely related. Insert the continuity
 equation variation into the ordinary first variation: \[ \left .\frac {\dd }{\dd t}\right |_{t=0} F[\rho _t] = \int \deldrho {F}\,\frac {\partial \rho _t}{\partial t}\Big |_{t=0}\,\dd \bx = -\int \deldrho {F}\,\nabla \cdot (\rho \xi )\,\dd \bx = \int _{\R ^n} \nabla \!\left (\deldrho {F}\right )\cdot \xi (\bx ) \rho (\mathrm {d}\bx ). \] from which we obtain the fundamental identity
-<a id='eq-eq-main-relation-5-42'></a>\begin {equation}  \nabla _W F(\rho )=\nabla \!\left (\deldrho {F}\right ). \tag {5.42} \label {eq:main-relation}  \end {equation}<a id='x24-34003r1'></a>
-</p><!-- l. 2708 --><p class='indent'>    So the ordinary first variation is a scalar potential, while the Wasserstein gradient is the corresponding
+
+<a class="eq-target" id="eq-eq-main-relation-5-42"></a>\begin {equation}  \nabla _W F(\rho )=\nabla \!\left (\deldrho {F}\right ). \tag {5.42} \label {eq:main-relation}  \end {equation}<a id='x24-34003r1'></a>
+</p><!-- l. 3187 --><p class='indent'>    So the ordinary first variation is a scalar potential, while the Wasserstein gradient is the corresponding
 tangent vector field obtained by taking its spatial gradient.
 </p>
     <div class='newtheorem'>
-<!-- l. 2710 --><p class='noindent'><span class='head'>
+<!-- l. 3189 --><p class='noindent'><span class='head'>
 <a id='x24-34004r7'></a>
 <span class='cmbx-10x-x-109'>Remark 5.4.7.</span>  </span><span class='cmti-10x-x-109'>Scalar tangent form of the Wasserstein gradient If one wants the steepest ascent
 direction in the scalar tangent representation, then combine</span> (<a class='eqref-fixed' href='#eq-eq-main-relation-5-42' title='eq:main-relation'>5.42</a>) <span class='cmti-10x-x-109'>with </span>(<a class='eqref-fixed' href='#eq-eqn-twofaces_identity-5-39' title='eqn:twofaces_identity'>5.39</a>)<span class='cmti-10x-x-109'>: </span>\[ \grad _W F[\rho ] = -\nabla \cdot \!\left (\rho \,\gradw F(\rho )\right ) = -\nabla \cdot \!\left (\rho \,\nabla \!\left (\deldrho {F}\right )\right ). \] <span class='cmti-10x-x-109'>For steepest descent, one
 takes the negative of this direction.</span>
 </p>
     </div>
-<!-- l. 2717 --><p class='indent'>
-</p><!-- l. 2720 --><p class='indent'>    Alternatively, we can also define the scalar tangent form of the Wasserstein gradient \(\grad _W F[\rho ]\) directly from the
+<!-- l. 3196 --><p class='indent'>
+</p><!-- l. 3199 --><p class='indent'>    Alternatively, we can also define the scalar tangent form of the Wasserstein gradient \(\grad _W F[\rho ]\) directly from the
 viewpoint of calculus of variations.
-
 </p>
     <div class='newtheorem'>
-<!-- l. 2723 --><p class='noindent'><span class='head'>
+<!-- l. 3202 --><p class='noindent'><span class='head'>
 <a id='x24-34005r8'></a>
 <span class='cmbx-10x-x-109'>Definition 5.4.8 </span>(Wasserstein gradient in scalar form)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given a functional </span>\( F : \mathcal {P}_2(\Omega ) \to \mathbb {R} \)<span class='cmti-10x-x-109'>, its gradient with respect to the
 Wasserstein scalar product at </span>\( \bar {\rho } \in \mathcal {P}_2(\Omega ) \) <span class='cmti-10x-x-109'>is the unique function </span>\( \mathrm {grad}_{W} F[\bar {\rho }] \) <span class='cmti-10x-x-109'>(if it exists) such that </span>\begin {align}  \left \langle \mathrm {grad}_{W} F[\bar {\rho }], \frac {\partial \rho _\epsilon }{\partial \epsilon } \bigg |_{\epsilon =0} \right \rangle _{T_{\bar {\rho }}} = \frac {\mathrm {d}}{\mathrm {d}\epsilon } F[\rho _\epsilon ]:= \left \langle \frac {\delta \mathcal {F}[\bar {\rho }]}{\delta \rho }, \frac {\partial \rho _\epsilon }{\partial \epsilon } \bigg |_{\epsilon =0} \right \rangle _{L^2}  \tag {5.43} \end {align}
-</p><!-- l. 2733 --><p class='indent'>    <span class='cmti-10x-x-109'>for any smooth curve </span>\( \rho _\epsilon : (-\epsilon _0, \epsilon _0) \to \mathcal {P}(\Omega ) \) <span class='cmti-10x-x-109'>with </span>\( \rho _0 = \bar {\rho } \)<span class='cmti-10x-x-109'>. In other words, for any given tangent (test) vector</span> \(h\in T_{\bar {\rho }}\)<span class='cmti-10x-x-109'>, </span>\( \mathrm {grad}_{W} F[\bar {\rho }] \) <span class='cmti-10x-x-109'>is defined by</span>
+</p><!-- l. 3212 --><p class='indent'>    <span class='cmti-10x-x-109'>for any smooth curve </span>\( \rho _\epsilon : (-\epsilon _0, \epsilon _0) \to \mathcal {P}(\Omega ) \) <span class='cmti-10x-x-109'>with </span>\( \rho _0 = \bar {\rho } \)<span class='cmti-10x-x-109'>. In other words, for any given tangent (test) vector</span> \(h\in T_{\bar {\rho }}\)<span class='cmti-10x-x-109'>, </span>\( \mathrm {grad}_{W} F[\bar {\rho }] \) <span class='cmti-10x-x-109'>is defined by</span>
 \begin {align}  \left \langle \mathrm {grad}_{W} F[\bar {\rho }], h \right \rangle _{T_{\bar {\rho }}} = \left \langle \frac {\delta \mathcal {F}[\bar {\rho }]}{\delta \rho }, h \right \rangle _{L^2}.  \tag {5.44} \end {align}
 </p>
     </div>
-<!-- l. 2738 --><p class='indent'>
+<!-- l. 3217 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 2740 --><p class='noindent'><span class='head'>
+<!-- l. 3219 --><p class='noindent'><span class='head'>
 <a id='x24-34006r9'></a>
 <span class='cmbx-10x-x-109'>Lemma 5.4.9.</span>  </span><span class='cmti-10x-x-109'>Wasserstein gradient has an explicit expression </span>\[ \mathrm {grad}_W F(\bar {\rho }) = -\nabla \cdot \left ( \bar {\rho } \nabla \frac {\delta F[\bar {\rho }]}{\delta \rho } \right ). \]
-</p>
-    </div>
-<!-- l. 2745 --><p class='indent'>
-</p>
-    <div class='proof'>
-<!-- l. 2748 --><p class='indent'>    <span class='head'>
-<span class='cmti-10x-x-109'>Proof.</span> </span>Denoting by \( \psi _h \) the Wasserstein potential of \(h\) with respect to \(\bar {\rho }\), namely, the solution of \( \text {div}(\bar {\rho } \nabla \psi ) = -h \) with zero
-Neumann boundary conditions, we have \begin {align*}  \left \langle \text {grad}_{W} F[\bar {\rho }], h \right \rangle _{T_{\bar {\rho }}} = \left \langle \frac {\delta F[\bar {\rho }]}{\delta \rho }, h \right \rangle _{L^2} = -\int _\Omega \frac {\delta F[\bar {\rho }]}{\delta \rho } \nabla \cdot (\bar {\rho } \nabla \psi _h) \dx = \int _\Omega \nabla \left ( \frac {\delta F[\bar {\rho }]}{\delta \rho } \right ) \cdot \nabla \psi _h \, \bar {\rho } \, \dx .  \end {align*}
-</p><!-- l. 2755 --><p class='indent'>    Comparing LHS and RHS of the above equation, and owing to the definition of the Wasserstein scalar
-product (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_scalarproduct-5-29' title='eqn:Wasserstein_scalarproduct'>5.29</a>), We obtain that, since \(\psi _h\) is the Wasserstein potential of \(h\), \(\frac {\delta F[\bar {\rho }]}{\delta \rho }\) must be the Wasserstein potential of \(\text {grad}_{W} F[\bar {\rho }]\),
-which implies that \begin {align*}  \text {grad}_{W} F[\bar {\rho }] = -\nabla \cdot \left ( \bar {\rho } \nabla \frac {\delta F[\bar {\rho }]}{\delta \rho } \right ).  \end {align*}
-</p><!-- l. 2760 --><p class='indent'>    Another way to derive the Wasserstein gradient is to using the Wasserstein scalar product notation in
-(<a class='eqref-fixed' href='#eq-eqn-Wasserstein_scalarproduct02-5-30' title='eqn:Wasserstein_scalarproduct02'>5.30</a>), then we have \begin {align*}  &amp;\left \langle \grad _{W} F[\bar {\rho }], h \right \rangle _{T_{\bar {\rho }}} = \left \langle (-\Delta _{\bar {\rho }})^{-1} \grad _{W} F[\bar {\rho }], h \right \rangle _{L^2} = \left \langle \frac {\delta F[\bar {\rho }]}{\delta \rho }, h \right \rangle _{L^2}  \end {align*}
-</p><!-- l. 2766 --><p class='indent'>    which implies that \begin {align*}  (-\Delta _{\bar {\rho }})^{-1} \grad _{W} F[\bar {\rho }] = \frac {\delta F[\bar {\rho }]}{\delta \rho } \Longrightarrow \grad _{W} F[\bar {\rho }] = -\Delta _{\bar {\rho }} \frac {\delta F[\bar {\rho }]}{\delta \rho }.  \end {align*}
-</p><!-- l. 2771 --><p class='indent'>    Proof is completed.                                                                                                    □
 
 </p>
     </div>
+<!-- l. 3224 --><p class='indent'>
+</p>
+    <div class='proof'>
+<!-- l. 3227 --><p class='indent'>    <span class='head'>
+<span class='cmti-10x-x-109'>Proof.</span> </span>Denoting by \( \psi _h \) the Wasserstein potential of \(h\) with respect to \(\bar {\rho }\), namely, the solution of \( \text {div}(\bar {\rho } \nabla \psi ) = -h \) with zero
+Neumann boundary conditions, we have \begin {align*}  \left \langle \text {grad}_{W} F[\bar {\rho }], h \right \rangle _{T_{\bar {\rho }}} = \left \langle \frac {\delta F[\bar {\rho }]}{\delta \rho }, h \right \rangle _{L^2} = -\int _\Omega \frac {\delta F[\bar {\rho }]}{\delta \rho } \nabla \cdot (\bar {\rho } \nabla \psi _h) \dx = \int _\Omega \nabla \left ( \frac {\delta F[\bar {\rho }]}{\delta \rho } \right ) \cdot \nabla \psi _h \, \bar {\rho } \, \dx .  \end {align*}
+</p><!-- l. 3234 --><p class='indent'>    Comparing LHS and RHS of the above equation, and owing to the definition of the Wasserstein scalar
+product (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_scalarproduct-5-29' title='eqn:Wasserstein_scalarproduct'>5.29</a>), We obtain that, since \(\psi _h\) is the Wasserstein potential of \(h\), \(\frac {\delta F[\bar {\rho }]}{\delta \rho }\) must be the Wasserstein potential of \(\text {grad}_{W} F[\bar {\rho }]\),
+which implies that \begin {align*}  \text {grad}_{W} F[\bar {\rho }] = -\nabla \cdot \left ( \bar {\rho } \nabla \frac {\delta F[\bar {\rho }]}{\delta \rho } \right ).  \end {align*}
+</p><!-- l. 3239 --><p class='indent'>    Another way to derive the Wasserstein gradient is to using the Wasserstein scalar product notation in
+(<a class='eqref-fixed' href='#eq-eqn-Wasserstein_scalarproduct02-5-30' title='eqn:Wasserstein_scalarproduct02'>5.30</a>), then we have \begin {align*}  &amp;\left \langle \grad _{W} F[\bar {\rho }], h \right \rangle _{T_{\bar {\rho }}} = \left \langle (-\Delta _{\bar {\rho }})^{-1} \grad _{W} F[\bar {\rho }], h \right \rangle _{L^2} = \left \langle \frac {\delta F[\bar {\rho }]}{\delta \rho }, h \right \rangle _{L^2}  \end {align*}
+</p><!-- l. 3245 --><p class='indent'>    which implies that \begin {align*}  (-\Delta _{\bar {\rho }})^{-1} \grad _{W} F[\bar {\rho }] = \frac {\delta F[\bar {\rho }]}{\delta \rho } \Longrightarrow \grad _{W} F[\bar {\rho }] = -\Delta _{\bar {\rho }} \frac {\delta F[\bar {\rho }]}{\delta \rho }.  \end {align*}
+</p><!-- l. 3250 --><p class='indent'>    Proof is completed.                                                                                                    □
+</p>
+    </div>
     <div class='newtheorem'>
-<!-- l. 2774 --><p class='noindent'><span class='head'>
+<!-- l. 3253 --><p class='noindent'><span class='head'>
 <a id='x24-34007r10'></a>
 <span class='cmbx-10x-x-109'>Example 5.4.10.</span>  </span><span class='cmti-10x-x-109'>Take</span> \(F[\rho ] = \int _{\Omega } U(\rho ) \dx \)<span class='cmti-10x-x-109'>, then </span>\[ \mathrm {grad}_{W} F[\bar {\rho }] = -\mathrm {div} \big ( \bar {\rho } \nabla U'(\bar {\rho }) \big ) = -\mathrm {div} \big ( \bar {\rho } U''(\bar {\rho }) \nabla \bar {\rho } \big ). \]
 </p>
     </div>
-<!-- l. 2780 --><p class='indent'>
+<!-- l. 3259 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 2782 --><p class='noindent'><span class='head'>
+<!-- l. 3261 --><p class='noindent'><span class='head'>
 <a id='x24-34008r11'></a>
 <span class='cmbx-10x-x-109'>Example 5.4.11.</span>  </span><span class='cmti-10x-x-109'>Take</span> \(F[\rho ]=\int _{\Omega }\rho (x)V(x) \dx \)<span class='cmti-10x-x-109'>, then </span>\begin {align*}  \mathrm {grad}_W F[\bar {\rho }] = - \nabla \cdot (\bar {\rho }\nabla V).  \end {align*}
 </p>
+
     </div>
-<!-- l. 2787 --><p class='indent'>
+<!-- l. 3266 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 2789 --><p class='noindent'><span class='head'>
+<!-- l. 3268 --><p class='noindent'><span class='head'>
 <a id='x24-34009r12'></a>
 <span class='cmbx-10x-x-109'>Example 5.4.12.</span>  </span><span class='cmti-10x-x-109'>Take </span>\( F[\rho ] = \frac {1}{2} \int \int \rho (x) \rho (y) W(x-y) \, \dx \, \mathrm {d}\mathbf {y} \) <span class='cmti-10x-x-109'>with </span>\( W : \mathbb {R}^d \to \mathbb {R} \) <span class='cmti-10x-x-109'>such that </span>\( W(\mathbf {z}) = W(-\mathbf {z}) \)<span class='cmti-10x-x-109'>, then its first </span>\( L^2 \) <span class='cmti-10x-x-109'>variation at </span>\( \bar {\rho } \) <span class='cmti-10x-x-109'>is </span>\begin {align*}  \frac {\delta F[\bar {\rho }]}{\delta \rho }(\mathbf {x}) = W \ast \bar {\rho }(\mathbf {x}) = \int _\Omega W(\mathbf {x}-\mathbf {y}) \rho (\mathbf {y}) \, \mathrm {d}\mathbf {y},  \end {align*}
-</p><!-- l. 2795 --><p class='indent'>    <span class='cmti-10x-x-109'>where </span>\( \ast \) <span class='cmti-10x-x-109'>denotes the convolution, and therefore the Wasserstein gradient of </span>\( F \) <span class='cmti-10x-x-109'>is </span>\begin {align*}  \mathrm {grad}_{W} F[\bar {\rho }] = -\mathrm {div}\big ((\nabla W \ast \bar {\rho }) \bar {\rho } \big ).  \end {align*}
+</p><!-- l. 3274 --><p class='indent'>    <span class='cmti-10x-x-109'>where </span>\( \ast \) <span class='cmti-10x-x-109'>denotes the convolution, and therefore the Wasserstein gradient of </span>\( F \) <span class='cmti-10x-x-109'>is </span>\begin {align*}  \mathrm {grad}_{W} F[\bar {\rho }] = -\mathrm {div}\big ((\nabla W \ast \bar {\rho }) \bar {\rho } \big ).  \end {align*}
 </p>
     </div>
-<!-- l. 2799 --><p class='indent'>
-</p><!-- l. 2802 --><p class='indent'>    In the following example, we consider the Wasserstein gradient for \(\frac 12\,\W ^2(\rho ,\mu )\). Since this result is so important, we
+<!-- l. 3278 --><p class='indent'>
+</p><!-- l. 3281 --><p class='indent'>    In the following example, we consider the Wasserstein gradient for \(\frac 12\,\W ^2(\rho ,\mu )\). Since this result is so important, we
 will list the result as a theorem.
 </p>
     <div class='newtheorem'>
-
-<!-- l. 2804 --><p class='noindent'><span class='head'>
+<!-- l. 3283 --><p class='noindent'><span class='head'>
 <a id='x24-34010r13'></a>
 <span class='cmbx-10x-x-109'>Theorem 5.4.13.</span>  </span><span class='cmti-10x-x-109'>Let </span>\[ F(\rho ) = \frac 12 W_2^2(\rho ,\sigma ), \] <span class='cmti-10x-x-109'>where</span> \(\sigma \in \mathcal P_2(\R ^n)\) <span class='cmti-10x-x-109'>is fixed. Assume that</span> \(\rho \ll \mathcal L^n\)<span class='cmti-10x-x-109'>, so that the optimal transport from</span> \(\rho \) <span class='cmti-10x-x-109'>to</span> \(\sigma \) <span class='cmti-10x-x-109'>is induced by
 the Brenier map </span>\[ T = T_{\rho \to \sigma },\qquad T_\#\rho = \sigma . \] <span class='cmti-10x-x-109'>Then the Wasserstein gradient of</span> \(F\) <span class='cmti-10x-x-109'>at</span> \(\rho \) <span class='cmti-10x-x-109'>is given by </span>\begin {align}  \gradw F(\rho ) = \id - T_{\rho \to \sigma } \qquad \text {in } L^2(\rho ;\R ^n).  \tag {5.45} \end {align}
-</p><!-- l. 2818 --><p class='indent'>    <span class='cmti-10x-x-109'>Equivalently, if</span> \(\phi \) <span class='cmti-10x-x-109'>is a Kantorovich potential for the quadratic cost</span> \(c(\bx ,\by )=\frac 12|\bx -\by |^2\)<span class='cmti-10x-x-109'>, then </span>\[ \gradw F(\rho )=\nabla \phi , \qquad T_{\rho \to \sigma }(\bx )=\bx -\nabla \phi (\bx ) \quad \rho \text {-a.e.} \]
+</p><!-- l. 3297 --><p class='indent'>    <span class='cmti-10x-x-109'>Equivalently, if</span> \(\phi \) <span class='cmti-10x-x-109'>is a Kantorovich potential for the quadratic cost</span> \(c(\bx ,\by )=\frac 12|\bx -\by |^2\)<span class='cmti-10x-x-109'>, then </span>\[ \gradw F(\rho )=\nabla \phi , \qquad T_{\rho \to \sigma }(\bx )=\bx -\nabla \phi (\bx ) \quad \rho \text {-a.e.} \]
 </p>
     </div>
-<!-- l. 2825 --><p class='indent'>
+<!-- l. 3304 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 2828 --><p class='indent'>    <span class='head'>
+<!-- l. 3307 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>To prove the formula for the Wasserstein gradient, it suffices to compute the derivative of \(F\)
 along perturbations of the form \[ \rho _t = (\id + t\xi )_\#\rho , \qquad \xi \in C_c^{\infty }(\R ^n;\R ^n), \] and show that \[ \left .\frac {\dd }{\dd t}\right |_{t=0} F(\rho _t) = \int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ). \] By the definition of the Wasserstein gradient, this
 will imply \[ \gradw F(\rho )=\id -T. \]
-</p><!-- l. 2844 --><p class='indent'>    Set \[ X_t(\bx )=\bx +t\xi (\bx ), \qquad \rho _t=(X_t)_\#\rho . \]
-</p><!-- l. 2851 --><p class='noindent'><span class='cmbx-10x-x-109'>Step I (an upper bound)</span>. Since \(T_\#\rho =\sigma \), the plan \[ \gamma _t := (X_t,T)_\#\rho \] is an admissible transport plan between \(\rho _t\) and \(\sigma \). Therefore, \[ \frac 12 W_2^2(\rho _t,\sigma ) \le \int _{\R ^n\times \R ^n} \frac 12 |\bx -\by |^2\,\dd \gamma _t(\bx ,\by ) = \int _{\R ^n} \frac 12 |X_t(\bx )-T(\bx )|^2\,\dd \rho (\bx ). \]
-Expanding the square gives \[ \frac 12 |X_t(\bx )-T(\bx )|^2 = \frac 12 |\bx -T(\bx )|^2 + t\,(\bx -T(\bx ))\cdot \xi (\bx ) + \frac {t^2}{2}|\xi (\bx )|^2. \] Hence \[ F(\rho _t) \le F(\rho ) + t\int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ) + \frac {t^2}{2}\int _{\R ^n}|\xi (\bx )|^2\,\dd \rho (\bx ). \] Therefore, <a id='eq-eq-upperbound-5-46'></a>\begin {equation} \tag {5.46} \label {eq:upperbound} \limsup _{t\to 0} \frac {F(\rho _t)-F(\rho )}{t} \le \int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ).  \end {equation}<a id='x24-34011r2'></a>
-</p><!-- l. 2894 --><p class='noindent'><span class='cmbx-10x-x-109'>Step II (a lower bound from Kantorovich duality)</span>. Let \(\phi \) be a Kantorovich potential for the pair \((\rho ,\sigma )\)
+</p><!-- l. 3323 --><p class='indent'>    Set \[ X_t(\bx )=\bx +t\xi (\bx ), \qquad \rho _t=(X_t)_\#\rho . \]
+
+</p><!-- l. 3330 --><p class='noindent'><span class='cmbx-10x-x-109'>Step I (an upper bound)</span>. Since \(T_\#\rho =\sigma \), the plan \[ \gamma _t := (X_t,T)_\#\rho \] is an admissible transport plan between \(\rho _t\) and \(\sigma \). Therefore, \[ \frac 12 W_2^2(\rho _t,\sigma ) \le \int _{\R ^n\times \R ^n} \frac 12 |\bx -\by |^2\,\dd \gamma _t(\bx ,\by ) = \int _{\R ^n} \frac 12 |X_t(\bx )-T(\bx )|^2\,\dd \rho (\bx ). \]
+Expanding the square gives \[ \frac 12 |X_t(\bx )-T(\bx )|^2 = \frac 12 |\bx -T(\bx )|^2 + t\,(\bx -T(\bx ))\cdot \xi (\bx ) + \frac {t^2}{2}|\xi (\bx )|^2. \] Hence \[ F(\rho _t) \le F(\rho ) + t\int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ) + \frac {t^2}{2}\int _{\R ^n}|\xi (\bx )|^2\,\dd \rho (\bx ). \] Therefore, <a class="eq-target" id="eq-eq-upperbound-5-46"></a>\begin {equation} \tag {5.46} \label {eq:upperbound} \limsup _{t\to 0} \frac {F(\rho _t)-F(\rho )}{t} \le \int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ).  \end {equation}<a id='x24-34011r2'></a>
+</p><!-- l. 3373 --><p class='noindent'><span class='cmbx-10x-x-109'>Step II (a lower bound from Kantorovich duality)</span>. Let \(\phi \) be a Kantorovich potential for the pair \((\rho ,\sigma )\)
 associated with the cost \[ c(\bx ,\by )=\frac 12|\bx -\by |^2. \] Let \(\phi ^c\) denote the \(c\)-transform. Then \begin {align*}  F(\rho ) &amp;= \sup _{\phi \oplus \psi \le c} \int _{\R ^n} \phi (\bx )\,\dd \rho (\bx ) + \int _{\R ^n} \psi (\by )\,\dd \sigma (\by ) \\ &amp;= \sup _{\phi } \int _{\R ^n} \phi (\bx )\,\dd \rho (\bx ) + \int _{\R ^n} \phi ^c(\by )\,\dd \sigma (\by ),  \end {align*}
-</p><!-- l. 2905 --><p class='indent'>    and for every \(\eta \in \mathcal P_2(\R ^n)\), \[ F(\eta )=\frac 12 W_2^2(\eta ,\sigma ) \ge \int _{\R ^n}\phi \,\dd \eta + \int _{\R ^n}\phi ^c\,\dd \sigma . \] Applying this with \(\eta =\rho _t\), we obtain \[ F(\rho _t)-F(\rho ) \ge \int _{\R ^n}\phi \,\dd \rho _t - \int _{\R ^n}\phi \,\dd \rho . \] Since \(\rho _t=(X_t)_\#\rho \), \[ \int _{\R ^n}\phi \,\dd \rho _t = \int _{\R ^n} \phi (X_t(\bx ))\,\dd \rho (\bx ). \] Thus, \[ F(\rho _t)-F(\rho ) \ge \int _{\R ^n}\bigl [\phi (\bx +t\xi (\bx )) - \phi (\bx )\bigr ] \,\dd \rho (\bx ). \] Dividing by \(t\) and letting \(t\to 0\), we obtain
-formally, and rigorously under the standard differentiability assumptions on \(\phi \), <a id='eq-eq-lowerbound1-5-47'></a>\begin {equation} \tag {5.47} \label {eq:lowerbound1} \liminf _{t\to 0} \frac {F(\rho _t)-F(\rho )}{t} \ge \int _{\R ^n} \nabla \phi (\bx )\cdot \xi (\bx )\,\dd \rho (\bx ).  \end {equation}<a id='x24-34012r3'></a>
-</p><!-- l. 2938 --><p class='noindent'><span class='cmbx-10x-x-109'>Step III (identify the gradient)</span>. For the quadratic cost, the Brenier map and the Kantorovich
-potential are related by \[ T(\bx )=\bx -\nabla \phi (\bx ) \qquad \rho \text {-a.e.} \] Hence \[ \nabla \phi (\bx )=\bx -T(\bx ). \] Substituting this into (<a class='eqref-fixed' href='#eq-eq-lowerbound1-5-47' title='eq:lowerbound1'>5.47</a>), we find <a id='eq-eq-lowerbound2-5-48'></a>\begin {equation} \tag {5.48} \label {eq:lowerbound2} \liminf _{t\to 0} \frac {F(\rho _t)-F(\rho )}{t} \ge \int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ).  \end {equation}<a id='x24-34013r4'></a> Combining (<a class='eqref-fixed' href='#eq-eq-upperbound-5-46' title='eq:upperbound'>5.46</a>) and (<a class='eqref-fixed' href='#eq-eq-lowerbound2-5-48' title='eq:lowerbound2'>5.48</a>), we
+</p><!-- l. 3384 --><p class='indent'>    and for every \(\eta \in \mathcal P_2(\R ^n)\), \[ F(\eta )=\frac 12 W_2^2(\eta ,\sigma ) \ge \int _{\R ^n}\phi \,\dd \eta + \int _{\R ^n}\phi ^c\,\dd \sigma . \] Applying this with \(\eta =\rho _t\), we obtain \[ F(\rho _t)-F(\rho ) \ge \int _{\R ^n}\phi \,\dd \rho _t - \int _{\R ^n}\phi \,\dd \rho . \] Since \(\rho _t=(X_t)_\#\rho \), \[ \int _{\R ^n}\phi \,\dd \rho _t = \int _{\R ^n} \phi (X_t(\bx ))\,\dd \rho (\bx ). \] Thus, \[ F(\rho _t)-F(\rho ) \ge \int _{\R ^n}\bigl [\phi (\bx +t\xi (\bx )) - \phi (\bx )\bigr ] \,\dd \rho (\bx ). \] Dividing by \(t\) and letting \(t\to 0\), we obtain
+formally, and rigorously under the standard differentiability assumptions on \(\phi \), <a class="eq-target" id="eq-eq-lowerbound1-5-47"></a>\begin {equation} \tag {5.47} \label {eq:lowerbound1} \liminf _{t\to 0} \frac {F(\rho _t)-F(\rho )}{t} \ge \int _{\R ^n} \nabla \phi (\bx )\cdot \xi (\bx )\,\dd \rho (\bx ).  \end {equation}<a id='x24-34012r3'></a>
+</p><!-- l. 3417 --><p class='noindent'><span class='cmbx-10x-x-109'>Step III (identify the gradient)</span>. For the quadratic cost, the Brenier map and the Kantorovich
+potential are related by \[ T(\bx )=\bx -\nabla \phi (\bx ) \qquad \rho \text {-a.e.} \] Hence \[ \nabla \phi (\bx )=\bx -T(\bx ). \] Substituting this into (<a class='eqref-fixed' href='#eq-eq-lowerbound1-5-47' title='eq:lowerbound1'>5.47</a>), we find <a class="eq-target" id="eq-eq-lowerbound2-5-48"></a>\begin {equation} \tag {5.48} \label {eq:lowerbound2} \liminf _{t\to 0} \frac {F(\rho _t)-F(\rho )}{t} \ge \int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ).  \end {equation}<a id='x24-34013r4'></a> Combining (<a class='eqref-fixed' href='#eq-eq-upperbound-5-46' title='eq:upperbound'>5.46</a>) and (<a class='eqref-fixed' href='#eq-eq-lowerbound2-5-48' title='eq:lowerbound2'>5.48</a>), we
 conclude that \[ \left .\frac {\dd }{\dd t}\right |_{t=0}F(\rho _t) = \int _{\R ^n} (\bx -T(\bx ))\cdot \xi (\bx )\,\dd \rho (\bx ). \] By the definition of the Wasserstein gradient, this proves that \[ \gradw F(\rho )=\id -T_{\rho \to \sigma }. \] This completes the
 proof.                                                                                                                           □
 </p>
     </div>
     <div class='newtheorem'>
-<!-- l. 2969 --><p class='noindent'><span class='head'>
+<!-- l. 3448 --><p class='noindent'><span class='head'>
 <a id='x24-34014r14'></a>
-
 <span class='cmbx-10x-x-109'>Remark 5.4.14.</span>  </span><span class='cmti-10x-x-109'>The theorem can also be expressed in terms of the scalar first variation. Up to an
 additive constant, </span>\[ \frac {\delta }{\delta \rho }\left (\frac 12 W_2^2(\rho ,\sigma )\right )=\phi , \] <span class='cmti-10x-x-109'>where</span> \(\phi \) <span class='cmti-10x-x-109'>is a Kantorovich potential. Taking the spatial gradient gives </span>\[ \gradw \left (\frac 12 W_2^2(\rho ,\sigma )\right )=\nabla \phi =\id -T_{\rho \to \sigma }. \] <span class='cmti-10x-x-109'>Thus the scalar
 first variation and the Wasserstein gradient encode the same information, but in different forms: the
@@ -442,49 +420,191 @@ first variation is a scalar potential, while the Wasserstein gradient is the cor
 field.</span>
 </p>
     </div>
-<!-- l. 2979 --><p class='indent'>
-</p><!-- l. 2982 --><p class='indent'>    This is the standard prototype for understanding JKO. In the velocity picture, the gradient is the
+<!-- l. 3458 --><p class='indent'>
+</p><!-- l. 3461 --><p class='indent'>    This is the standard prototype for understanding JKO. In the velocity picture, the gradient is the
 displacement field \(\bx - T_{\rho \to \mu }(\bx )\). In the scalar picture, the corresponding tangent direction is \[ \sigma = -\nabla \cdot \bigl (\rho \, (\id -T_{\rho \to \mu })\bigr ). \]
-</p><!-- l. 2988 --><p class='indent'>    This example explain the JKO flow. A JKO step for an energy \(F\) is \begin {equation}  \rho ^{k+1}\in \operatorname *{argmin}_{\rho \in \Ptwo } \left \{F[\rho ] + \frac {1}{2\tau }\W ^2(\rho ,\rho ^k)\right \}. \tag {5.49} \label {eq:JKO}  \end {equation}<a id='x24-34015r5'></a> At the formal Euler-Lagrange level,
-the optimality condition in velocity form is <a id='eq-eq-JKO-EL-5-50'></a>\begin {equation}  \gradw F(\rho ^{k+1}) + \frac {1}{\tau }\bigl (\id - T_{\rho ^{k+1}\to \rho ^k}\bigr )=0. \tag {5.50} \label {eq:JKO-EL}  \end {equation}<a id='x24-34016r6'></a> Using (<a class='eqref-fixed' href='#eq-eq-main-relation-5-42' title='eq:main-relation'>5.42</a>), this can be written as \[ \nabla \!\left (\deldrho {F}(\rho ^{k+1})\right ) + \frac {1}{\tau }\bigl (\id - T_{\rho ^{k+1}\to \rho ^k}\bigr )=0. \] This is the Wasserstein
+</p><!-- l. 3467 --><p class='indent'>    This example explain the JKO flow. A JKO step for an energy \(F\) is <a class="eq-target" id="eq-eq-JKO-intro-5-49"></a>\begin {equation}  \rho ^{k+1}\in \operatorname *{argmin}_{\rho \in \Ptwo } \left \{F[\rho ] + \frac {1}{2\tau }\W ^2(\rho ,\rho ^k)\right \}. \tag {5.49} \label {eq:JKO-intro}  \end {equation}<a id='x24-34015r5'></a> At the formal Euler-Lagrange level,
+the optimality condition in velocity form is <a class="eq-target" id="eq-eq-JKO-EL-5-50"></a>\begin {equation}  \gradw F(\rho ^{k+1}) + \frac {1}{\tau }\bigl (\id - T_{\rho ^{k+1}\to \rho ^k}\bigr )=0. \tag {5.50} \label {eq:JKO-EL}  \end {equation}<a id='x24-34016r6'></a> Using (<a class='eqref-fixed' href='#eq-eq-main-relation-5-42' title='eq:main-relation'>5.42</a>), this can be written as \[ \nabla \!\left (\deldrho {F}(\rho ^{k+1})\right ) + \frac {1}{\tau }\bigl (\id - T_{\rho ^{k+1}\to \rho ^k}\bigr )=0. \] This is the Wasserstein
 analogue of the implicit Euler rule in Euclidean space.
-</p><!-- l. 3007 --><p class='indent'>    The definition of gradient flow in the Wasserstein space is (at least on a purely formal level) given
+</p><!-- l. 3486 --><p class='indent'>    The definition of gradient flow in the Wasserstein space is (at least on a purely formal level) given
 below.
 </p>
     <div class='newtheorem'>
-<!-- l. 3009 --><p class='noindent'><span class='head'>
+<!-- l. 3488 --><p class='noindent'><span class='head'>
 <a id='x24-34017r15'></a>
+
 <span class='cmbx-10x-x-109'>Definition 5.4.15 </span>(Wasserstein gradient flow)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given a functional </span>\( F : \mathcal {P}_2(\Omega ) \to \mathbb {R} \)<span class='cmti-10x-x-109'>, a curve of probability measure </span>\( \rho : [0, T) \to \mathcal {P}_2(\Omega ) \) <span class='cmti-10x-x-109'>is a
-gradient flow of </span>\( \mathcal {F} \) <span class='cmti-10x-x-109'>with respect to </span>\( W_2 \) <span class='cmti-10x-x-109'>and with starting point </span>\( \bar {\rho }_0 \) <span class='cmti-10x-x-109'>if </span><a id='eq-eqn-Wasserstein_gradientflow-5-51'></a>\begin {align} \tag {5.51} \label {eqn:Wasserstein_gradientflow} \begin {cases} \partial _t \rho _t = -\mathrm {grad}_{W} F[\rho _t], \\ \rho _0 = \bar {\rho }_0. \end {cases}  \end {align}
+gradient flow of </span>\( \mathcal {F} \) <span class='cmti-10x-x-109'>with respect to </span>\( W_2 \) <span class='cmti-10x-x-109'>and with starting point </span>\( \bar {\rho }_0 \) <span class='cmti-10x-x-109'>if </span><a class="eq-target" id="eq-eqn-Wasserstein_gradientflow-5-51"></a>\begin {align} \tag {5.51} \label {eqn:Wasserstein_gradientflow} \begin {cases} \partial _t \rho _t = -\mathrm {grad}_{W} F[\rho _t], \\ \rho _0 = \bar {\rho }_0. \end {cases}  \end {align}
 </p>
     </div>
-<!-- l. 3018 --><p class='indent'>
+<!-- l. 3497 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 3020 --><p class='noindent'><span class='head'>
+<!-- l. 3499 --><p class='noindent'><span class='head'>
 <a id='x24-34018r16'></a>
 <span class='cmbx-10x-x-109'>Example 5.4.16.</span>  </span><span class='cmti-10x-x-109'>Take</span> \(F[\rho ] = \int _{\Omega } \rho \log \rho \ \dx \)<span class='cmti-10x-x-109'>, the entropy functional, then the corresponding Wasserstein gradient flow is
 the heat equation: </span>\[ \partial _t \rho = -\mathrm {grad}_W F[\rho ] = \Delta \rho . \]
-</p><!-- l. 3026 --><p class='indent'>    <span class='cmti-10x-x-109'>Take</span> \(F[\rho ] = \frac {1}{m-1}\int _{\Omega }\rho ^m \dx \) <span class='cmti-10x-x-109'>for</span> \(1\ne m &gt;0\)<span class='cmti-10x-x-109'>, then the gradient flow is </span>\[ \partial _t \rho -\mathrm {grad}_W F[\rho ] = \Delta (\rho ^m), \] <span class='cmti-10x-x-109'>which is the porous medium equation</span> \((m&gt;1)\)<span class='cmti-10x-x-109'>, or the fast diffusion
+</p><!-- l. 3505 --><p class='indent'>    <span class='cmti-10x-x-109'>Take</span> \(F[\rho ] = \frac {1}{m-1}\int _{\Omega }\rho ^m \dx \) <span class='cmti-10x-x-109'>for</span> \(1\ne m &gt;0\)<span class='cmti-10x-x-109'>, then the gradient flow is </span>\[ \partial _t \rho -\mathrm {grad}_W F[\rho ] = \Delta (\rho ^m), \] <span class='cmti-10x-x-109'>which is the porous medium equation</span> \((m&gt;1)\)<span class='cmti-10x-x-109'>, or the fast diffusion
 equation</span> \((m&lt;1)\)<span class='cmti-10x-x-109'>.</span>
 </p>
-
     </div>
-<!-- l. 3032 --><p class='indent'>
+<!-- l. 3511 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 3036 --><p class='noindent'><span class='head'>
+<!-- l. 3515 --><p class='noindent'><span class='head'>
 <a id='x24-34019r17'></a>
 <span class='cmbx-10x-x-109'>Summary 5.4.17 </span>(Wasserstein gradient flow: three languages)<span class='cmbx-10x-x-109'>.</span>  </span>\begin {align*}  \text {first variation}: &amp;\quad \deldrho {F} &amp;&amp; \text {scalar potential},\\[0.3em] \text {Wasserstein gradient}: &amp;\quad \gradw F(\rho )=\nabla \!\left (\deldrho {F}\right ) &amp;&amp; \text {velocity-field tangent vector},\\[0.3em] \text {scalar tangent form}: &amp;\quad -\nabla \cdot \!\left (\rho \,\gradw F(\rho )\right ) &amp;&amp; \text {density derivative},\\[0.3em] \text {Wassserstein gradient flow}: &amp;\quad \partial _t\rho = \nabla \cdot \!\left (\rho \,\nabla \!\left (\deldrho {F}\right )\right ) &amp;&amp; \text {steepest descent in } W_2.  \end {align*}
-</p><!-- l. 3043 --><p class='indent'>    <span class='cmti-10x-x-109'>The three lines above describe the same geometric information in three different but compatible
+</p><!-- l. 3522 --><p class='indent'>    <span class='cmti-10x-x-109'>The three lines above describe the same geometric information in three different but compatible
 languages.</span>
 </p>
     </div>
-<!-- l. 3044 --><p class='indent'>
-
+<!-- l. 3523 --><p class='indent'>
 </p>
-    <!-- l. 3050 -->
-<!-- l. 3050 -->
+    <h4 class='subsectionHead proposed' id='admissible-tangents'><span class='titlemark'>5.4.4   </span> <a id='x24-350005.4.4'></a>Otto calculus for positive and nonnegative densities</h4>
+    <div class='revision'>
+<!-- l. 3528 --><p class='indent'>    Let us go back to the definition of the Wasserstein norm in (<a class='eqref-fixed' href='#eq-eqn-Wasserstein_norm-5-25' title='eqn:Wasserstein_norm'>5.25</a>). At a fixed time, \(\rho \) and \(h=\partial _t\rho \) are given. We
+would like to solve <a class="eq-target" id="eq-eq-review-tangent-5-52"></a>\begin {equation} \tag {5.52} \label {eq:review-tangent} \inf _{\bv }\left \{\int _\Omega |\bv |^2\,\dd \rho : -\nabla \cdot (\rho \bv )=h,\quad (\rho \bv )\cdot \bn =0\right \}.  \end {equation}<a id='x24-35001r7'></a> There are three questions. Does a feasible \(\bv \) exist? If yes, is it unique? If it is not unique,
+which \(\bv \) should be used to define the norm of \(h\)?
+
+</p><!-- l. 3535 --><p class='indent'>    <span class='cmbx-10x-x-109'>Case I. The density is bounded away from zero. </span>Let \(\Omega \) be a bounded connected Lipschitz domain
+and \(0&lt;c\leq \rho (\bx )\leq C\) almost everywhere. Let \(h\in (H^1(\Omega ))^*\) satisfy \(\langle h,1\rangle =0\). On the space of \(H^1\) functions with zero average, consider \[ \int _\Omega \rho \nabla \psi \cdot \nabla q\,\dx =\langle h,q\rangle \quad \hbox {for all }q\in H^1(\Omega ). \] Poincaré’s
+inequality and the lower bound on \(\rho \) imply coercivity on this space. By the Lax–Milgram theorem there exists
+a unique zero-average \(\psi \). Taking \(\bv _*=\nabla \psi \) gives one feasible velocity. If \(\bv \) is another one, testing the difference of the two
+equations with \(\psi \) gives \[ \int _\Omega \rho (\bv -\bv _*)\cdot \bv _*\,\dx =0,\qquad \|\bv \|_{L^2(\rho )}^2=\|\bv _*\|_{L^2(\rho )}^2+\|\bv -\bv _*\|_{L^2(\rho )}^2. \] Thus it is the minimizing velocity that is unique. For a continuous strictly positive
+density on the compact closure the two bounds are automatic. Positivity almost everywhere by itself does not
+imply the lower bound.
+</p><!-- l. 3547 --><p class='indent'>    <span class='cmbx-10x-x-109'>Case II. The density may vanish. </span>We first formulate the constraint without dividing by \(\rho \). For a finite
+nonnegative measure \(\rho \) on \(\overline \Omega \), set \[ G_\rho =\overline {\{\nabla q:q\in C^\infty (\overline \Omega )\}}^{\,L^2(\rho ;\R ^d)}, \qquad \langle B_\rho \bv ,q\rangle =\int _{\overline \Omega }\nabla q\cdot \bv \,\dd \rho . \] Here test functions are restrictions of smooth functions defined in a
+neighborhood of the closure. In particular, they need not vanish on the boundary. For smooth densities and
+fields, integration by parts shows that \(B_\rho \bv =h\) for an interior source with no boundary part includes the no-flux
+condition on the momentum. At points where the boundary density vanishes it does not prescribe the normal
+velocity separately.
+</p>
+    <div class='newtheorem'>
+<!-- l. 3555 --><p class='noindent'><span class='head'>
+<a id='x24-35002r18'></a>
+<span class='cmbx-10x-x-109'>Proposition 5.4.18 </span>(Admissible perturbations)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>A linear functional</span> \(h\) <span class='cmti-10x-x-109'>on the test functions can be written
+as</span> \(B_\rho \bv \) <span class='cmti-10x-x-109'>with</span> \(\bv \in L^2(\rho ;\R ^d)\) <span class='cmti-10x-x-109'>if and only if, for some finite</span> \(C_h\)<span class='cmti-10x-x-109'>, </span><a class="eq-target" id="eq-eq-review-admissible-5-53"></a>\begin {equation} \tag {5.53} \label {eq:review-admissible} |\langle h,q\rangle |\leq C_h\left (\int |\nabla q|^2\,\dd \rho \right )^{1/2} \quad \hbox {for every test function }q .  \end {equation}<a id='x24-35003r8'></a> <span class='cmti-10x-x-109'>The least possible constant equals</span> \(\|h\|_\rho \)<span class='cmti-10x-x-109'>. The unique minimizing velocity
+belongs to</span> \(G_\rho \)<span class='cmti-10x-x-109'>.</span>
+</p>
+    </div>
+<!-- l. 3562 --><p class='indent'>
+</p>
+    <div class='proof'>
+<!-- l. 3564 --><p class='indent'>    <span class='head'>
+<span class='cmti-10x-x-109'>Proof.</span> </span>The necessity follows from Cauchy–Schwarz. Conversely define \(\ell (\nabla q)=\langle h,q\rangle \). If \(\nabla q_1=\nabla q_2\) in \(L^2(\rho )\), (<a class='eqref-fixed' href='#eq-eq-review-admissible-5-53' title='eq:review-admissible'>5.53</a>) gives \(\langle h,q_1-q_2\rangle =0\). Thus \(\ell \) is
+well defined and extends continuously to \(G_\rho \). By the Riesz representation theorem there exists a unique \(\bv _*\in G_\rho \)
+such that \(\ell (\nabla q)=\int \bv _*\cdot \nabla q\,\dd \rho \). Every feasible \(\bv \) differs from \(\bv _*\) by an element of \(G_\rho ^\perp \). Applying the same orthogonal decomposition
+as in Case I completes the proof.                                                                                        □
+</p>
+    </div>
+<!-- l. 3567 --><p class='indent'>    <span class='cmbx-10x-x-109'>What is meant by the inverse? </span>Identify two smooth potentials if their difference has zero gradient
+\(\rho \)-almost everywhere. Complete the quotient under the seminorm \(\|\nabla q\|_{L^2(\rho )}\) and denote the resulting Hilbert space by \(V_\rho \).
+The operator \[ \langle A_\rho \psi ,q\rangle =\int \nabla \psi \cdot \nabla q\,\dd \rho \] maps \(V_\rho \) isometrically onto its dual. By \((-\Delta _\rho )^{-1}h\) we mean \(A_\rho ^{-1}h\) on this dual. The potential is an equivalence
+class, and may be given only by a sequence of gradients converging in \(L^2(\rho )\). It need not be an ordinary \(H^1(\Omega )\) function.
+
+In this notation \[ \langle h_1,h_2\rangle _\rho =\langle h_1,A_\rho ^{-1}h_2\rangle ,\qquad \|h\|_\rho ^2=\sup _q\left \{2\langle h,q\rangle -\int |\nabla q|^2\,\dd \rho \right \}. \] The last identity follows by completing the square; the supremum is infinite for
+inadmissible \(h\). The velocity space \(G_\rho \) and the scalar space \(B_\rho G_\rho \) describe the same finite-energy variations.
+Neither is the space of all signed measures of total mass zero. For a \(W_2\) absolutely continuous curve
+the minimal velocity represents its derivative for almost every time <span class='cite'>[<a href='Notesli2.html#XreviewAGS'>2</a>]</span>. This statement does
+not assert the existence of a two-sided differentiable curve for every prescribed signed density
+increment.
+</p>
+    <div class='newtheorem'>
+<!-- l. 3578 --><p class='noindent'><span class='head'>
+<a id='x24-35004r19'></a>
+<span class='cmbx-10x-x-109'>Example 5.4.19 </span>(A gap in the support)<span class='cmbx-10x-x-109'>.</span>  </span>  <span class='cmti-10x-x-109'>Let</span>  \(p_1,p_2\)  <span class='cmti-10x-x-109'>be  probability  densities  supported  on</span>  \([-2,-1]\)  <span class='cmti-10x-x-109'>and</span>  \([1,2]\)<span class='cmti-10x-x-109'>,
+respectively. Put</span> \(\rho _s=sp_1+(1-s)p_2\) <span class='cmti-10x-x-109'>for</span> \(0&lt;s&lt;1\)<span class='cmti-10x-x-109'>. Clearly</span> \(h=\partial _s\rho _s=p_1-p_2\) <span class='cmti-10x-x-109'>has integral zero. Take a smooth</span> \(q\) <span class='cmti-10x-x-109'>which is one on the first interval and
+zero on the second and changes only in the gap. Then</span> \(\langle h,q\rangle =1\) <span class='cmti-10x-x-109'>but</span> \(\int |q'|^2\rho _s=0\)<span class='cmti-10x-x-109'>. Hence</span> \(h\) <span class='cmti-10x-x-109'>is not admissible. This does not
+say that the two densities cannot be connected by transport. It says that changing only their weights
+while keeping the gap empty is not a finite-energy transport at that instant.</span>
+</p>
+    </div>
+<!-- l. 3580 --><p class='indent'>
+</p>
+    <figure class="lab" data-plot="gap">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    <div class='newtheorem'>
+<!-- l. 3582 --><p class='noindent'><span class='head'>
+<a id='x24-35005r20'></a>
+<span class='cmbx-10x-x-109'>Example 5.4.20 </span>(A density positive almost everywhere)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>On</span> \((-1,1)\) <span class='cmti-10x-x-109'>let</span> \(\rho (x)=(a+1)|x|^a/2\)<span class='cmti-10x-x-109'>,</span> \(a&gt;0\)<span class='cmti-10x-x-109'>, and let</span> \(h(x)=x\)<span class='cmti-10x-x-109'>. The no-flux momentum
+is uniquely determined by</span> \(-m'=h\)<span class='cmti-10x-x-109'>, namely</span> \(m(x)=(1-x^2)/2\)<span class='cmti-10x-x-109'>. Its energy is</span> \(\int _{-1}^1m^2/\rho \,\dd x\)<span class='cmti-10x-x-109'>. Near the origin the integrand is comparable to</span> \(|x|^{-a}\)<span class='cmti-10x-x-109'>.
+Thus the same</span> \(h\) <span class='cmti-10x-x-109'>is admissible for</span> \(0&lt;a&lt;1\) <span class='cmti-10x-x-109'>and is not admissible for</span> \(a\geq 1\)<span class='cmti-10x-x-109'>, even though the zero set consists of a
+single point.</span>
+</p>
+    </div>
+<!-- l. 3584 --><p class='indent'>
+</p>
+    <figure class="lab" data-plot="power">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+<!-- l. 3587 --><p class='indent'>    <span class='cmbx-10x-x-109'>An anisotropic version. </span>For a uniformly positive definite bounded symmetric matrix \(D(\bx )\), replace \(\rho \) by \(\rho D\) in
+the potential equation and use \(\int \bv ^TD^{-1}\bv \,\dd \rho \) in the minimization. The minimizing velocity is \(D\nabla \psi \), not \(\nabla \psi \). The weak boundary
+condition is \((\rho D\nabla \psi )\cdot \bn =0\). This calculation will be used in Chapter 8.
+</p>
+
+    </div>
+<!-- l. 3590 --><p class='noindent'>
+</p>
+    <h4 class='subsectionHead proposed' id='pushforward-calculus'><span class='titlemark'>5.4.5   </span> <a id='x24-360005.4.5'></a>Push-forward calculus</h4>
+    <div class='revision'>
+<!-- l. 3593 --><p class='indent'>    In deriving the first-order optimality condition for OT, we often perturb the location of a particle instead
+of perturbing its mass. We collect several formulas for this purpose. We work in \(\R ^d\) and use compactly
+supported smooth test functions. On a bounded domain the maps should preserve the domain. In particular a
+vector field tangent to a curved boundary need not give an admissible straight displacement on the boundary;
+one can use its flow instead.
+</p><!-- l. 3595 --><p class='indent'>    <span class='cmbx-10x-x-109'>Composition, variation of the measure and adjoint. </span>Write \(P_T\rho =T_\sharp \rho \). Then \(P_{S\circ T}=P_SP_T\), \(P_T^*\varphi =\varphi \circ T\) and \(P_T\) is linear in \(\rho \), though not
+in \(T\). If \(T\) is invertible with measurable inverse, \((P_T)^{-1}=P_{T^{-1}}\). Let \(T_s=T+s\bu \) and \(\rho _s=\rho +s\eta \). Testing against \(\varphi \) gives \[ \left .\frac {\dd }{\dd s}\right |_0\langle P_{T_s}\rho _s,\varphi \rangle =\int \varphi (T)\,\dd \eta +\int \nabla \varphi (T)\cdot \bu \,\dd \rho . \] Thus the derivative is \(P_T\eta -\nabla _{\by }\cdot P_T(\rho \bu )\), with
+the vector measure pushed forward componentwise. Here \(\eta \) can be a signed finite measure and \(\bu \) bounded. No
+inverse of \(T\) is used.
+</p><!-- l. 3602 --><p class='indent'>    <span class='cmbx-10x-x-109'>Taylor expansion about the identity. </span>Let \(T_s(\bx )=\bx +s\bu (\bx )+s^2\mathbf a(\bx )/2\), with \(\bu ,\mathbf a\) bounded. By expanding \(\varphi (T_s(\bx ))\) we have <a class="eq-target" id="eq-eq-review-taylor-5-54"></a>\begin {equation} \tag {5.54} \label {eq:review-taylor} P_{T_s}\rho =\rho -s\nabla \cdot (\rho \bu ) +\frac {s^2}{2}\left (\sum _{ij}\partial _{ij}(\rho u_i u_j) -\nabla \cdot (\rho \mathbf a)\right )+O(s^3).  \end {equation}<a id='x24-36001r9'></a> The equality is
+in the sense of distributions. For \(|s|\leq 1\) the remainder tested against \(\varphi \) is bounded by \(C|s|^3\|\varphi \|_{C^3}\) with \(C\) depending on the
+mass and the bounds of the two fields. In particular, for \(\mathbf a=0\), the term of order \(k\) is \[ \frac {(-s)^k}{k!}\sum _{i_1,\ldots ,i_k} \partial _{i_1}\cdots \partial _{i_k}(\rho u_{i_1}\cdots u_{i_k}). \] This is a finite
+order Taylor formula when \(\varphi \) has the required derivatives; convergence of the infinite series is not
+implied.
+</p>
+    <figure class="lab" data-plot="taylor">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+<!-- l. 3616 --><p class='indent'>    <span class='cmbx-10x-x-109'>A displacement is not a flow. </span>Let \(\dot \bX _s=\bu _s(\bX _s)\), \(\bX _0=\id \). Differentiating one more time gives \(\ddot \bX _0=\partial _s\bu _0+D\bu _0\,\bu _0\), where the time derivative
+is evaluated at zero. This is the \(\mathbf a\) to use in (<a class='eqref-fixed' href='#eq-eq-review-taylor-5-54' title='eq:review-taylor'>5.54</a>). For example, \(\bu (x)=x\) gives \(X_s(x)=e^s x\), while a single displacement gives \((1+s)x\).
+They agree to first order but not to second order. For an autonomous smooth field the flow gives
+\(\partial _s^2\rho _s|_0=\nabla \cdot (\bu \,\nabla \cdot (\rho \bu ))\).
+</p><!-- l. 3618 --><p class='indent'>    <span class='cmbx-10x-x-109'>A time-dependent observation. </span>Let \(\partial _t\rho +\nabla _{\bx }\cdot (\rho \bu )=r\), \(\xi _t=(T_t)_\sharp \rho _t\). Applying the product and chain rules in the weak formulation
+gives <a class="eq-target" id="eq-eq-review-map-5-55"></a>\begin {equation} \tag {5.55} \label {eq:review-map} \partial _t\xi _t+\nabla _{\by }\cdot (T_t)_\sharp \big [\rho _t(\partial _tT_t+DT_t\,\bu _t)\big ]=(T_t)_\sharp r_t.  \end {equation}<a id='x24-36002r10'></a> For a noninjective \(T_t\), the velocity is the conditional mean of \(\partial _tT_t+DT_t\bu _t\) given \(T_t(\bx )=\by \). This is one feasible
+velocity. It need not minimize the kinetic energy among all velocities realizing the same density
+variation.
+</p><!-- l. 3625 --><p class='indent'>    <span class='cmbx-10x-x-109'>Variation of an energy. </span>Suppose \(F\) has a sufficiently smooth first variation \(f_\rho =\deldrho {F}(\rho )\) so that the
+chain rule applies. Then \[ \left .\frac {\dd }{\dd s}\right |_0 F[(\id +s\bu )_\sharp \rho ] =\int \nabla f_\rho \cdot \bu \,\dd \rho . \] For \(F=\int \rho \log \rho \,\dx \), a useful alternative is to change variables first. For a smooth
+diffeomorphism \(T_s=\id +s\bu \) near the identity, \[ F[P_{T_s}\rho ]-F[\rho ]=-\int \log \det (I+sD\bu )\,\dd \rho =-s\int \div \bu \,\dd \rho +\frac {s^2}{2}\int \tr ((D\bu )^2)\,\dd \rho +O(s^3). \] This identity requires finite entropy and bounded \(D\bu \), not a positive lower
+bound on the density. Notice the trace of a square; it equals the squared Frobenius norm when \(D\bu \) is
+symmetric.
+</p><!-- l. 3637 --><p class='indent'>    <span class='cmbx-10x-x-109'>Variation of the transport cost. </span>For any optimal coupling \(\pi \) of \(\rho ,\nu \), push its first coordinate by \(\id +s\bu \). The
+resulting coupling is feasible for the perturbed problem. Thus \[ \tfrac 12 W_2^2((\id +s\bu )_\sharp \rho ,\nu )-\tfrac 12 W_2^2(\rho ,\nu ) \leq s\int (\bx -\by )\cdot \bu (\bx )\,\dd \pi +\tfrac {s^2}{2}\int |\bu |^2\,\dd \rho . \] This is an upper bound, not an equality for
+finite \(s\). At a minimizer of the JKO problem we may use both signs of \(s\) in this bound to obtain the Euler
+equation without differentiating the optimal map.
+</p>
+
+    </div>
+
+    <!-- l. 3650 -->
+<!-- l. 3650 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse16.html">Previous</a>
         <a class="next-link" href="Notesse18.html">Next</a>

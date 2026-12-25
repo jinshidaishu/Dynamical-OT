@@ -90,15 +90,19 @@
       }
     };
   </script>
-  <script defer src="assets/site-20260530.js"></script>
-  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
-</head>
+  <script defer src="assets/review.js"></script>
+  <script async id="MathJax-script" src="assets/es5/tex-chtml-full.js"></script>
+<link rel="stylesheet" href="assets/review.css">
+ <meta name="robots" content="noindex,nofollow">
+ 
+ <script defer src="assets/plots.js"></script>
+ </head>
 <body class="content-page" data-page="Notesse5.html">
   
 <header class="site-header">
   <a class="mobile-brand" href="index.html">Dynamical OT</a>
-  <button class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Contents</button>
-  <nav aria-label="Site links">
+  <button aria-label="Contents" title="Contents" class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+  <nav aria-label="Site links"><span class="edition">Review edition</span>
     <a href="index.html">home</a>
     <a href="Notesli1.html">structure</a>
     <a href="Notesap2.html">exercises</a>
@@ -115,94 +119,51 @@
     </span>
   </a>
   <div class="sidebar-section">Forage</div>
-  <div class="toc-list">
-    <a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a>
-    <a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a>
-    <a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a>
-    <a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a>
-    <a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a>
-    <a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge v.s. Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-monge" data-page="Notesse5.html"><span>2.2.1</span>Discrete Monge</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-kantorovich" data-page="Notesse5.html"><span>2.2.2</span>Discrete Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a>
-    <a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a>
-    <a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Sinkhorn in Log-Domain</a>
-    <a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a>
-    <a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#dykstras-algorithm" data-page="Notesse10.html"><span>4.1.1</span>Dykstra’s Algorithm</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#alternative-derivations-of-dykstra" data-page="Notesse10.html"><span>4.1.2</span>Alternative Derivations of Dykstra</a>
-    <a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a>
-    <a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#sot-formulation" data-page="Notesse12.html"><span>4.3.1</span>sOT: Formulation</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#entropic-sot" data-page="Notesse12.html"><span>4.3.2</span>Entropic sOT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#general-sinkhorn-for-sot" data-page="Notesse12.html"><span>4.3.3</span>General Sinkhorn for sOT</a>
-    <a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wassertein Barycenter</a>
-    <a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a>
-    <a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a>
-    <a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a>
-    <a class="toc-link toc-subsection" href="Notesse16.html#continuous-normalizing-flows" data-page="Notesse16.html"><span>5.3.1</span>Continuous Normalizing Flows</a>
-    <a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product" data-page="Notesse17.html"><span>5.4.1</span>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#review-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.2</span>Review: Gradient Flow Dynamics</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.3</span>Wasserstein Gradient Flow Dynamics</a>
-    <a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-flow-implict-euler-scheme-in-wasserstein-metric" data-page="Notesse18.html"><span>5.5.1</span>JKO Flow: Implict Euler Scheme in Wasserstein Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-dynamical-form" data-page="Notesse18.html"><span>5.5.2</span>JKO Scheme in Dynamical Form</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-finite-dimensional-case" data-page="Notesse18.html"><span>5.5.3</span>JKO Scheme in Finite Dimensional Case</a>
-    <a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fish-Rao Problem</a>
-    <a class="toc-link toc-chapter" href="Notesch7.html#deep-learning-approaches" data-page="Notesch7.html"><span>7</span>Deep Learning Approaches</a>
-    <a class="toc-link toc-chapter" href="Notesch8.html#ext-dynamical-ot" data-page="Notesch8.html"><span>8</span>Ext. Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse20.html#wasserstein-gradient-flow" data-page="Notesse20.html"><span>8.1</span>Wasserstein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse21.html#transport-hessian-metric" data-page="Notesse21.html"><span>8.2</span>Transport Hessian Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-distance" data-page="Notesse21.html"><span>8.2.1</span>Transport Hessian Distance</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow" data-page="Notesse21.html"><span>8.2.2</span>Transport Hessian Gradient Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-newton-flow" data-page="Notesse21.html"><span>8.2.3</span>Transport Newton Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow-vs-stein-gradient-flow" data-page="Notesse21.html"><span>8.2.4</span>Transport Hessian Gradient Flow v.s. Stein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse22.html#nonlocal-ot-and-bb" data-page="Notesse22.html"><span>8.3</span>Nonlocal OT and BB</a>
-    <a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse23.html#proximal-operator1" data-page="Notesse23.html"><span>A.1</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse24.html#proximal-gradient-descent" data-page="Notesse24.html"><span>A.2</span>Proximal Gradient Descent</a>
-    <a class="toc-link toc-section" href="Notesse25.html#primaldual-algorithm" data-page="Notesse25.html"><span>A.3</span>Primal-dual Algorithm</a>
-    <a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a>
-  </div>
-</nav>
+  <div class="toc-list"><div class="chap-row"><a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-1" title="Sections of Preliminaries" aria-label="Sections of Preliminaries"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-1" hidden><a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a><a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a><a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-2" title="Sections of Static OT" aria-label="Sections of Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-2" hidden><a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge and Kantorovich</a><a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a><a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-3" title="Sections of Entropic Regularization" aria-label="Sections of Entropic Regularization"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-3" hidden><a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a><a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a><a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Log-domain Sinkhorn</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-4" title="Sections of Unbalanced Static OT" aria-label="Sections of Unbalanced Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-4" hidden><a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a><a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a><a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a><a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wasserstein barycenter</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-5" title="Sections of Dynamical OT" aria-label="Sections of Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-5" hidden><a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a><a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a><a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a><a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a><a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-6" title="Sections of Unbalanced Dynamical OT" aria-label="Sections of Unbalanced Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-6" hidden><a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fisher–Rao problem</a><a class="toc-link toc-section" href="Notesse20.html#transport-and-reaction" data-page="Notesse20.html"><span>6.2</span>Transport and reaction</a><a class="toc-link toc-section" href="Notesse21.html#optimality-equations" data-page="Notesse21.html"><span>6.3</span>Optimality equations</a><a class="toc-link toc-section" href="Notesse22.html#two-point-masses" data-page="Notesse22.html"><span>6.4</span>Two point masses</a><a class="toc-link toc-section" href="Notesse23.html#a-discrete-solver" data-page="Notesse23.html"><span>6.5</span>A discrete solver</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch7.html#ot-on-graphs" data-page="Notesch7.html"><span>7</span>OT on Graphs</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-7" title="Sections of OT on Graphs" aria-label="Sections of OT on Graphs"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-7" hidden><a class="toc-link toc-section" href="Notesse24.html#reversibility" data-page="Notesse24.html"><span>7.1</span>Reversibility</a><a class="toc-link toc-section" href="Notesse25.html#flux-and-action" data-page="Notesse25.html"><span>7.2</span>Flux and action</a><a class="toc-link toc-section" href="Notesse26.html#logarithmic-mean" data-page="Notesse26.html"><span>7.3</span>Logarithmic mean</a><a class="toc-link toc-section" href="Notesse27.html#two-vertices" data-page="Notesse27.html"><span>7.4</span>Two vertices</a><a class="toc-link toc-section" href="Notesse28.html#computation" data-page="Notesse28.html"><span>7.5</span>Computation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch8.html#syncot-and-unsyncot" data-page="Notesch8.html"><span>8</span>SyncOT and UnSyncOT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-8" title="Sections of SyncOT and UnSyncOT" aria-label="Sections of SyncOT and UnSyncOT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-8" hidden><a class="toc-link toc-section" href="Notesse29.html#two-spaces" data-page="Notesse29.html"><span>8.1</span>Two spaces</a><a class="toc-link toc-section" href="Notesse30.html#monge-synchronization" data-page="Notesse30.html"><span>8.2</span>Monge synchronization</a><a class="toc-link toc-section" href="Notesse31.html#density-synchronization" data-page="Notesse31.html"><span>8.3</span>Density synchronization</a><a class="toc-link toc-section" href="Notesse32.html#kernel-synchronization" data-page="Notesse32.html"><span>8.4</span>Kernel synchronization</a><a class="toc-link toc-section" href="Notesse33.html#discretization" data-page="Notesse33.html"><span>8.5</span>Discretization</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch9.html#deep-learning-approaches" data-page="Notesch9.html"><span>9</span>Deep learning</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-9" title="Sections of Deep learning" aria-label="Sections of Deep learning"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-9" hidden><a class="toc-link toc-section" href="Notesse34.html#neural-ode" data-page="Notesse34.html"><span>9.1</span>Neural ODE</a><a class="toc-link toc-section" href="Notesse35.html#continuous-normalizing-flows1" data-page="Notesse35.html"><span>9.2</span>Continuous normalizing flows</a><a class="toc-link toc-section" href="Notesse36.html#action-and-endpoint-loss" data-page="Notesse36.html"><span>9.3</span>Action and endpoint loss</a><a class="toc-link toc-section" href="Notesse37.html#flow-matching" data-page="Notesse37.html"><span>9.4</span>Flow matching</a><a class="toc-link toc-section" href="Notesse38.html#choosing-pairs" data-page="Notesse38.html"><span>9.5</span>Choosing pairs</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch10.html#wasserstein-gradient-flow" data-page="Notesch10.html"><span>10</span>Wasserstein Gradient Flow</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-10" title="Sections of Wasserstein Gradient Flow" aria-label="Sections of Wasserstein Gradient Flow"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-10" hidden><a class="toc-link toc-section" href="Notesse39.html#wasserstein-gradient-flow1" data-page="Notesse39.html"><span>10.1</span>The Wasserstein gradient</a><a class="toc-link toc-section" href="Notesse40.html#three-energies" data-page="Notesse40.html"><span>10.2</span>Three energies</a><a class="toc-link toc-section" href="Notesse41.html#displacement-convexity" data-page="Notesse41.html"><span>10.3</span>Displacement convexity</a><a class="toc-link toc-section" href="Notesse42.html#metric-formulation" data-page="Notesse42.html"><span>10.4</span>Metric formulation</a><a class="toc-link toc-section" href="Notesse43.html#evi-and-contraction" data-page="Notesse43.html"><span>10.5</span>EVI and contraction</a><a class="toc-link toc-section" href="Notesse44.html#minimizing-movements" data-page="Notesse44.html"><span>10.6</span>Minimizing movements</a><a class="toc-link toc-section" href="Notesse45.html#transport-hessian-metric" data-page="Notesse45.html"><span>10.7</span>Transport Hessian Metric</a><a class="toc-link toc-section" href="Notesse46.html#nonlocal-ot-and-bb" data-page="Notesse46.html"><span>10.8</span>Nonlocal OT and BB</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch11.html#singlecell-biology" data-page="Notesch11.html"><span>11</span>Single-cell biology</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-11" title="Sections of Single-cell biology" aria-label="Sections of Single-cell biology"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-11" hidden><a class="toc-link toc-section" href="Notesse47.html#data-and-sampling" data-page="Notesse47.html"><span>11.1</span>Data and sampling</a><a class="toc-link toc-section" href="Notesse48.html#preprocessing" data-page="Notesse48.html"><span>11.2</span>Preprocessing</a><a class="toc-link toc-section" href="Notesse49.html#ot-between-snapshots" data-page="Notesse49.html"><span>11.3</span>OT between snapshots</a><a class="toc-link toc-section" href="Notesse50.html#growth-and-fate" data-page="Notesse50.html"><span>11.4</span>Growth and fate</a><a class="toc-link toc-section" href="Notesse51.html#continuous-time" data-page="Notesse51.html"><span>11.5</span>Continuous time</a><a class="toc-link toc-section" href="Notesse52.html#other-designs" data-page="Notesse52.html"><span>11.6</span>Other designs</a><a class="toc-link toc-section" href="Notesse53.html#validation" data-page="Notesse53.html"><span>11.7</span>Validation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-A" title="Sections of Proximal Operator" aria-label="Sections of Proximal Operator"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-A" hidden><a class="toc-link toc-section" href="Notesse54.html#proximal-operator1" data-page="Notesse54.html"><span>A.1</span>Proximal Operator</a><a class="toc-link toc-section" href="Notesse55.html#proximal-gradient-descent" data-page="Notesse55.html"><span>A.2</span>Proximal Gradient Descent</a><a class="toc-link toc-section" href="Notesse56.html#primaldual-algorithm" data-page="Notesse56.html"><span>A.3</span>Primal-dual Algorithm</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a></div><div id="group-B" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 591 -->
+      <!-- l. 756 -->
     <h3 class='sectionHead' id='discrete-ot'><span class='titlemark'>2.2   </span> <a id='x9-80002.2'></a>Optimal Transport for Discrete Measures</h3>
-<!-- l. 593 --><p class='noindent'>As an example of the Monge and Kantorovich OT problems, one can apply the theory to discrete measures.
+<!-- l. 758 --><p class='noindent'>As an example of the Monge and Kantorovich OT problems, one can apply the theory to discrete measures.
 This application not only demonstrates the importance of the theory but also elucidates the geometric
 interpretation of OT.
-</p><!-- l. 595 --><p class='indent'>    In some OT textbooks, the discrete OT in Monge or Kantorovich form is introduced first and then
+</p><!-- l. 760 --><p class='indent'>    In some OT textbooks, the discrete OT in Monge or Kantorovich form is introduced first and then
 generalized to OT for continuous measures. Depending on the preference of the readers, one
 may start with this section and then return to continuous OT, or simply follow the natural
 order.
-</p><!-- l. 598 --><p class='indent'>    We will use interchangeably the terms histogram and probability vector for any element \(\mathbf {a} \in \Sigma _n\) that belongs to
+</p><!-- l. 763 --><p class='indent'>    We will use interchangeably the terms histogram and probability vector for any element \(\mathbf {a} \in \Sigma _n\) that belongs to
 the probability simplex \[ \Sigma _n := \left \{ \mathbf {a} \in \mathbb {R}^n_+ : \sum _{i=1}^n a_i = 1 \right \}. \] A large part of this lecture notes focuses exclusively on the study of the geometry
 induced by optimal transport on the simplex.
 </p>
     <div class='newtheorem'>
-<!-- l. 604 --><p class='noindent'><span class='head'>
+<!-- l. 769 --><p class='noindent'><span class='head'>
 <a id='x9-8001r1'></a>
 <span class='cmbx-10x-x-109'>Definition 2.2.1 </span>(Discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>A discrete measure</span> \(\alpha \) <span class='cmti-10x-x-109'>with weights</span> \(\mathbf {a}\) <span class='cmti-10x-x-109'>and locations </span>\(x_1, \ldots , x_n \in X\) <span class='cmti-10x-x-109'>reads</span>
-<a id='eq-eqn-discrete_measure-2-4'></a>\begin {align} \tag {2.4} \label {eqn:discrete_measure} \alpha = \sum _{i=1}^n a_i \delta _{x_i},  \end {align}
-</p><!-- l. 609 --><p class='indent'>    <span class='cmti-10x-x-109'>where </span>\(\delta _{x}\) <span class='cmti-10x-x-109'>is the Dirac at position </span>\(x\)<span class='cmti-10x-x-109'>, intuitively a unit of mass which is infinitely concentrated at location </span>\(x\)<span class='cmti-10x-x-109'>.
+<a class="eq-target" id="eq-eqn-discrete_measure-2-4"></a>\begin {align} \tag {2.4} \label {eqn:discrete_measure} \alpha = \sum _{i=1}^n a_i \delta _{x_i},  \end {align}
+</p><!-- l. 774 --><p class='indent'>    <span class='cmti-10x-x-109'>where </span>\(\delta _{x}\) <span class='cmti-10x-x-109'>is the Dirac at position </span>\(x\)<span class='cmti-10x-x-109'>, intuitively a unit of mass which is infinitely concentrated at location </span>\(x\)<span class='cmti-10x-x-109'>.
 Such a measure describes a probability measure if, additionally, </span>\(\mathbf {a} \in \Sigma _n\) <span class='cmti-10x-x-109'>and more generally a positive measure if all
 the elements of vector are nonnegative. To avoid degeneracy issues where locations with no mass are
 accounted for, we will assume when considering discrete measures that all the elements of </span>\(\mathbf {a}\) <span class='cmti-10x-x-109'>are
 positive.</span>
 </p>
     </div>
-<!-- l. 610 --><p class='indent'>
+<!-- l. 775 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 613 --><p class='noindent'><span class='head'>
+<!-- l. 778 --><p class='noindent'><span class='head'>
 <a id='x9-8002r2'></a>
 
 <span class='cmbx-10x-x-109'>Remark 2.2.2 </span>(Push-forward operator on discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>For   discrete   measures   (</span><a class='eqref-fixed' href='#eq-eqn-discrete_measure-2-4' title='eqn:discrete_measure'>2.4</a><span class='cmti-10x-x-109'>),   the
@@ -210,30 +171,38 @@ push-forward operation consists simply in moving the positions of all the points
 measure </span>\[ T_\sharp \alpha := \sum _i a_i \delta _{T(x_i)}. \]
 </p>
     </div>
-<!-- l. 618 --><p class='indent'>
-</p><!-- l. 624 --><p class='noindent'>
+<!-- l. 783 --><p class='indent'>
 </p>
-    <h4 class='subsectionHead' id='discrete-monge'><span class='titlemark'>2.2.1   </span> <a id='x9-90002.2.1'></a>Monge optimal transport for discrete measures</h4>
-<!-- l. 629 --><p class='noindent'>Now we can define the discrete Monge OT using the push-forward operator on discrete measures.
-</p>
-    <div class='newtheorem'>
-<!-- l. 631 --><p class='noindent'><span class='head'>
-<a id='x9-9001r3'></a>
-<span class='cmbx-10x-x-109'>Definition 2.2.3 </span>(Monge OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures </span><a id='eq-eqn-discrete_measure02-2-5'></a>\begin {align} \tag {2.5} \label {eqn:discrete_measure02} \alpha = \sum _{i=1}^n a_i \delta _{x_i}, \quad \text {and} \quad \beta = \sum _{j=1}^m b_j \delta _{y_j},  \end {align}
-</p><!-- l. 636 --><p class='indent'>    <span class='cmti-10x-x-109'>and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Monge OT between discrete measures is a minimization problem </span><a id='eq-eqn-Monge_discrete-2-6'></a>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _T \left \{\sum _i c(x_i, T(x_i)) \mid T_\sharp \alpha = \beta \right \}.\tag {2.6} \label {eqn:Monge_discrete}  \end {align}
+    <div class='revision'>
+<!-- l. 786 --><p class='indent'>    <span class='cmbx-10x-x-109'>Discrete distributions. </span>Let \(\mu =\sum _{i=1}^n a_i\delta _{\bx _i}\) and \(\nu =\sum _{j=1}^m b_j\delta _{\by _j}\), with distinct points on each side, positive weights and both totals
+equal to one. There is no loss of mass in replacing \(\mu \) by its list of locations and weights. In fact, for any test
+function \(\varphi \), \[ \int \varphi \,\dd (\bT _\sharp \mu )=\sum _i a_i\varphi (\bT (\bx _i)). \] Thus \(\bT _\sharp \mu =\sum _i a_i\delta _{\bT (\bx _i)}\). We add the weights whenever their images coincide.
 </p>
     </div>
-<!-- l. 640 --><p class='indent'>
-</p><!-- l. 642 --><p class='indent'>    The Monge map \(T: \{x_i\}_{i=1}^n \to \{y_i\}_{j=1}^m \) satisfying \(T_\sharp \alpha = \beta \) can equivalently be described as fulfilling the mass conservation condition:
-<a id='eq-eqn-Monge_map_mass_conservation-2-7'></a>\begin {align} \tag {2.7} \label {eqn:Monge_map_mass_conservation} b_j = \sum _{i: T(x_i)=y_j} a_i, \quad \forall j \in [m].  \end {align}
-</p><!-- l. 647 --><p class='indent'>    Such a map \(T\) between discrete points can be of course encoded, assuming all \(x\)’s and \(y\)’s are distinct, using
+<!-- l. 798 --><p class='noindent'>
+</p>
+    <h4 class='subsectionHead' id='discrete-monge'><span class='titlemark'>2.2.1   </span> <a id='x9-90002.2.1'></a>Monge optimal transport for discrete measures</h4>
+<!-- l. 803 --><p class='noindent'>Now we can define the discrete Monge OT using the push-forward operator on discrete measures.
+</p>
+    <div class='newtheorem'>
+<!-- l. 805 --><p class='noindent'><span class='head'>
+<a id='x9-9001r3'></a>
+<span class='cmbx-10x-x-109'>Definition 2.2.3 </span>(Monge OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures </span><a class="eq-target" id="eq-eqn-discrete_measure02-2-5"></a>\begin {align} \tag {2.5} \label {eqn:discrete_measure02} \alpha = \sum _{i=1}^n a_i \delta _{x_i}, \quad \text {and} \quad \beta = \sum _{j=1}^m b_j \delta _{y_j},  \end {align}
+</p><!-- l. 810 --><p class='indent'>    <span class='cmti-10x-x-109'>and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Monge OT between discrete measures is a minimization problem </span><a class="eq-target" id="eq-eqn-Monge_discrete-2-6"></a>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _T \left \{\sum _i c(x_i, T(x_i)) \mid T_\sharp \alpha = \beta \right \}.\tag {2.6} \label {eqn:Monge_discrete}  \end {align}
+</p>
+    </div>
+<!-- l. 814 --><p class='indent'>
+</p><!-- l. 816 --><p class='indent'>    The Monge map \(T: \{x_i\}_{i=1}^n \to \{y_i\}_{j=1}^m \) satisfying \(T_\sharp \alpha = \beta \) can equivalently be described as fulfilling the mass conservation condition:
+<a class="eq-target" id="eq-eqn-Monge_map_mass_conservation-2-7"></a>\begin {align} \tag {2.7} \label {eqn:Monge_map_mass_conservation} b_j = \sum _{i: T(x_i)=y_j} a_i, \quad \forall j \in [m].  \end {align}
+</p><!-- l. 821 --><p class='indent'>    Such a map \(T\) between discrete points can be of course encoded, assuming all \(x\)’s and \(y\)’s are distinct, using
 indices \( \sigma : [n] \rightarrow [m] \) such that \( j = \sigma (i) \), and the mass conservation is written as \[ b_j = \sum _{i \in \sigma ^{-1}(j)} a_i, \] where the inverse \(\sigma ^{-1}(j)\) is to be understood as the
 preimage set of \(j\). In the special case when \( n = m \) and all weights are uniform, that is, \( a_i = b_j = \frac {1}{n} \), then the mass conservation
 constraint implies that \( T \) is a bijection, such that \( T(x_i) = y_{\sigma (i)} \), and the Monge problem is equivalent to the following
 optimal matching problem: \begin {align}  \min _{\sigma \in \text {Perm(n)}} \frac {1}{n} \sum _{i=1}^n C_{i,\sigma (i)}  \tag {2.8} \end {align}
-</p><!-- l. 656 --><p class='indent'>    where the cost matrix \(\mathbf {C} = (C_{ij})_{n\times m}\) is given through the evaluation of the cost function over discrete locations
+
+</p><!-- l. 830 --><p class='indent'>    where the cost matrix \(\mathbf {C} = (C_{ij})_{n\times m}\) is given through the evaluation of the cost function over discrete locations
 \(C_{ij} := c(x_i, y_j)\).
-</p><!-- l. 658 --><p class='indent'>    However, when \( n \neq m \), Monge maps may not even exist between a discrete measure to another. This happens
+</p><!-- l. 832 --><p class='indent'>    However, when \( n \neq m \), Monge maps may not even exist between a discrete measure to another. This happens
 when their weight vectors are not compatible, which is always the case when the source measure \(\alpha \) has fewer
 points than the target measure \(\beta \), \( n &lt; m \). See Figure <a href='#schematic-of-discrete-monge-ot-let-one-define-an-optimal-transport-t-naturally-as-there-is-only-one-feasible-transport-map-monge-map-right-one-does-not-have-a-compatible-monge-map'>2.1<!-- tex4ht:ref: fig:Monge_map  --></a> for a failed example.
 </p>
@@ -243,17 +212,25 @@ points than the target measure \(\beta \), \( n &lt; m \). See Figure <a href='#
 
                                                                                             
 <div class='center'>
-<!-- l. 663 --><p class='noindent'>
-</p><!-- l. 664 --><p class='noindent'><img alt='PIC' height='369' src='Figures/discreteMonge.png' width='369' /></p></div>
+<!-- l. 837 --><p class='noindent'>
+</p><!-- l. 838 --><p class='noindent'><img alt='PIC' height='369' src='Figures/discreteMonge.png' width='369' /></p></div>
 <figcaption class='caption'><span class='id'>Figure 2.1: </span><span class='content'>Schematic of discrete Monge OT. Let one define an optimal transport \(T\) naturally as there
 is only one feasible transport map (Monge map). Right one does not have a compatible Monge map.</span></figcaption><!-- tex4ht:label?: x9-9002r1  -->
 
     </figure>
+    <div class='revision'>
+<!-- l. 847 --><p class='indent'>    <span class='cmbx-10x-x-109'>Discrete Monge problem. </span>Write \(\bT (\bx _i)=\by _{\sigma (i)}\) and \(C_{ij}=c(\bx _i,\by _j)\). We minimize \(\sum _i a_i C_{i,\sigma (i)}\) subject to \(\sum _{i:\sigma (i)=j}a_i=b_j\) for every \(j\). Before solving this
+minimization one should first ask whether the weights \(a_i\) can be grouped to give the \(b_j\)’s. For example, two
+masses of size \(1/2\) cannot be grouped into masses of sizes \(1/3\) and \(2/3\), although there are exactly two points on either
+side. For equal numbers of uniformly weighted points, each destination receives precisely one starting point.
+This gives the assignment problem.
+</p>
+    </div>
     <h4 class='subsectionHead' id='discrete-kantorovich'><span class='titlemark'>2.2.2   </span> <a id='x9-100002.2.2'></a>Kantorovich optimal transport for discrete measures</h4>
-<!-- l. 679 --><p class='noindent'>As seen in the previous section, discrete Monge OT may not be well-defined in the absence of feasible
+<!-- l. 858 --><p class='noindent'>As seen in the previous section, discrete Monge OT may not be well-defined in the absence of feasible
 solutions satisfying the mass conservation constraint (<a class='eqref-fixed' href='#eq-eqn-Monge_map_mass_conservation-2-7' title='eqn:Monge_map_mass_conservation'>2.7</a>). Additionally, discrete Monge OT is a nonconvex
 problem. Both drawbacks are therefore difficult to overcome.
-</p><!-- l. 681 --><p class='indent'>    The key idea of Kantorovich is to relax the deterministic nature of transportation, namely the fact that a
+</p><!-- l. 860 --><p class='indent'>    The key idea of Kantorovich is to relax the deterministic nature of transportation, namely the fact that a
 source point \(x_i\) can only be assigned to another point or location \(y_{\sigma (i)}\), or \(T(x_i)\) only. Kantorovich proposes instead that
 the mass at any point \(x_i\) be potentially dispatched across several locations. Kantorovich moves away from the
 idea that mass transportation should be <span class='cmti-10x-x-109'>deterministic </span>to consider instead a <span class='cmti-10x-x-109'>probabilistic </span>transport, which
@@ -262,7 +239,7 @@ encoded using, in place of a permutation or a map \(T\), a coupling matrix \(\ma
 mass flowing from bin \(i\) to bin \(j\), or from the mass found at \(x_i\) toward \(y_j\) in the formalism of discrete
 measures (<a class='eqref-fixed' href='#eq-eqn-discrete_measure02-2-5' title='eqn:discrete_measure02'>2.5</a>). Admissible couplings admit a far simpler characterization than Monge maps,
 \begin {align}  \mathbf {U}(\mathbf {a}, \mathbf {b}) = \left \{ \mathbf {P} \in \mathbb {R}_+^{n \times m} : \mathbf {P}\mathbf {1} = \mathbf {a}, \mathbf {P}^{\text {T}}\mathbf {1} = \mathbf {b} \right \},  \tag {2.9} \end {align}
-</p><!-- l. 685 --><p class='indent'>    in which \(\mathbf {1}\) represents all-one vector whose dimension is determined by dimension consistency
+</p><!-- l. 864 --><p class='indent'>    in which \(\mathbf {1}\) represents all-one vector whose dimension is determined by dimension consistency
 of matrix multiplication in the context. In other words, the two constraints indicate that the
 row and column sums of \(\mathbf {P}\) equal \(\mathbf {a}\) and \(\mathbf {b}\), respectively. The set of matrices \( \mathbf {U}(\mathbf {a}, \mathbf {b}) \) is bounded and defined
 by \( n+m \) equality constraints, and therefore is a convex polytope (the convex hull of a finite set of
@@ -274,49 +251,66 @@ matrices).
 
                                                                                             
 <div class='center'>
-<!-- l. 691 --><p class='noindent'>
-</p><!-- l. 692 --><p class='noindent'><img alt='PIC' height='170' src='Figures/discreteKantorovich.png' width='170' /></p></div>
+<!-- l. 870 --><p class='noindent'>
+</p><!-- l. 871 --><p class='noindent'><img alt='PIC' height='170' src='Figures/discreteKantorovich.png' width='170' /></p></div>
 <figcaption class='caption'><span class='id'>Figure 2.2: </span><span class='content'>Schematic of the coupling matrix \(P\). \(P_{ij}\) describes the amount of mass flowing from bin \(i\) to bin
 \(j\), or from the mass found at \(x_i\) toward \(y_j\)</span></figcaption><!-- tex4ht:label?: x9-10001r2  -->
 
     </figure>
     <div class='newtheorem'>
-<!-- l. 703 --><p class='noindent'><span class='head'>
+<!-- l. 882 --><p class='noindent'><span class='head'>
 <a id='x9-10002r4'></a>
 <span class='cmbx-10x-x-109'>Definition 2.2.4 </span>(Kantorovich OT between discrete measures)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Given discrete measures in
 (</span><a class='eqref-fixed' href='#eq-eqn-discrete_measure02-2-5' title='eqn:discrete_measure02'>2.5</a><span class='cmti-10x-x-109'>) and a cost function</span> \(c(x,y)\)<span class='cmti-10x-x-109'>, Kantorovich OT between discrete measures is a minimization problem</span>
-<a id='eq-eqn-Kantorovich_discrete_01-2-10'></a>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \sum _{i,j} P_{ij}c(x_i,y_j). \tag {2.10} \label {eqn:Kantorovich_discrete_01}  \end {align}
-</p><!-- l. 710 --><p class='indent'>    <span class='cmti-10x-x-109'>If a cost matrix</span> \(\mathbf {C}\) <span class='cmti-10x-x-109'>is directly given, corresponding to the cost between</span> \(\{x_i\}_{i=1}^n\) <span class='cmti-10x-x-109'>and</span> \(\{y_j\}_{j=1}^m\)<span class='cmti-10x-x-109'>, then the Kantorovich OT
-between probability vectors reads </span><a id='eq-eqn-Kantorovich_discrete_02-2-11'></a>\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle = \sum _{i,j} P_{ij} C_{ij}. \tag {2.11} \label {eqn:Kantorovich_discrete_02}  \end {align}
+<a class="eq-target" id="eq-eqn-Kantorovich_discrete_01-2-10"></a>\begin {align}  \mathcal {L}_{c}(\alpha , \beta ) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \sum _{i,j} P_{ij}c(x_i,y_j). \tag {2.10} \label {eqn:Kantorovich_discrete_01}  \end {align}
+</p><!-- l. 889 --><p class='indent'>    <span class='cmti-10x-x-109'>If a cost matrix</span> \(\mathbf {C}\) <span class='cmti-10x-x-109'>is directly given, corresponding to the cost between</span> \(\{x_i\}_{i=1}^n\) <span class='cmti-10x-x-109'>and</span> \(\{y_j\}_{j=1}^m\)<span class='cmti-10x-x-109'>, then the Kantorovich OT
+between probability vectors reads </span><a class="eq-target" id="eq-eqn-Kantorovich_discrete_02-2-11"></a>\begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) := \min _{\mathbf {P}\in \mathbf {U}(\mathbf {a}, \mathbf {b})} \langle \mathbf {P}, \mathbf {C} \rangle = \sum _{i,j} P_{ij} C_{ij}. \tag {2.11} \label {eqn:Kantorovich_discrete_02}  \end {align}
 </p>
     </div>
-<!-- l. 716 --><p class='indent'>
+<!-- l. 895 --><p class='indent'>
 </p>
     <div class='newtheorem'>
-<!-- l. 719 --><p class='noindent'><span class='head'>
+<!-- l. 898 --><p class='noindent'><span class='head'>
 <a id='x9-10003r5'></a>
 <span class='cmbx-10x-x-109'>Remark 2.2.5.</span>  </span><span class='cmti-10x-x-109'>Discrete Kantorovich OT problem is a linear programming with convex constraints.
 Therefore the minimizers are achieved on the boundary of the convex polytope </span>\( \mathbf {U}(\mathbf {a}, \mathbf {b}) \)<span class='cmti-10x-x-109'>, and are not necessarily
 unique. See Figure </span><a href='#schematic-of-optimal-solutions-of-linear-programming-left-optimal-solutions-are-not-unique-right-optimal-solution-is-unique'><span class='cmti-10x-x-109'>2.3</span><!-- tex4ht:ref: fig:Linear_programming  --></a> <span class='cmti-10x-x-109'>for the schematic illustration.</span>
 </p>
     </div>
-<!-- l. 721 --><p class='indent'>
-</p><!-- l. 723 --><p class='indent'>    The Kantorovich problem (<a class='eqref-fixed' href='#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a> ) is a constrained convex minimization problem, and as such, it can be
+<!-- l. 900 --><p class='indent'>
+</p>
+    <div class='revision'>
+<!-- l. 903 --><p class='indent'>    <span class='cmbx-10x-x-109'>Discrete Kantorovich problem. </span>Let \(P_{ij}\) be the amount of mass transported from \(\bx _i\) to \(\by _j\). The
+constraints are now linear: \[ P\geq 0,\quad P\mathbf {1}_m=a,\quad P^T\mathbf {1}_n=b, \qquad \min _P\sum _{ij}C_{ij}P_{ij}. \] Indeed, \(\pi =\sum _{ij}P_{ij}\delta _{(\bx _i,\by _j)}\). The matrix \(ab^T\) is feasible. In the preceding example we may
+also use \[ P=\begin {pmatrix}1/3&amp;1/6\\0&amp;1/2\end {pmatrix}. \] Only the first mass has been split. Dividing its row by \(1/2\) gives the probabilities \(2/3\) and \(1/3\).
+These conditional probabilities, instead of the entries of \(P\) themselves, will be used in Chapter
+11.
+</p>
+    <figure class="lab" data-plot="split">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+<!-- l. 917 --><p class='indent'>    The Kantorovich problem (<a class='eqref-fixed' href='#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a> ) is a constrained convex minimization problem, and as such, it can be
 naturally paired with a dual problem, which is a constrained concave maximization problem.
+
 The following fundamental proposition explains the relationship between the primal and dual
 problems.
 </p>
     <div class='newtheorem'>
-<!-- l. 725 --><p class='noindent'><span class='head'>
+<!-- l. 919 --><p class='noindent'><span class='head'>
 <a id='x9-10004r6'></a>
 <span class='cmbx-10x-x-109'>Proposition 2.2.6 </span>(Discrete Kantorovich dual)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>The Kantorovich problem (</span><a class='eqref-fixed' href='#eq-eqn-Kantorovich_discrete_02-2-11' title='eqn:Kantorovich_discrete_02'>2.11</a><span class='cmti-10x-x-109'>) admits the dual</span>
 \begin {align}  L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) = \max _{(\mathbf {f}, \mathbf {g}) \in \mathbf {R}(\mathbf {C})} \langle \mathbf {f}, \mathbf {a} \rangle + \langle \mathbf {g}, \mathbf {b} \rangle ,  \tag {2.12} \end {align}
-</p><!-- l. 730 --><p class='indent'>    <span class='cmti-10x-x-109'>where the set of feasible dual variables is </span>\begin {align}  \mathbf {R}(\mathbf {C}) := \{(\mathbf {f}, \mathbf {g}) \in \mathbb {R}^n \times \mathbb {R}^m : \forall (i, j) \in [n] \times [m], \mathbf {f} \oplus \mathbf {g} \leq \mathbf {C} \}.  \tag {2.13} \end {align}
-
-</p><!-- l. 734 --><p class='indent'>    <span class='cmti-10x-x-109'>Such dual variables are often referred to as “Kantorovich potentials”.</span>
+</p><!-- l. 924 --><p class='indent'>    <span class='cmti-10x-x-109'>where the set of feasible dual variables is </span>\begin {align}  \mathbf {R}(\mathbf {C}) := \{(\mathbf {f}, \mathbf {g}) \in \mathbb {R}^n \times \mathbb {R}^m : \forall (i, j) \in [n] \times [m], \mathbf {f} \oplus \mathbf {g} \leq \mathbf {C} \}.  \tag {2.13} \end {align}
+</p><!-- l. 928 --><p class='indent'>    <span class='cmti-10x-x-109'>Such dual variables are often referred to as “Kantorovich potentials”.</span>
 </p>
     </div>
-<!-- l. 735 --><p class='indent'>
+<!-- l. 929 --><p class='indent'>
 </p>
     <figure class='figure' id='x9-10005r3'><span id='schematic-of-optimal-solutions-of-linear-programming-left-optimal-solutions-are-not-unique-right-optimal-solution-is-unique'></span> 
 
@@ -324,15 +318,31 @@ problems.
 
                                                                                             
 <div class='center'>
-<!-- l. 741 --><p class='noindent'>
-</p><!-- l. 742 --><p class='noindent'><img alt='PIC' height='284' src='Figures/linearprograming.png' width='284' /></p></div>
+<!-- l. 935 --><p class='noindent'>
+</p><!-- l. 936 --><p class='noindent'><img alt='PIC' height='284' src='Figures/linearprograming.png' width='284' /></p></div>
 <figcaption class='caption'><span class='id'>Figure 2.3: </span><span class='content'>Schematic of optimal solutions of linear programming. Left: optimal solutions are not
 unique; Right: optimal solution is unique.</span></figcaption><!-- tex4ht:label?: x9-10005r3  -->
 
     </figure>
+    <div class='revision'>
+<!-- l. 945 --><p class='indent'>    <span class='cmbx-10x-x-109'>Dual variables and the active entries. </span>Multiplying the row and column constraints by \(f_i\) and \(g_j\)
+respectively, the Lagrangian reads \[ a^Tf+b^Tg+\sum _{ij}(C_{ij}-f_i-g_j)P_{ij}. \] The infimum over \(P\geq 0\) is finite if and only if \(f_i+g_j\leq C_{ij}\) for all \(i,j\). Maximizing \(a^Tf+b^Tg\) under these
+inequalities gives the dual linear program. In particular, the duality gap of a feasible primal-dual pair is the
+sum of the nonnegative terms \(P_{ij}(C_{ij}-f_i-g_j)\). At optimality only a zero reduced cost can carry positive mass. The converse
+need not hold.
+</p>
+    <figure class="lab" data-plot="dual">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
 
-    <!-- l. 753 -->
-<!-- l. 753 -->
+    <!-- l. 957 -->
+<!-- l. 957 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse4.html">Previous</a>
         <a class="next-link" href="Notesse6.html">Next</a>

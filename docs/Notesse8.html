@@ -90,15 +90,19 @@
       }
     };
   </script>
-  <script defer src="assets/site-20260530.js"></script>
-  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
-</head>
+  <script defer src="assets/review.js"></script>
+  <script async id="MathJax-script" src="assets/es5/tex-chtml-full.js"></script>
+<link rel="stylesheet" href="assets/review.css">
+ <meta name="robots" content="noindex,nofollow">
+ 
+ <script defer src="assets/plots.js"></script>
+ </head>
 <body class="content-page" data-page="Notesse8.html">
   
 <header class="site-header">
   <a class="mobile-brand" href="index.html">Dynamical OT</a>
-  <button class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Contents</button>
-  <nav aria-label="Site links">
+  <button aria-label="Contents" title="Contents" class="toc-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+  <nav aria-label="Site links"><span class="edition">Review edition</span>
     <a href="index.html">home</a>
     <a href="Notesli1.html">structure</a>
     <a href="Notesap2.html">exercises</a>
@@ -115,155 +119,147 @@
     </span>
   </a>
   <div class="sidebar-section">Forage</div>
-  <div class="toc-list">
-    <a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a>
-    <a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a>
-    <a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a>
-    <a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a>
-    <a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a>
-    <a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge v.s. Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-monge" data-page="Notesse5.html"><span>2.2.1</span>Discrete Monge</a>
-    <a class="toc-link toc-subsection" href="Notesse5.html#discrete-kantorovich" data-page="Notesse5.html"><span>2.2.2</span>Discrete Kantorovich</a>
-    <a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a>
-    <a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a>
-    <a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a>
-    <a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Sinkhorn in Log-Domain</a>
-    <a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a>
-    <a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#dykstras-algorithm" data-page="Notesse10.html"><span>4.1.1</span>Dykstra’s Algorithm</a>
-    <a class="toc-link toc-subsection" href="Notesse10.html#alternative-derivations-of-dykstra" data-page="Notesse10.html"><span>4.1.2</span>Alternative Derivations of Dykstra</a>
-    <a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a>
-    <a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#sot-formulation" data-page="Notesse12.html"><span>4.3.1</span>sOT: Formulation</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#entropic-sot" data-page="Notesse12.html"><span>4.3.2</span>Entropic sOT</a>
-    <a class="toc-link toc-subsection" href="Notesse12.html#general-sinkhorn-for-sot" data-page="Notesse12.html"><span>4.3.3</span>General Sinkhorn for sOT</a>
-    <a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wassertein Barycenter</a>
-    <a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a>
-    <a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a>
-    <a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a>
-    <a class="toc-link toc-subsection" href="Notesse16.html#continuous-normalizing-flows" data-page="Notesse16.html"><span>5.3.1</span>Continuous Normalizing Flows</a>
-    <a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-geometry-wasserstein-norm-and-wasserstein-scalar-product" data-page="Notesse17.html"><span>5.4.1</span>Wasserstein Geometry: Wasserstein norm and Wasserstein Scalar Product</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#review-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.2</span>Review: Gradient Flow Dynamics</a>
-    <a class="toc-link toc-subsection" href="Notesse17.html#wasserstein-gradient-flow-dynamics" data-page="Notesse17.html"><span>5.4.3</span>Wasserstein Gradient Flow Dynamics</a>
-    <a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-flow-implict-euler-scheme-in-wasserstein-metric" data-page="Notesse18.html"><span>5.5.1</span>JKO Flow: Implict Euler Scheme in Wasserstein Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-dynamical-form" data-page="Notesse18.html"><span>5.5.2</span>JKO Scheme in Dynamical Form</a>
-    <a class="toc-link toc-subsection" href="Notesse18.html#jko-scheme-in-finite-dimensional-case" data-page="Notesse18.html"><span>5.5.3</span>JKO Scheme in Finite Dimensional Case</a>
-    <a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fish-Rao Problem</a>
-    <a class="toc-link toc-chapter" href="Notesch7.html#deep-learning-approaches" data-page="Notesch7.html"><span>7</span>Deep Learning Approaches</a>
-    <a class="toc-link toc-chapter" href="Notesch8.html#ext-dynamical-ot" data-page="Notesch8.html"><span>8</span>Ext. Dynamical OT</a>
-    <a class="toc-link toc-section" href="Notesse20.html#wasserstein-gradient-flow" data-page="Notesse20.html"><span>8.1</span>Wasserstein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse21.html#transport-hessian-metric" data-page="Notesse21.html"><span>8.2</span>Transport Hessian Metric</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-distance" data-page="Notesse21.html"><span>8.2.1</span>Transport Hessian Distance</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow" data-page="Notesse21.html"><span>8.2.2</span>Transport Hessian Gradient Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-newton-flow" data-page="Notesse21.html"><span>8.2.3</span>Transport Newton Flow</a>
-    <a class="toc-link toc-subsection" href="Notesse21.html#transport-hessian-gradient-flow-vs-stein-gradient-flow" data-page="Notesse21.html"><span>8.2.4</span>Transport Hessian Gradient Flow v.s. Stein Gradient Flow</a>
-    <a class="toc-link toc-section" href="Notesse22.html#nonlocal-ot-and-bb" data-page="Notesse22.html"><span>8.3</span>Nonlocal OT and BB</a>
-    <a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse23.html#proximal-operator1" data-page="Notesse23.html"><span>A.1</span>Proximal Operator</a>
-    <a class="toc-link toc-section" href="Notesse24.html#proximal-gradient-descent" data-page="Notesse24.html"><span>A.2</span>Proximal Gradient Descent</a>
-    <a class="toc-link toc-section" href="Notesse25.html#primaldual-algorithm" data-page="Notesse25.html"><span>A.3</span>Primal-dual Algorithm</a>
-    <a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a>
-    <a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a>
-  </div>
-</nav>
+  <div class="toc-list"><div class="chap-row"><a class="toc-link toc-chapter" href="Notesch1.html#preliminaries" data-page="Notesch1.html"><span>1</span>Preliminaries</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-1" title="Sections of Preliminaries" aria-label="Sections of Preliminaries"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-1" hidden><a class="toc-link toc-section" href="Notesse1.html#pushforward" data-page="Notesse1.html"><span>1.1</span>Push-forward</a><a class="toc-link toc-section" href="Notesse2.html#transport" data-page="Notesse2.html"><span>1.2</span>Transport</a><a class="toc-link toc-section" href="Notesse3.html#jacobian" data-page="Notesse3.html"><span>1.3</span>Jacobian</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch2.html#static-ot" data-page="Notesch2.html"><span>2</span>Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-2" title="Sections of Static OT" aria-label="Sections of Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-2" hidden><a class="toc-link toc-section" href="Notesse4.html#monge-vs-kantorovich" data-page="Notesse4.html"><span>2.1</span>Monge and Kantorovich</a><a class="toc-link toc-section" href="Notesse5.html#discrete-ot" data-page="Notesse5.html"><span>2.2</span>Discrete OT</a><a class="toc-link toc-section" href="Notesse6.html#wasserstein-distance" data-page="Notesse6.html"><span>2.3</span>Wasserstein Distance</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch3.html#entropic-regularization" data-page="Notesch3.html"><span>3</span>Entropic Regularization</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-3" title="Sections of Entropic Regularization" aria-label="Sections of Entropic Regularization"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-3" hidden><a class="toc-link toc-section" href="Notesse7.html#entropic-regularization1" data-page="Notesse7.html"><span>3.1</span>Entropic Regularization</a><a class="toc-link toc-section" href="Notesse8.html#sinkhorn" data-page="Notesse8.html"><span>3.2</span>Sinkhorn</a><a class="toc-link toc-section" href="Notesse9.html#sinkhorn-in-logdomain" data-page="Notesse9.html"><span>3.3</span>Log-domain Sinkhorn</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch4.html#unbalanced-static-ot" data-page="Notesch4.html"><span>4</span>Unbalanced Static OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-4" title="Sections of Unbalanced Static OT" aria-label="Sections of Unbalanced Static OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-4" hidden><a class="toc-link toc-section" href="Notesse10.html#unbalanced-ot" data-page="Notesse10.html"><span>4.1</span>Unbalanced OT</a><a class="toc-link toc-section" href="Notesse11.html#partial-ot" data-page="Notesse11.html"><span>4.2</span>Partial OT</a><a class="toc-link toc-section" href="Notesse12.html#supervised-ot" data-page="Notesse12.html"><span>4.3</span>Supervised OT</a><a class="toc-link toc-section" href="Notesse13.html#wassertein-barycenter" data-page="Notesse13.html"><span>4.4</span>Wasserstein barycenter</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch5.html#dynamical-ot" data-page="Notesch5.html"><span>5</span>Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-5" title="Sections of Dynamical OT" aria-label="Sections of Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-5" hidden><a class="toc-link toc-section" href="Notesse14.html#benamoubrenier" data-page="Notesse14.html"><span>5.1</span>Benamou-Brenier</a><a class="toc-link toc-section" href="Notesse15.html#straight-trajectories" data-page="Notesse15.html"><span>5.2</span>Straight Trajectories</a><a class="toc-link toc-section" href="Notesse16.html#lagrangian-form" data-page="Notesse16.html"><span>5.3</span>Lagrangian Form</a><a class="toc-link toc-section" href="Notesse17.html#otto-calculus" data-page="Notesse17.html"><span>5.4</span>Otto Calculus</a><a class="toc-link toc-section" href="Notesse18.html#jko-scheme" data-page="Notesse18.html"><span>5.5</span>JKO Scheme</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch6.html#unbalanced-dynamical-ot" data-page="Notesch6.html"><span>6</span>Unbalanced Dynamical OT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-6" title="Sections of Unbalanced Dynamical OT" aria-label="Sections of Unbalanced Dynamical OT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-6" hidden><a class="toc-link toc-section" href="Notesse19.html#fishrao-problem" data-page="Notesse19.html"><span>6.1</span>Fisher–Rao problem</a><a class="toc-link toc-section" href="Notesse20.html#transport-and-reaction" data-page="Notesse20.html"><span>6.2</span>Transport and reaction</a><a class="toc-link toc-section" href="Notesse21.html#optimality-equations" data-page="Notesse21.html"><span>6.3</span>Optimality equations</a><a class="toc-link toc-section" href="Notesse22.html#two-point-masses" data-page="Notesse22.html"><span>6.4</span>Two point masses</a><a class="toc-link toc-section" href="Notesse23.html#a-discrete-solver" data-page="Notesse23.html"><span>6.5</span>A discrete solver</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch7.html#ot-on-graphs" data-page="Notesch7.html"><span>7</span>OT on Graphs</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-7" title="Sections of OT on Graphs" aria-label="Sections of OT on Graphs"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-7" hidden><a class="toc-link toc-section" href="Notesse24.html#reversibility" data-page="Notesse24.html"><span>7.1</span>Reversibility</a><a class="toc-link toc-section" href="Notesse25.html#flux-and-action" data-page="Notesse25.html"><span>7.2</span>Flux and action</a><a class="toc-link toc-section" href="Notesse26.html#logarithmic-mean" data-page="Notesse26.html"><span>7.3</span>Logarithmic mean</a><a class="toc-link toc-section" href="Notesse27.html#two-vertices" data-page="Notesse27.html"><span>7.4</span>Two vertices</a><a class="toc-link toc-section" href="Notesse28.html#computation" data-page="Notesse28.html"><span>7.5</span>Computation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch8.html#syncot-and-unsyncot" data-page="Notesch8.html"><span>8</span>SyncOT and UnSyncOT</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-8" title="Sections of SyncOT and UnSyncOT" aria-label="Sections of SyncOT and UnSyncOT"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-8" hidden><a class="toc-link toc-section" href="Notesse29.html#two-spaces" data-page="Notesse29.html"><span>8.1</span>Two spaces</a><a class="toc-link toc-section" href="Notesse30.html#monge-synchronization" data-page="Notesse30.html"><span>8.2</span>Monge synchronization</a><a class="toc-link toc-section" href="Notesse31.html#density-synchronization" data-page="Notesse31.html"><span>8.3</span>Density synchronization</a><a class="toc-link toc-section" href="Notesse32.html#kernel-synchronization" data-page="Notesse32.html"><span>8.4</span>Kernel synchronization</a><a class="toc-link toc-section" href="Notesse33.html#discretization" data-page="Notesse33.html"><span>8.5</span>Discretization</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch9.html#deep-learning-approaches" data-page="Notesch9.html"><span>9</span>Deep learning</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-9" title="Sections of Deep learning" aria-label="Sections of Deep learning"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-9" hidden><a class="toc-link toc-section" href="Notesse34.html#neural-ode" data-page="Notesse34.html"><span>9.1</span>Neural ODE</a><a class="toc-link toc-section" href="Notesse35.html#continuous-normalizing-flows1" data-page="Notesse35.html"><span>9.2</span>Continuous normalizing flows</a><a class="toc-link toc-section" href="Notesse36.html#action-and-endpoint-loss" data-page="Notesse36.html"><span>9.3</span>Action and endpoint loss</a><a class="toc-link toc-section" href="Notesse37.html#flow-matching" data-page="Notesse37.html"><span>9.4</span>Flow matching</a><a class="toc-link toc-section" href="Notesse38.html#choosing-pairs" data-page="Notesse38.html"><span>9.5</span>Choosing pairs</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch10.html#wasserstein-gradient-flow" data-page="Notesch10.html"><span>10</span>Wasserstein Gradient Flow</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-10" title="Sections of Wasserstein Gradient Flow" aria-label="Sections of Wasserstein Gradient Flow"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-10" hidden><a class="toc-link toc-section" href="Notesse39.html#wasserstein-gradient-flow1" data-page="Notesse39.html"><span>10.1</span>The Wasserstein gradient</a><a class="toc-link toc-section" href="Notesse40.html#three-energies" data-page="Notesse40.html"><span>10.2</span>Three energies</a><a class="toc-link toc-section" href="Notesse41.html#displacement-convexity" data-page="Notesse41.html"><span>10.3</span>Displacement convexity</a><a class="toc-link toc-section" href="Notesse42.html#metric-formulation" data-page="Notesse42.html"><span>10.4</span>Metric formulation</a><a class="toc-link toc-section" href="Notesse43.html#evi-and-contraction" data-page="Notesse43.html"><span>10.5</span>EVI and contraction</a><a class="toc-link toc-section" href="Notesse44.html#minimizing-movements" data-page="Notesse44.html"><span>10.6</span>Minimizing movements</a><a class="toc-link toc-section" href="Notesse45.html#transport-hessian-metric" data-page="Notesse45.html"><span>10.7</span>Transport Hessian Metric</a><a class="toc-link toc-section" href="Notesse46.html#nonlocal-ot-and-bb" data-page="Notesse46.html"><span>10.8</span>Nonlocal OT and BB</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesch11.html#singlecell-biology" data-page="Notesch11.html"><span>11</span>Single-cell biology</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-11" title="Sections of Single-cell biology" aria-label="Sections of Single-cell biology"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-11" hidden><a class="toc-link toc-section" href="Notesse47.html#data-and-sampling" data-page="Notesse47.html"><span>11.1</span>Data and sampling</a><a class="toc-link toc-section" href="Notesse48.html#preprocessing" data-page="Notesse48.html"><span>11.2</span>Preprocessing</a><a class="toc-link toc-section" href="Notesse49.html#ot-between-snapshots" data-page="Notesse49.html"><span>11.3</span>OT between snapshots</a><a class="toc-link toc-section" href="Notesse50.html#growth-and-fate" data-page="Notesse50.html"><span>11.4</span>Growth and fate</a><a class="toc-link toc-section" href="Notesse51.html#continuous-time" data-page="Notesse51.html"><span>11.5</span>Continuous time</a><a class="toc-link toc-section" href="Notesse52.html#other-designs" data-page="Notesse52.html"><span>11.6</span>Other designs</a><a class="toc-link toc-section" href="Notesse53.html#validation" data-page="Notesse53.html"><span>11.7</span>Validation</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap1.html#proximal-operator" data-page="Notesap1.html"><span>A</span>Proximal Operator</a><button type="button" class="expand" aria-expanded="false" aria-controls="group-A" title="Sections of Proximal Operator" aria-label="Sections of Proximal Operator"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></button></div><div id="group-A" hidden><a class="toc-link toc-section" href="Notesse54.html#proximal-operator1" data-page="Notesse54.html"><span>A.1</span>Proximal Operator</a><a class="toc-link toc-section" href="Notesse55.html#proximal-gradient-descent" data-page="Notesse55.html"><span>A.2</span>Proximal Gradient Descent</a><a class="toc-link toc-section" href="Notesse56.html#primaldual-algorithm" data-page="Notesse56.html"><span>A.3</span>Primal-dual Algorithm</a></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap2.html#exercises" data-page="Notesap2.html"><span>B</span>Exercises</a></div><div id="group-B" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesap3.html#answers-to-exercises" data-page="Notesap3.html"><span>C</span>Answers to Exercises</a></div><div id="group-C" hidden></div>
+<div class="chap-row"><a class="toc-link toc-chapter" href="Notesli2.html#bibliography" data-page="Notesli2.html"><span>Ref.</span>Bibliography</a></div><div id="group-Ref." hidden></div></div></nav>
     <main class="site-main">
-      <!-- l. 875 -->
+      <!-- l. 1138 -->
     <h3 class='sectionHead' id='sinkhorn'><span class='titlemark'>3.2   </span> <a id='x13-140003.2'></a>Sinkhorn’s Algorithm</h3>
-<!-- l. 878 --><p class='noindent'>In this section, we introduce the Sinkhorn algorithm, a major breakthrough of the past decade <span class='cite'>[<a href='Notesli2.html#Xcuturi2013sinkhorn'>13</a>]</span>, which has
+<!-- l. 1141 --><p class='noindent'>In this section, we introduce the Sinkhorn algorithm, a major breakthrough of the past decade <span class='cite'>[<a href='Notesli2.html#Xcuturi2013sinkhorn'>18</a>]</span>, which has
 revitalized the application of optimal transport across diverse fields. We begin by presenting the following
 lemma, which indicates that the solution to the entropic regularized OT problem has a so-called <span class='cmti-10x-x-109'>diagonal
 rescaling decomposition</span>.
 </p>
     <div class='newtheorem'>
-<!-- l. 881 --><p class='noindent'><span class='head'>
+<!-- l. 1144 --><p class='noindent'><span class='head'>
 <a id='x13-14001r1'></a>
 <span class='cmbx-10x-x-109'>Proposition 3.2.1 </span>(Diagonal rescaling decomposition)<span class='cmbx-10x-x-109'>.</span>  </span> <span class='cmti-10x-x-109'>The solution to (</span><a class='eqref-fixed' href='Notesse7.html#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a><span class='cmti-10x-x-109'>) is unique and has the form</span> \(\mathbf {P} = \mathrm {diag}(\mathbf {u})\mathbf {K}\mathrm {diag}(\mathbf {v})\)<span class='cmti-10x-x-109'>,
 or componentwisely </span>\begin {align*}  P_{i,j} = u_i K_{i,j} v_j, \quad \forall (i,j) \in [n] \times [m]  \end {align*}
-</p><!-- l. 886 --><p class='indent'>    <span class='cmti-10x-x-109'>for two (unknown) scaling variables</span> \((\mathbf {u}, \mathbf {v}) \in \mathbb {R}_+^n \times \mathbb {R}_+^m\)<span class='cmti-10x-x-109'>.</span>
+</p><!-- l. 1149 --><p class='indent'>    <span class='cmti-10x-x-109'>for two (unknown) scaling variables</span> \((\mathbf {u}, \mathbf {v}) \in \mathbb {R}_+^n \times \mathbb {R}_+^m\)<span class='cmti-10x-x-109'>.</span>
 </p>
     </div>
-<!-- l. 887 --><p class='indent'>
+<!-- l. 1150 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 890 --><p class='indent'>    <span class='head'>
+<!-- l. 1153 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>Introducing two dual variables \(\mathbf {f} \in \mathbb {R}^n, \mathbf {g} \in \mathbb {R}^m\) for each marginal constraint, the Lagrangian of (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-OT_entropic-3-2' title='eqn:OT_entropic'>3.2</a>) reads
 \begin {align*}  \mathcal {L}(\mathbf {P}; \mathbf {f}, \mathbf {g}) = \langle \mathbf {P}, \mathbf {C} \rangle - \epsilon H(\mathbf {P}) - \langle \mathbf {f}, \mathbf {P} \mathbb {1} - \mathbf {a} \rangle - \langle \mathbf {g}, \mathbf {P}^{\mathrm {T}} \mathbb {1} - \mathbf {b} \rangle .  \end {align*}
-</p><!-- l. 895 --><p class='indent'>    First-order conditions then yield \begin {align*}  \frac {\partial \mathcal {L}(\mathbf {P}, \mathbf {f}, \mathbf {g})}{\partial P_{i,j}} = C_{i,j} + \epsilon \log (P_{i,j}) - f_i - g_j = 0,  \end {align*}
-</p><!-- l. 899 --><p class='indent'>    from which we get \begin {align*}  P_{i,j} = e^{f_i/\epsilon } e^{-C_{i,j}/\epsilon } e^{g_j/\epsilon },  \end {align*}
-</p><!-- l. 903 --><p class='indent'>    or in the matrix form \begin {align*}  \mathbf {P} = \text {diag}(e^{\mathbf {f}/\epsilon }) e^{-\mathbf {C}/\epsilon } \text {diag}(e^{\mathbf {g}/\epsilon }).  \end {align*}
-</p><!-- l. 907 --><p class='indent'>    Taking \(\mathbf {u} = e^{\mathbf {f}/\epsilon }, \mathbf {v} = e^{\mathbf {g}/\epsilon }, \mathbf {K} = e^{-\mathbf {C}/\epsilon }\), the diagonal rescaling decomposition is obtained.                                                 □
+</p><!-- l. 1158 --><p class='indent'>    First-order conditions then yield \begin {align*}  \frac {\partial \mathcal {L}(\mathbf {P}, \mathbf {f}, \mathbf {g})}{\partial P_{i,j}} = C_{i,j} + \epsilon \log (P_{i,j}) - f_i - g_j = 0,  \end {align*}
+</p><!-- l. 1162 --><p class='indent'>    from which we get \begin {align*}  P_{i,j} = e^{f_i/\epsilon } e^{-C_{i,j}/\epsilon } e^{g_j/\epsilon },  \end {align*}
+</p><!-- l. 1166 --><p class='indent'>    or in the matrix form \begin {align*}  \mathbf {P} = \text {diag}(e^{\mathbf {f}/\epsilon }) e^{-\mathbf {C}/\epsilon } \text {diag}(e^{\mathbf {g}/\epsilon }).  \end {align*}
+</p><!-- l. 1170 --><p class='indent'>    Taking \(\mathbf {u} = e^{\mathbf {f}/\epsilon }, \mathbf {v} = e^{\mathbf {g}/\epsilon }, \mathbf {K} = e^{-\mathbf {C}/\epsilon }\), the diagonal rescaling decomposition is obtained.                                                 □
+</p>
 
+    </div>
+    <div class='revision'>
+<!-- l. 1174 --><p class='indent'>    <span class='cmbx-10x-x-109'>Why two vectors are sufficient. </span>We remove the zero rows and columns prescribed by the marginals
+and assume that \(C\) is finite. The optimal \(P_\epsilon \) is positive. Otherwise mixing it slightly with \(ab^T\) gives a directional
+derivative of \(-\infty \) at zero. Using \(f_i\) and \(g_j\) as the Lagrange multipliers, the stationary equation for each entry reads \[ C_{ij}+\epsilon \log P_{ij}-f_i-g_j=0. \]
+Accordingly \(P_{ij}=u_iK_{ij}v_j\), where \(u_i=\exp (f_i/\epsilon )\) and \(v_j=\exp (g_j/\epsilon )\). Note that \((cu,v/c)\) gives exactly the same matrix for any \(c&gt;0\). The uniqueness of \(P_\epsilon \) does not
+imply the uniqueness of the scaling vectors.
 </p>
     </div>
-<!-- l. 910 --><p class='indent'>    The above proposition implies that the unknown variables \((\mathbf {u},\mathbf {v})\) satisfy the following nonlinear equations
+<!-- l. 1182 --><p class='indent'>    The above proposition implies that the unknown variables \((\mathbf {u},\mathbf {v})\) satisfy the following nonlinear equations
 which corresond to the mass conservation constraints \(\mathbf {P} \in \mathbf {U}(\mathbf {a},\mathbf {b})\): \begin {align*}  \operatorname {diag}(\mathbf {u}) \mathbf {K} \operatorname {diag}(\mathbf {v}) \mathbb {1} &amp;= \mathbf {a}, \quad \operatorname {diag}(\mathbf {v}) \mathbf {K}^{\mathrm {T}} \operatorname {diag}(\mathbf {u}) \mathbb {1} = \mathbf {b}.  \end {align*}
-</p><!-- l. 915 --><p class='indent'>    These two equations can be further simplified, since \(\operatorname {diag}(\mathbf {v}) \mathbb {1}\) is simply \(\mathbf {v}\), and the multiplication of \(\operatorname {diag}(\mathbf {u})\) times \(\mathbf {K} \mathbf {v}\) is
-<a id='eq-eqn-Sinkhorn00-3-8'></a>\begin {align} \tag {3.8} \label {eqn:Sinkhorn00} \mathbf {u} \odot (\mathbf {K} \mathbf {v}) = \mathbf {a}, \quad \mathbf {v} \odot (\mathbf {K}^{\mathrm {T}} \mathbf {u}) = \mathbf {b},  \end {align}
-</p><!-- l. 920 --><p class='indent'>    where \(\odot \) corresponds to entrywise multiplication of vectors. That problem is known in the
+</p><!-- l. 1187 --><p class='indent'>    These two equations can be further simplified, since \(\operatorname {diag}(\mathbf {v}) \mathbb {1}\) is simply \(\mathbf {v}\), and the multiplication of \(\operatorname {diag}(\mathbf {u})\) times \(\mathbf {K} \mathbf {v}\) is
+<a class="eq-target" id="eq-eqn-Sinkhorn00-3-8"></a>\begin {align} \tag {3.8} \label {eqn:Sinkhorn00} \mathbf {u} \odot (\mathbf {K} \mathbf {v}) = \mathbf {a}, \quad \mathbf {v} \odot (\mathbf {K}^{\mathrm {T}} \mathbf {u}) = \mathbf {b},  \end {align}
+</p><!-- l. 1192 --><p class='indent'>    where \(\odot \) corresponds to entrywise multiplication of vectors. That problem is known in the
 numerical analysis community as the matrix scaling problem. An intuitive way to handle these
 equations is to solve them iteratively, by modifying first \(\mathbf {u}\) so that it satisfies the left-hand side of
 Equation (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn00-3-8' title='eqn:Sinkhorn00'>3.8</a>), and then \(\mathbf {v}\) to satisfy its right-hand side. These two updates define <span class='cmti-10x-x-109'>Sinkhorn’s
 algorithm</span>,
-</p><!-- l. 925 --><p class='indent'>    <a id='eq-eqn-Sinkhorn01-3-9'></a>\begin {align} \tag {3.9} \label {eqn:Sinkhorn01} \mathbf {u}^{(\ell +1)} := \frac {\mathbf {a}}{\mathbf {K} \mathbf {v}^{(\ell )}}, \quad \mathbf {v}^{(\ell +1)} &amp;:= \frac {\mathbf {b}}{\mathbf {K}^{\mathrm {T}} \mathbf {u}^{(\ell +1)}},  \end {align}
-</p><!-- l. 926 --><p class='indent'>    initialized with an arbitrary positive vector \(\mathbf {v}^{(0)} = \mathbb {1}\). The division operator used above between two vectors is to
+</p><!-- l. 1197 --><p class='indent'>    <a class="eq-target" id="eq-eqn-Sinkhorn01-3-9"></a>\begin {align} \tag {3.9} \label {eqn:Sinkhorn01} \mathbf {u}^{(\ell +1)} := \frac {\mathbf {a}}{\mathbf {K} \mathbf {v}^{(\ell )}}, \quad \mathbf {v}^{(\ell +1)} &amp;:= \frac {\mathbf {b}}{\mathbf {K}^{\mathrm {T}} \mathbf {u}^{(\ell +1)}},  \end {align}
+</p><!-- l. 1198 --><p class='indent'>    initialized with an arbitrary positive vector \(\mathbf {v}^{(0)} = \mathbb {1}\). The division operator used above between two vectors is to
 be understood entrywise.
-</p><!-- l. 928 --><p class='indent'>    Note that a different initialization will likely lead to a different solution for \(\mathbf {u}, \mathbf {v}\), since \(\mathbf {u}, \mathbf {v}\) are only defined up to
+</p><!-- l. 1200 --><p class='indent'>    Note that a different initialization will likely lead to a different solution for \(\mathbf {u}, \mathbf {v}\), since \(\mathbf {u}, \mathbf {v}\) are only defined up to
 a multiplicative constant (if \(\mathbf {u}, \mathbf {v}\) satisfy (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn00-3-8' title='eqn:Sinkhorn00'>3.8</a>), then so do \(\lambda \mathbf {u}, \mathbf {v}/\lambda \) for any \(\lambda &gt; 0\)). It turns out, however, that these iterations
 converge and all result in the same optimal coupling \(\operatorname {diag}(\mathbf {u}) \mathbf {K} \operatorname {diag}(\mathbf {v})\), which is evolved from the Gibbs kernel \(\mathbf {K}\) by
 progressively shifting the mass away from the diagonal.
 </p>
     <div class='newtheorem'>
-<!-- l. 930 --><p class='noindent'><span class='head'>
+<!-- l. 1202 --><p class='noindent'><span class='head'>
 <a id='x13-14002r2'></a>
 <span class='cmbx-10x-x-109'>Remark 3.2.2 </span>(Overall complexity)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>By performing a careful convergence analysis (assuming</span> \(n = m\) <span class='cmti-10x-x-109'>for
 simplicity), </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xaltschuler2017near'><span class='cmti-10x-x-109'>1</span></a><span class='cmti-10x-x-109'>]</span></span> <span class='cmti-10x-x-109'>showed that by setting</span> \(\epsilon = \frac {4 \log (n)}{\tau }\)<span class='cmti-10x-x-109'>,</span> \(O(\|\mathbf {C}\|_{\infty }^3 \log (n) \tau ^{-3})\) <span class='cmti-10x-x-109'>Sinkhorn iterations (with an additional rounding step to compute a
 valid coupling</span> \(\hat {\mathbf {P}} \in \mathbf {U}(\mathbf {a}, \mathbf {b})\)<span class='cmti-10x-x-109'>) are sufficient to ensure that </span>\begin {align*}  \langle \hat {\mathbf {P}}, \mathbf {C} \rangle \leq L_{\mathbf {C}}(\mathbf {a}, \mathbf {b}) + \tau .  \end {align*}
-</p><!-- l. 935 --><p class='indent'>    <span class='cmti-10x-x-109'>This implies that Sinkhorn computes a</span> \(\tau \)<span class='cmti-10x-x-109'>-approximate solution of the unregularized OT problem in</span> \(O(n^2 \log (n) \tau ^{-3})\)
+</p><!-- l. 1207 --><p class='indent'>    <span class='cmti-10x-x-109'>This implies that Sinkhorn computes a</span> \(\tau \)<span class='cmti-10x-x-109'>-approximate solution of the unregularized OT problem in</span> \(O(n^2 \log (n) \tau ^{-3})\)
 <span class='cmti-10x-x-109'>operations.</span>
 </p>
     </div>
-<!-- l. 936 --><p class='indent'>
-</p><!-- l. 938 --><p class='indent'>    Note that Sinkhorn algorithm (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn01-3-9' title='eqn:Sinkhorn01'>3.9</a>) is equivalent to the Bregman iteration. We summarize it in the
+<!-- l. 1208 --><p class='indent'>
+
+</p>
+    <div class='revision'>
+<!-- l. 1211 --><p class='indent'>    <span class='cmbx-10x-x-109'>The iteration. </span>Given \(v^0&gt;0\), we successively enforce the two marginal constraints: \[ u^{k+1}=\frac {a}{Kv^k},\qquad v^{k+1}=\frac {b}{K^Tu^{k+1}}. \] All the divisions are
+componentwise. Immediately after the second update the column sums are exact. Are the row sums still
+exact? In general they are not. Hence we check, for \(P^k=\diag (u^k)K\diag (v^k)\), \(\|P^k\mathbf 1-a\|_1+\|(P^k)^T\mathbf 1-b\|_1\). A dense sweep costs \(O(nm)\) arithmetic operations. This is the
+cost of one sweep, not the cost to obtain a prescribed accuracy for the original linear program. Both the
+regularization error and the stopping error have to be considered.
+</p>
+    <figure class="lab" data-plot="sink">
+ <figcaption><strong></strong><span></span></figcaption>
+ <div class="drawing"><canvas role="img"></canvas></div>
+ <div class="measure"></div>
+ <div class="controls"><button class="play" type="button" title="Play" aria-label="Play"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></button>
+ <div class="inputs"></div>
+ 
+ <button type="button" class="reset" aria-label="Reset figure" title="Reset figure"><svg role="presentation" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button></div></figure>
+    </div>
+<!-- l. 1223 --><p class='indent'>    Note that Sinkhorn algorithm (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn01-3-9' title='eqn:Sinkhorn01'>3.9</a>) is equivalent to the Bregman iteration. We summarize it in the
 following lemma.
 </p>
     <div class='newtheorem'>
-<!-- l. 939 --><p class='noindent'><span class='head'>
+<!-- l. 1224 --><p class='noindent'><span class='head'>
 <a id='x13-14003r3'></a>
-
 <span class='cmbx-10x-x-109'>Lemma 3.2.3 </span>(Bregman interation)<span class='cmbx-10x-x-109'>.</span>  </span><span class='cmti-10x-x-109'>Denoting </span>\begin {align*}  \mathcal {C}_\mathbf {a} \coloneqq \{\mathbf {P} : \mathbf {P} \mathbb {1} = \mathbf {a} \}, \quad \mathcal {C}_\mathbf {b} \coloneqq \{\mathbf {P} : \mathbf {P}^\mathrm {T} \mathbb {1} = \mathbf {b} \}  \end {align*}
-</p><!-- l. 945 --><p class='indent'>    <span class='cmti-10x-x-109'>as the row and column constraints, we have</span> \(\mathbf {U}(\mathbf {a}, \mathbf {b}) = \mathcal {C}_\mathbf {a} \cap \mathcal {C}_\mathbf {b}\)<span class='cmti-10x-x-109'>. One can use Bregman iterative projections </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xbregman1967relaxation'><span class='cmti-10x-x-109'>5</span></a><span class='cmti-10x-x-109'>]</span></span><span class='cmti-10x-x-109'>,</span>
-<a id='eq-eqn-Bregman-3-10'></a>\begin {align} \tag {3.10} \label {eqn:Bregman} \mathbf {P}^{(\ell +1)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(\ell )}) &amp; \quad \mathbf {P}^{(\ell +2)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {b}} (\mathbf {P}^{(\ell +1)}).  \end {align}
-</p><!-- l. 951 --><p class='indent'>    <span class='cmti-10x-x-109'>Since the sets</span> \(\mathcal {C}_\mathbf {a}\) <span class='cmti-10x-x-109'>and</span> \(\mathcal {C}_\mathbf {b}\) <span class='cmti-10x-x-109'>are affine, these iterations are known to converge to the solution of</span>  (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-KL_proj-3-6' title='eqn:KL_proj'>3.6</a>)<span class='cmti-10x-x-109'>; see </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xbregman1967relaxation'><span class='cmti-10x-x-109'>5</span></a><span class='cmti-10x-x-109'>]</span></span><span class='cmti-10x-x-109'>.
+</p><!-- l. 1230 --><p class='indent'>    <span class='cmti-10x-x-109'>as the row and column constraints, we have</span> \(\mathbf {U}(\mathbf {a}, \mathbf {b}) = \mathcal {C}_\mathbf {a} \cap \mathcal {C}_\mathbf {b}\)<span class='cmti-10x-x-109'>. One can use Bregman iterative projections </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xbregman1967relaxation'><span class='cmti-10x-x-109'>6</span></a><span class='cmti-10x-x-109'>]</span></span><span class='cmti-10x-x-109'>,</span>
+<a class="eq-target" id="eq-eqn-Bregman-3-10"></a>\begin {align} \tag {3.10} \label {eqn:Bregman} \mathbf {P}^{(\ell +1)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(\ell )}) &amp; \quad \mathbf {P}^{(\ell +2)} \coloneqq \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {b}} (\mathbf {P}^{(\ell +1)}).  \end {align}
+</p><!-- l. 1236 --><p class='indent'>    <span class='cmti-10x-x-109'>Since the sets</span> \(\mathcal {C}_\mathbf {a}\) <span class='cmti-10x-x-109'>and</span> \(\mathcal {C}_\mathbf {b}\) <span class='cmti-10x-x-109'>are affine, these iterations are known to converge to the solution of</span>  (<a class='eqref-fixed' href='Notesse7.html#eq-eqn-KL_proj-3-6' title='eqn:KL_proj'>3.6</a>)<span class='cmti-10x-x-109'>; see </span><span class='cite'><span class='cmti-10x-x-109'>[</span><a href='Notesli2.html#Xbregman1967relaxation'><span class='cmti-10x-x-109'>6</span></a><span class='cmti-10x-x-109'>]</span></span><span class='cmti-10x-x-109'>.
 These iterates are equivalent to Sinkhorn iterations</span> (<a class='eqref-fixed' href='#eq-eqn-Sinkhorn01-3-9' title='eqn:Sinkhorn01'>3.9</a>)<span class='cmti-10x-x-109'>.</span>
 </p>
     </div>
-<!-- l. 952 --><p class='indent'>
+<!-- l. 1237 --><p class='indent'>
 </p>
     <div class='proof'>
-<!-- l. 955 --><p class='indent'>    <span class='head'>
+<!-- l. 1240 --><p class='indent'>    <span class='head'>
 <span class='cmti-10x-x-109'>Proof.</span> </span>We only prove the equivalence between Sinkhorn and Bregman. The convergence can
 be found in the reference. Assuming we have a diagonally rescaling decomposition at \((2\ell )\)-th step:
 \begin {align*}  \mathbf {P}^{(2\ell )} &amp;\coloneqq \operatorname {diag}(\mathbf {u}^{(\ell )}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )}).  \end {align*}
-</p><!-- l. 959 --><p class='indent'>    Now let us consider the KL projection problem in (<a class='eqref-fixed' href='#eq-eqn-Bregman-3-10' title='eqn:Bregman'>3.10</a>): \begin {align*}  \mathbf {P}^{(2\ell +1)} = \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(2\ell )}) = \operatorname {argmin}_{\mathbf {P}\in \mathcal {C}_{\mathbf {a}}} \epsilon \operatorname {KL}(\mathbf {P}|\mathbf {P}^{2\ell }).  \end {align*}
-</p><!-- l. 963 --><p class='indent'>    Rewrite this constrained problem in Lagrangian form \begin {align*}  \mathcal {L}(\mathbf {P};\mathbf {f}) = \epsilon \operatorname {KL}(\mathbf {P}|\mathbf {P}^{2\ell }) - \langle \mathbf {f}, \mathbf {P} \mathbb {1} - \mathbf {a} \rangle  \end {align*}
-</p><!-- l. 967 --><p class='indent'>    and take the first-order derivative, we have \begin {align*}  \frac {\partial \mathcal {L}(\mathbf {P};\mathbf {f})}{\partial P_{i,j}} = \epsilon \log \frac {P_{ij}}{P_{ij}^{(2\ell )}} - f_i = 0 \Rightarrow P_{ij} = e^{f_i/\epsilon }P_{ij}^{(2\ell )} \Rightarrow \mathbf {P}^{(2\ell +1)} = \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )}.  \end {align*}
-</p><!-- l. 973 --><p class='indent'>    From the constraint of \(\mathcal {C}_\mathbf {a}\), \begin {align*}  \mathbf {P}^{(2\ell +1)}\mathbb {1}= \mathbf {a} \Rightarrow \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )}\mathbb {1} = e^{\mathbf {f}/\epsilon }\odot (\mathbf {P}^{(2\ell )}\mathbb {1}) = \mathbf {a} \Rightarrow e^{\mathbf {f}/\epsilon } = \frac {\mathbf {a}}{\mathbf {P}^{(2\ell )}\mathbb {1}}.  \end {align*}
-</p><!-- l. 978 --><p class='indent'>    Then \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp; = \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )} \\ &amp; = \operatorname {diag}\left (\frac {\mathbf {a}}{\mathbf {P}^{(2\ell )}\mathbb {1}}\right )\mathbf {P}^{(2\ell )} \\ &amp; = \operatorname {diag}\left (\frac {\mathbf {a}}{ \mathbf {u}^{(\ell )} \odot (\mathbf {K} \mathbf {v}^{(\ell )}) }\right ) \operatorname {diag}(\mathbf {u}^{(\ell )}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )}) \\ &amp; = \operatorname {diag}\left (\frac {\mathbf {a}}{ \mathbf {K} \mathbf {v}^{(\ell )} }\right ) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )})  \end {align*}
-</p><!-- l. 985 --><p class='indent'>    from which we see that the update from \(\mathbf {P}^{(2\ell )} \rightarrow \mathbf {P}^{(2\ell +1)}\) is equivalent to take \(\mathbf {u}^{(\ell )} \rightarrow \frac {\mathbf {a}}{ \mathbf {K} \mathbf {v}^{(\ell )} }: = \mathbf {u}^{(\ell +1)}\): \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;\coloneqq \operatorname {diag}(\mathbf {u}^{(\ell +1)}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )}).  \end {align*}
-</p><!-- l. 989 --><p class='indent'>    Similarly the update from \(\mathbf {P}^{(2\ell +1)} \rightarrow \mathbf {P}^{(2\ell +2)}\) is equivalent to take \(\mathbf {v}^{(\ell )} \rightarrow \frac {\mathbf {b}}{ \mathbf {K}^{\mathrm {T}} \mathbf {u}^{(\ell +1)} }: = \mathbf {v}^{(\ell +1)}\): \begin {align*}  \mathbf {P}^{(2\ell +2)} &amp;\coloneqq \operatorname {diag}(\mathbf {u}^{(\ell +1)}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell +1)}).  \end {align*}
-</p><!-- l. 993 --><p class='indent'>    The equivalence is proved.                                                                                          □
+</p><!-- l. 1244 --><p class='indent'>    Now let us consider the KL projection problem in (<a class='eqref-fixed' href='#eq-eqn-Bregman-3-10' title='eqn:Bregman'>3.10</a>): \begin {align*}  \mathbf {P}^{(2\ell +1)} = \operatorname {Proj}^{\operatorname {KL}}_{\mathcal {C}_\mathbf {a}} (\mathbf {P}^{(2\ell )}) = \operatorname {argmin}_{\mathbf {P}\in \mathcal {C}_{\mathbf {a}}} \epsilon \operatorname {KL}(\mathbf {P}|\mathbf {P}^{2\ell }).  \end {align*}
+</p><!-- l. 1248 --><p class='indent'>    Rewrite this constrained problem in Lagrangian form \begin {align*}  \mathcal {L}(\mathbf {P};\mathbf {f}) = \epsilon \operatorname {KL}(\mathbf {P}|\mathbf {P}^{2\ell }) - \langle \mathbf {f}, \mathbf {P} \mathbb {1} - \mathbf {a} \rangle  \end {align*}
+</p><!-- l. 1252 --><p class='indent'>    and take the first-order derivative, we have \begin {align*}  \frac {\partial \mathcal {L}(\mathbf {P};\mathbf {f})}{\partial P_{i,j}} = \epsilon \log \frac {P_{ij}}{P_{ij}^{(2\ell )}} - f_i = 0 \Rightarrow P_{ij} = e^{f_i/\epsilon }P_{ij}^{(2\ell )} \Rightarrow \mathbf {P}^{(2\ell +1)} = \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )}.  \end {align*}
+
+</p><!-- l. 1258 --><p class='indent'>    From the constraint of \(\mathcal {C}_\mathbf {a}\), \begin {align*}  \mathbf {P}^{(2\ell +1)}\mathbb {1}= \mathbf {a} \Rightarrow \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )}\mathbb {1} = e^{\mathbf {f}/\epsilon }\odot (\mathbf {P}^{(2\ell )}\mathbb {1}) = \mathbf {a} \Rightarrow e^{\mathbf {f}/\epsilon } = \frac {\mathbf {a}}{\mathbf {P}^{(2\ell )}\mathbb {1}}.  \end {align*}
+</p><!-- l. 1263 --><p class='indent'>    Then \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp; = \operatorname {diag}(e^{\mathbf {f}/\epsilon })\mathbf {P}^{(2\ell )} \\ &amp; = \operatorname {diag}\left (\frac {\mathbf {a}}{\mathbf {P}^{(2\ell )}\mathbb {1}}\right )\mathbf {P}^{(2\ell )} \\ &amp; = \operatorname {diag}\left (\frac {\mathbf {a}}{ \mathbf {u}^{(\ell )} \odot (\mathbf {K} \mathbf {v}^{(\ell )}) }\right ) \operatorname {diag}(\mathbf {u}^{(\ell )}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )}) \\ &amp; = \operatorname {diag}\left (\frac {\mathbf {a}}{ \mathbf {K} \mathbf {v}^{(\ell )} }\right ) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )})  \end {align*}
+</p><!-- l. 1270 --><p class='indent'>    from which we see that the update from \(\mathbf {P}^{(2\ell )} \rightarrow \mathbf {P}^{(2\ell +1)}\) is equivalent to take \(\mathbf {u}^{(\ell )} \rightarrow \frac {\mathbf {a}}{ \mathbf {K} \mathbf {v}^{(\ell )} }: = \mathbf {u}^{(\ell +1)}\): \begin {align*}  \mathbf {P}^{(2\ell +1)} &amp;\coloneqq \operatorname {diag}(\mathbf {u}^{(\ell +1)}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell )}).  \end {align*}
+</p><!-- l. 1274 --><p class='indent'>    Similarly the update from \(\mathbf {P}^{(2\ell +1)} \rightarrow \mathbf {P}^{(2\ell +2)}\) is equivalent to take \(\mathbf {v}^{(\ell )} \rightarrow \frac {\mathbf {b}}{ \mathbf {K}^{\mathrm {T}} \mathbf {u}^{(\ell +1)} }: = \mathbf {v}^{(\ell +1)}\): \begin {align*}  \mathbf {P}^{(2\ell +2)} &amp;\coloneqq \operatorname {diag}(\mathbf {u}^{(\ell +1)}) \mathbf {K} \operatorname {diag}(\mathbf {v}^{(\ell +1)}).  \end {align*}
+</p><!-- l. 1278 --><p class='indent'>    The equivalence is proved.                                                                                          □
+</p>
+    </div>
+    <div class='revision'>
+<!-- l. 1282 --><p class='indent'>    <span class='cmbx-10x-x-109'>Another derivation. </span>Given a positive matrix \(Q\) with row sum \(r\), minimize \(\KL (P\mid Q)\) subject to \(P\mathbf 1=a\). The rows
+decouple. In row \(i\) the optimal ratio \(P_{ij}/Q_{ij}\) is independent of \(j\) and hence equals \(a_i/r_i\). Column projection is obtained
+similarly. Starting with \(Q=K\), each projection changes only the corresponding diagonal factor. This yields exactly
+the two updates above. For positive \(K,a,b\) of compatible totals, the alternating KL projections onto these affine
+constraints converge to their joint KL projection. The affine assumption is important when we replace
+equality constraints by inequalities in Chapter 4.
 </p>
     </div>
 
-    <!-- l. 1003 -->
-<!-- l. 1003 -->
+    <!-- l. 1293 -->
+<!-- l. 1293 -->
       <nav class="page-nav" aria-label="Page navigation">
         <a class="prev-link" href="Notesse7.html">Previous</a>
         <a class="next-link" href="Notesse9.html">Next</a>
