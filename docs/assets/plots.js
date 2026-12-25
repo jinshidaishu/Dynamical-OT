@@ -28,7 +28,7 @@ const plots={
  blocked:['Maximum feasible mass',['First capacity',0,1,.01,.4]],
  supervised:['Capacity-constrained scaling',step(50),['Penalty γ',.1,2,.01,.6]],
  bary:['Displacement and mixture',t],
- density:['Displacement interpolation',t,['Final width',.55,1.55,.01,1.24]],
+ density:['Displacement interpolation',t,['Final width',1,1.40,.01,1.24]],
  ode:['One-dimensional flow and Euler steps',['Steps',1,30,1,5],['Rate',-2,1,.05,-1.4]],
  gap:['Energy across an empty interval',['Gap density',0,.2,.001,.04]],
  power:['A singular resistance',['Exponent',.1,2,.01,.8],['Cutoff',.001,.2,.001,.03]],
@@ -159,62 +159,108 @@ function scaling(name,n,param){
  const P=K.map((row,i)=>row.map((z,j)=>z*u[i]*v[j]));
  return {P,error:sum(a.map((p,i)=>abs(p-sum(P[i]))))+sum(b.map((p,j)=>abs(p-sum(P.map(r=>r[j]))))),mass:sum(P.flat())};
 }
-function surface(fig,chart,a,b,spin){
- const {w,h,c,line,label}=chart,T=window.THREE;
+function cloud(chart,a,b,spin){
+ const {w,h,line}=chart,T=window.THREE;
  const cam=new T.OrthographicCamera(-3.15,3.15,3.15*h/w,-3.15*h/w,.1,40);
  const el=spin.el,theta=spin.yaw;
  cam.position.set(9*sin(theta)*cos(el),9*sin(el),9*cos(theta)*cos(el));
  cam.lookAt(0,.43,0);cam.updateMatrixWorld();
  const proj=new T.Matrix4().multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse);
- const extentX=2.45*abs(cos(theta))+1.53*abs(sin(theta));
- const extentZ=2.45*abs(sin(theta))+1.53*abs(cos(theta));
- const extentY=extentZ*sin(el)+.43*cos(el);
- const top=(1.12*abs(sin(theta))*sin(el)+(.18/((.34*(1-a)+.46*b*a)*(.47*(1-a)+.30*b*a))-.43)*cos(el));
- const scale=fig.dataset.plot==='cloud'?min(1.28,1.26*h/w):min(2.93/extentX,2.77*h/w/max(extentY,top));
+ const scale=min(1.28,1.26*h/w);
  function project(x,y,z){
   const p=new T.Vector3(x*scale,(y-.43)*scale+.43,z*scale).applyMatrix4(proj);
   return [.5+p.x/2,.5-p.y/2,p.z];
  }
- const cell=fig.dataset.plot==='cloud';
- if(cell){
-   const pos=range(160).map(i=>{
-    const q=(i%2?1:-1),x=2*rnd(i)-1;
-    return [...project(x*1.75, .4+q*x*a+.13*normal(i+131), q*b*x+.18*normal(200+i)),q];
-   });
-   for(const x of [-1,0,1])line([project(-2,-.6,x),project(2,-.6,x)],grid);
-   for(const [x,y,z,q] of pos.sort((p,q)=>q[2]-p[2]))chart.dot(x,y,w>520?4:2.8,q>0?teal:rust);
-   return;
+ const pos=range(160).map(i=>{
+  const q=(i%2?1:-1),x=2*rnd(i)-1;
+  return [...project(x*1.75, .4+q*x*a+.13*normal(i+131), q*b*x+.18*normal(200+i)),q];
+ });
+ for(const x of [-1,0,1])line([project(-2,-.6,x),project(2,-.6,x)],grid);
+ for(const [x,y,z,q] of pos.sort((p,q)=>q[2]-p[2]))chart.dot(x,y,w>520?4:2.8,q>0?teal:rust);
+}
+// For diagonal Gaussian covariances, displacement interpolation is affine
+// in the mean and standard deviations, not in the heights of the surfaces.
+function density(chart,t,width,spin){
+ const {w,h,c,small}=chart,T=window.THREE;
+ const colors=['#2562c9','#d23840','#098849'];
+ const gaussianAt=(u,finalWidth=width)=>{
+  const sx=interpolate(.34,.46*finalWidth,u),sy=interpolate(.47,.30*finalWidth,u);
+  return {x:interpolate(-1.12,1.12,u),sx,sy,peak:1/(2*PI*sx*sy)};
+ };
+ const initial=gaussianAt(0),final=gaussianAt(1),moving=gaussianAt(t);
+ const sweep=.15,yaw=spin.yaw+sweep*(1-cos(spin.turn)),el=spin.el;
+ const cam=new T.OrthographicCamera(-1,1,1,-1,.1,40);
+ cam.position.set(9*sin(yaw)*cos(el),9*sin(el),9*cos(yaw)*cos(el));
+ cam.lookAt(0,0,0);cam.updateMatrixWorld();
+ const view=new T.Matrix4().multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse);
+ const unit=(x,y,z)=>new T.Vector3(x,y,z).applyMatrix4(view);
+ const X=unit(1,0,0),Y=unit(0,1,0),Z=unit(0,0,1);
+ // Frame the entire width range and camera sweep, not the current frame.
+ const [,lo,hi]=plots.density[2],radius=2.6,D=1.4,top=small?38:43,pad=small?8:14;
+ const L=final.x+radius*gaussianAt(1,hi).sx,side=Math.hypot(L,D);
+ const maxSin=min(1,abs(sin(spin.yaw+sweep))+sweep);
+ const front=min(side,D+L*maxSin)*sin(el);
+ const vertical=Y.y*max(1.12,3.2*(h-top-pad)/w);
+ const peak=max(initial.peak,gaussianAt(1,lo).peak);
+ const roof=max(front,final.x*maxSin*sin(el)+peak*vertical+.07);
+ const scale=min((w-2*pad)/(2*side),(h-top-pad)/(front+roof));
+ const baseline=top+(h-top-pad+(roof-front)*scale)/2;
+ function project(x,y,z){
+  return [w/2+scale*(x*X.x+z*Z.x),baseline-scale*(x*X.y+y*vertical+z*Z.y)];
  }
- const sx=.34*(1-a)+.46*b*a,sz=.47*(1-a)+.30*b*a,center=-1.12+2.24*a;
- const f=(x,z)=>.18/(sx*sz)*exp(-.5*(((x-center)/sx)**2+(z/sz)**2));
- const nx=56,nz=38,mesh=[];
- for(let i=0;i<=nx;i++){
-  const x=-2.45+4.9*i/nx;mesh[i]=[];
-  for(let j=0;j<=nz;j++){
-   let z=-1.53+3.06*j/nz,v=f(x,z);
-   mesh[i][j]={p:project(x,v,z),v};
+ c.save();
+ c.lineJoin='round';
+ c.beginPath();
+ for(const [x,z] of [[-L,-D],[L,-D],[L,D],[-L,D]])c.lineTo(...project(x,0,z));
+ c.closePath();c.fillStyle='#f8fafb';c.fill();
+ c.strokeStyle='#c3d0d8';c.lineWidth=1;c.stroke();
+ c.save();c.clip();
+ c.beginPath();
+ for(let i=-Math.floor(L*5);i<=L*5;i++){c.moveTo(...project(i/5,0,-D));c.lineTo(...project(i/5,0,D))}
+ for(let j=-6;j<=6;j++){c.moveTo(...project(-L,0,j/5));c.lineTo(...project(L,0,j/5))}
+ c.strokeStyle='#d7e1e6';c.lineWidth=small?.55:.75;c.stroke();
+ c.restore();
+ // Render each Gaussian on its own layer. Apply opacity only once, so
+ // overlapping slices do not make the two reference surfaces opaque.
+ const layer=spin.layer||(spin.layer=document.createElement('canvas'));
+ const dpr=c.getTransform().a;
+ if(layer.width!==c.canvas.width||layer.height!==c.canvas.height){
+  layer.width=c.canvas.width;layer.height=c.canvas.height;
+ }
+ const ctx=layer.getContext('2d');
+ function bump({x,sx,sy,peak},color,opacity){
+  const [cx,cy]=project(x,0,0),rise=scale*peak*vertical;
+  const ax=X.x*sx*scale,az=Z.x*sy*scale,bx=-X.y*sx*scale,bz=-Z.y*sy*scale;
+  const rx=Math.hypot(ax,az),tilt=(ax*bx+az*bz)/rx,ry=abs(ax*bz-az*bx)/rx;
+  const rgb=parseInt(color.slice(1),16),values=[16,8,0].map(n=>(rgb>>n)&255);
+  const shade=strength=>'rgb('+values.map(v=>round(max(0,255+strength*(v-255)))).join(',')+')';
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+  const steps=max(110,Math.ceil(rise*dpr*1.5));
+  for(let j=steps;j>0;j--){
+   const r=radius*j/steps,y=cy-rise*exp(-.5*r*r);
+   ctx.beginPath();ctx.save();ctx.transform(rx,tilt,0,ry,cx,y);ctx.arc(0,0,r,0,2*PI);ctx.restore();
+   const span=rx*max(.55,r),fill=ctx.createLinearGradient(cx-span,0,cx+span,0);
+   const light=.64+.5*sin(PI*r/radius)-.18*r/radius;
+   fill.addColorStop(0,shade(light*.86));fill.addColorStop(.31,shade(light*.59));
+   fill.addColorStop(.74,shade(light));fill.addColorStop(1,shade(light*1.14));
+   ctx.globalAlpha=min(1,90*(radius-r)**3/steps);
+   ctx.fillStyle=fill;ctx.fill();
   }
+  c.globalAlpha=opacity;c.drawImage(layer,0,0,w,h);
  }
- const faces=[];
- for(let i=0;i<nx;i++)for(let j=0;j<nz;j++){
-  const pts=[mesh[i][j],mesh[i+1][j],mesh[i+1][j+1],mesh[i][j+1]];
-  faces.push({pts,depth:sum(pts.map(p=>p.p[2])),q:sum(pts.map(p=>p.v))/4});
- }
- for(const {pts,q} of faces.sort((a,b)=>b.depth-a.depth)){
-  const slope=pts[0].v-pts[2].v;
-  const level=min(1,q*1.4);
-  const tone=q<.018?'#f3f8f7':'hsl('+(180-22*level)+' 52% '+min(95,max(29,95-level*53-slope*32))+'%)';
-  c.beginPath();pts.forEach(({p},i)=>c[i?'lineTo':'moveTo'](p[0]*w,p[1]*h));c.closePath();
-  c.fillStyle=tone;c.fill();c.strokeStyle=tone;c.lineWidth=1;c.stroke();
- }
- for(let i=0;i<=nx;i+=2)line(mesh[i].map(r=>r.p),'rgba(25,98,100,.36)',.75);
- for(let j=0;j<=nz;j+=2)line(mesh.map(r=>r[j].p),'rgba(25,98,100,.33)',.75);
- for(const end of [0,1]){
-  const x=-1.12+end*2.24;
-  const rx=end?.46*b:.34,rz=end?.30*b:.47;
-  line(range(81).map(i=>project(x+rx*1.7*cos(i*PI/40),.01,rz*1.7*sin(i*PI/40))),end?rust:blue,1.75,true);
- }
- label('ρ₀',.085,.09,blue,'center',17);label('ρ₁',.915,.09,rust,'center',17);
+ bump(initial,colors[0],.5);
+ bump(final,colors[1],.5);
+ bump(moving,colors[2],1);
+ const size=small?20:23,gap=small?55:65;
+ c.textAlign='left';c.textBaseline='middle';
+ colors.forEach((color,i)=>{
+  const x=w-(2-i)*gap-(small?43:51),y=small?15:18;
+  c.fillStyle=color;c.beginPath();c.arc(x,y,small?4:5,0,2*PI);c.fill();
+  c.font='italic '+size+'px Georgia,serif';c.fillText('ρ',x+11,y-2);
+  c.font=(i===2?'italic ':'')+round(size*.68)+'px Georgia,serif';c.fillText(['0','1','t'][i],x+12+size*.51,y+5);
+ });
+ c.restore();
+ return ['Mean x = '+fmt(moving.x),'σₓ = '+fmt(moving.sx),'σᵧ = '+fmt(moving.sy)].join(w<340?'  ·  ':'     ·     ');
 }
 function draw(fig,canvas,a,b,spin){
  const g=chart(canvas),{c,w,h,line,dot,rect,label,bars,curves,matrix,link,path,small}=g;
@@ -222,9 +268,10 @@ function draw(fig,canvas,a,b,spin){
  const graph=(name,fn,l,r,u,v)=>curves([[name,fn]],l,r,u,v,a);
  const xs=x=>.1+.8*x;
  switch(key){
- case 'density':case 'cloud':{
-  surface(fig,g,a,b,spin);
-  return key==='cloud'?'Synthetic samples · third coordinate coefficient: '+out(b):'Mean x = '+out(2.24*a-1.12)+'     ·     σₓ = '+out(.34*(1-a)+.46*b*a)+'     ·     σᵧ = '+out(.47*(1-a)+.30*b*a);
+ case 'density':return density(g,a,b,spin);
+ case 'cloud':{
+  cloud(g,a,b,spin);
+  return 'Synthetic samples · third coordinate coefficient: '+out(b);
  }
  case 'push':{
   const r=sqrt(a);
@@ -633,8 +680,9 @@ const narrative={
  plan:['Start with the diagonal assignment.','Transfer equal amounts to the two crossed pairs.','The row and column sums stay fixed, but the cost increases.'],
  sink:['Start from the Gibbs kernel.','Scale the rows and then the columns.','Read the remaining error in the two marginals.'],
  relax:['With small penalties, the cost suppresses transport.','Increase both marginal penalties together.','The two totals differ. Even a large penalty must compromise.'],
- density:['Prescribe the two endpoint densities ρ₀ and ρ₁.','Follow the particles at constant velocity. Their law is ρₜ.','At time one the transported density agrees with ρ₁.'],
+ density:['The initial density ρ₀ is shown in blue and the target density ρ₁ in red.','The green density ρₜ moves from ρ₀ to ρ₁ as each particle travels at constant velocity.','As t increases to 1, the green density ρₜ converges to the red density ρ₁.'],
  reaction:['Start with a unit mass on the left.','Change the mass while transporting it.','Recover unit mass at the target. The cost depends on the separation.'],
+ separated:['Start with a unit mass.','Remove and recreate mass at separate locations.','At large separation, no mass needs to traverse the gap.'],
  graph:['Mass and density differ by the reversible weights.','Edge fluxes reduce differences in density.','The densities approach one while the masses remain unequal.'],
  sync:['The primary particle starts on the line.','The secondary particle stays on its image curve.','Both motions enter the cost of the primary path.'],
  flow:['Gray segments join sample pairs.','The teal characteristics follow the conditional mean velocity.','The endpoint law is recovered without following each paired segment.'],
@@ -645,17 +693,17 @@ function init(fig){
  const key=fig.dataset.plot,[title,...params]=plots[key],opening=fig.classList.contains('opening');
  const canvas=fig.querySelector('canvas'),controls=fig.querySelector('.inputs'),play=fig.querySelector('.play'),orbit=fig.querySelector('.orbit');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
- const spin={el:.52,yaw:.23,enabled:Boolean(orbit)&&!reduced};
- const cap=fig.querySelector('strong');
- if(!opening)cap.textContent=title;
+ const isDensity=key==='density';
+ const start={el:isDensity ? .36 : .52,yaw:isDensity ? -.22 : .23,turn:0};
+ const spin={...start,enabled:Boolean(orbit)&&!reduced};
+ if(!opening)fig.querySelector('figcaption strong').textContent=title;
  const notes=fig.querySelector('figcaption span');
- const blurb=notes.textContent;
- canvas.setAttribute('aria-label',cap.textContent);
+ canvas.setAttribute('aria-label',isDensity?'Gaussian displacement interpolation: the green density moves from the blue initial density to the red final density.':title);
  const values=params.map(p=>p[4]);
  let frame=0,visible=false,running=opening&&!reduced,last=0,phase=opening&&!reduced?0:(values[0]-params[0][1])/(params[0][2]-params[0][1]),drag;
  const inputs=params.map(([name,lo,hi,delta,initial],i)=>{
    const label=document.createElement('label'),slider=document.createElement('input'),v=document.createElement('output');
-   Object.assign(slider,{type:'range',min:lo,max:hi,step:delta,value:initial});
+   Object.assign(slider,{type:'range',min:lo,max:hi,step:delta,value:running&&i===0?lo:initial});
    slider.setAttribute('aria-label',name);
    label.append(name,slider,v);controls.append(label);
    const update=()=>{values[i]=Number(slider.value);v.textContent=fmt(values[i],String(delta).split('.')[1]?.length||0)};
@@ -667,11 +715,12 @@ function init(fig){
  });
  function paint(){
   if(!canvas.clientWidth)return;
-  const result=draw(fig,canvas,values[0],values[1],spin);
+  const time=isDensity&&(opening||running)?min(1,phase):values[0];
+  const result=draw(fig,canvas,time,values[1],spin);
   if(opening){
-   const stage=phase<.23?0:phase<.79?1:2;
-   let txt=running?narrative[key][stage]:blurb;
-   if(key==='reaction'&&running&&values[1]>PI)txt=['Start with a unit mass.','Remove and recreate mass at separate locations.','At large separation, no mass needs to traverse the gap.'][stage];
+   const lines=key==='reaction'&&values[1]>PI?narrative.separated:narrative[key];
+   const stage=min(lines.length-1,Math.floor(phase*lines.length));
+   const txt=lines[stage];
    if(notes.textContent!==txt)notes.textContent=txt;
   }
   const measure=fig.querySelector('.measure');
@@ -683,12 +732,20 @@ function init(fig){
   const dt=last?min(.08,(now-last)/1000):0;last=now;
   if(running){
    const [,lo,hi]=params[0];
-   phase+=dt/(opening?11:8);
-   if(phase>1.14)phase=0;
+   if(opening){
+    // Four seconds per subtitle, without the extra hold on the last line.
+    phase=(phase+dt/(4*narrative[key].length))%1;
+   }else{
+    phase+=dt/8;
+    if(phase>1.14)phase=0;
+   }
    inputs[0].slider.value=interpolate(lo,hi,min(1,phase));
    inputs[0].update();
   }
-  if(spin.enabled&&!drag)spin.yaw+=dt*.22;
+  if(spin.enabled&&!drag){
+   if(isDensity)spin.turn+=dt*.32;
+   else spin.yaw+=dt*.22;
+  }
   paint();schedule();
  }
  function schedule(){if(!frame&&visible&&!document.hidden&&(running||spin.enabled))frame=requestAnimationFrame(tick)}
@@ -698,9 +755,9 @@ function init(fig){
   schedule();
  }
  const setSpin=v=>{if(orbit){spin.enabled=v;orbit.setAttribute('aria-pressed',String(v));schedule()}};
- play.onclick=()=>{if(phase>=1)phase=0;setRunning(!running);paint()};
+ play.onclick=()=>{if(phase>=1&&!running)phase=0;setRunning(!running);paint()};
  fig.querySelector('.reset').onclick=()=>{
-  setRunning(false);spin.yaw=.23;spin.el=.52;setSpin(!reduced);
+  setRunning(false);Object.assign(spin,start);setSpin(!reduced);
   inputs.forEach(({slider,update},i)=>{slider.value=params[i][4];update()});
   phase=(values[0]-params[0][1])/(params[0][2]-params[0][1]);paint();
  };
